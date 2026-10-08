@@ -1,1 +1,1 @@
-[Documento de decisiones: ](url)
+[DOCUMENTO DE DECISIONES (DECISIONS.md)](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/blob/feature/CU00-estructura-inicial/README.md)
