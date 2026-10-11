@@ -1,6 +1,6 @@
 Reuniones grupales 
 
-# Acta 1 (4/10/2026)
+# ======== Acta 1 (4/10/2026) ========
 Reunión incial para la coordinación del equipo y elección de los roles.
 
 ## Asistencia
@@ -29,7 +29,7 @@ Elección de los roles:
 
 
 
-# Acta 2 (11/10/2026)
+#  ======== Acta 2 (11/10/2026) ========
 Creación de las ramas y la wiki, especificación de los requisitos.
 
 ## Asistencia
