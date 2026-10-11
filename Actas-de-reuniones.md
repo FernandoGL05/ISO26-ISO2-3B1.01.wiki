@@ -58,4 +58,5 @@ Se ha llevado a cabo una lectura conjunta del enunciado del proyecto y se han es
 3. Especificación requisitos.
 
 ## Próximos pasos
-1. Creación de los casos de uso
+1. Creación de los diagramas de casos de uso
+2. Planificación de las iteraciones
