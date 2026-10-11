@@ -1,7 +1,6 @@
 Equipo y roles
 
-
-#**Roles del equipo**
+# Roles del equipo
 * Fernando Gallego López - **Coordinador**
 * Diego Calcerrada Romero - **Secretario**
 * Ernesto Morales Mora
