@@ -42,45 +42,35 @@ En los diagramas del sistema completo aparecen los usuarios humanos. En los diag
 
 ### Pacientes
 
+AÑADIR CASO DE USO LOGIN
+
 | RF | Requisito funcional | Caso de uso propuesto |
 | --- | --- | --- |
-| RF01 | Consultar las citas programadas del paciente. | CU01 — Consultar citas |
-| RF02 | Confirmar una cita programada. | CU02 — Confirmar cita |
-| RF03 | Solicitar un cambio de cita. | CU03 — Solicitar cambio de cita |
-| RF04 | Solicitar la cancelación de una cita. | CU04 — Solicitar cancelación de cita |
-| RF05 | Recibir notificaciones y recordatorios de citas, preparación previa y disponibilidad de informes. | CU05 — Notificar al paciente |
-| RF06 | Consultar el historial de pruebas realizadas. | CU06 — Consultar historial de pruebas |
-| RF07 | Comunicar incidencias. | CU07 — Comunicar incidencia |
-| RF08 | Responder encuestas de satisfacción. | CU08 — Responder encuesta de satisfacción |
-| RF09 | Consultar información sobre pruebas de seguimiento y revisiones periódicas. | CU09 — Consultar seguimiento y revisiones |
+| RF01 | Gestionar las citas del paciente. | CU01 — Consultar, confirmar, solicitar cambio o solicitar cancelación de citas |
+| RF02 | Recibir notificaciones y recordatorios de citas, preparación previa y disponibilidad de informes. | CU02 — Notificar al paciente |
+| RF03 | Consultar el historial de pruebas realizadas. | CU03 — Consultar historial de pruebas |
+| RF04 | Comunicar incidencias. | CU04 — Comunicar incidencia |
+| RF05 | Responder encuestas de satisfacción. | CU05 — Responder encuesta de satisfacción |
+| RF06 | Consultar información sobre pruebas de seguimiento y revisiones periódicas. | CU06 — Consultar seguimiento y revisiones |
 
 ### Médicos
 
 | RF | Requisito funcional | Caso de uso propuesto |
 | --- | --- | --- |
-| RF10 | Prescribir pruebas con indicación clínica, justificación y prioridad urgente, preferente u ordinaria. | CU10 — Prescribir prueba diagnóstica |
-| RF11 | Prescribir pruebas de seguimiento indicando su periodicidad. | CU11 — Prescribir seguimiento periódico |
-| RF12 | Generar automáticamente la necesidad de nuevas citas a partir del seguimiento prescrito. | CU12 — Generar necesidad de cita de seguimiento |
-| RF13 | Consultar y gestionar el estado de las solicitudes del médico. | CU13 — Consultar y gestionar solicitudes |
-| RF14 | Consultar las agendas de realización disponibles. | CU14 — Consultar disponibilidad de agendas |
-| RF15 | Crear informes de pruebas de sus pacientes. | CU15 — Crear informe de prueba |
-| RF16 | Consultar informes de sus pacientes. | CU16 — Consultar informes |
-| RF17 | Incorporar imágenes asociadas a las pruebas de sus pacientes. | CU17 — Incorporar imágenes de prueba |
-| RF18 | Consultar las imágenes de sus pacientes. | CU18 — Consultar imágenes médicas |
-| RF19 | Registrar la realización de una prueba. | CU19 — Registrar realización de prueba |
-| RF20 | Registrar incidencias relacionadas con la realización de una prueba. | CU20 — Registrar incidencia de realización |
-| RF21 | Consultar estadísticas de sus solicitudes: tiempos de espera, uso de recursos y adherencia al seguimiento. | CU21 — Consultar estadísticas de solicitudes |
+| RF07 | Prescribir pruebas médicas. | CU07 — Prescribir prueba diagnóstica o prescribir seguimiento periódico |
+| RF08 | Generar automáticamente la necesidad de nuevas citas a partir del seguimiento prescrito. | CU08 — Generar necesidad de cita de seguimiento |
+| RF09 | Consultar y gestionar el estado de las solicitudes del médico. | CU09 — Consultar y gestionar solicitudes |
+| RF10 | Consultar las agendas de realización disponibles. | CU10 — Consultar disponibilidad de agendas |
+| RF11 | Gestionar informes de pruebas de pacientes. | CU11 — Crear informe de prueba, consultar informe o incorporar imagen de informe |
+| RF12 | Registrar de realización de una prueba e incidencias. | CU12 — Registrar realización de prueba o incidencia de realización |
+| RF13 | Consultar estadísticas de sus solicitudes: tiempos de espera, uso de recursos y adherencia al seguimiento. | CU13 — Consultar estadísticas de solicitudes |
 
 ### Personal administrativo / Admisión
 
 | RF | Requisito funcional | Caso de uso propuesto |
 | --- | --- | --- |
-| RF22 | Dar de alta pacientes. | CU22 — Dar de alta paciente |
-| RF23 | Modificar los datos de pacientes. | CU23 — Modificar paciente |
-| RF24 | Dar de baja pacientes. | CU24 — Dar de baja paciente |
-| RF25 | Asignar citas a las pruebas solicitadas por los médicos. | CU25 — Asignar cita |
-| RF26 | Reprogramar citas. | CU26 — Reprogramar cita |
-| RF27 | Cancelar citas. | CU27 — Cancelar cita |
+| RF14 | Gestionar pacientes en el sistema. | CU14 — Dar de alta paciente, modificar datos del paciente o dar de baja al paciente |
+| RF15 | Gestionar citas. | CU15 — Asignar, reprogramar o cancelar citas |
 | RF28 | Gestionar las agendas diarias de los médicos. | CU28 — Gestionar agendas diarias |
 | RF29 | Gestionar listas de espera teniendo en cuenta las prioridades y los huecos de agenda. | CU29 — Gestionar lista de espera |
 | RF30 | Generar informes operativos sobre ocupación de agendas, tiempos de espera y cancelaciones. | CU30 — Generar informes operativos |
