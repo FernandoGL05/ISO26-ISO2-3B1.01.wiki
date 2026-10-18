@@ -60,3 +60,36 @@ Se ha llevado a cabo una lectura conjunta del enunciado del proyecto y se han es
 ## Próximos pasos
 1. Creación de los diagramas de casos de uso
 2. Planificación de las iteraciones
+
+
+
+#  ======== Acta 3 (18/10/2026) ========
+Debate requisitos y CDU.
+
+## Asistencia
+* Fernando Gallego López :+1: 
+* Diego Calcerrada Romero :+1:
+* Ernesto Morales Mora :+1:
+* Ainhoa Mendoza Ruiz :+1:
+* Javier Herreros Pinilla :+1:
+* Miguel Gomez-Carreño Rodriguez-Escalona :+1:
+* Rubén Humanes de Paz :+1:
+
+## Reunión
+Duración: 1h
+Medio: Discord
+
+## Detalles
+Se han debatido los diferentes casos de uso entre los miembros del equipo para llegar a un planteamiento común.
+Se ha concretado la división de los CDU en cliente-servidor, con la necesidad de indicar las acciones del cliente y el servidor en el mismo caso de uso.
+
+## Puntos clave reunión
+1. Se han reducido los requisitos a 24-26 en lugar de los 38 iniciales.
+2. Se han apuntado las dudas sobre el enunciado.
+
+## Próximos pasos
+1. Concretar los CDU 03 y 06.
+2. Concretar qué se entiende por informes operativos.
+3. Indicar el esfuerzo de cada CDU de cara a la planificación.
+4. Realizar la planificación.
+5. Terminar diagramas de CDU.
