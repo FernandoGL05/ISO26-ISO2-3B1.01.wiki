@@ -71,22 +71,22 @@ AÑADIR CASO DE USO LOGIN
 | --- | --- | --- |
 | RF14 | Gestionar pacientes en el sistema. | CU14 — Dar de alta paciente, modificar datos del paciente o dar de baja al paciente |
 | RF15 | Gestionar citas. | CU15 — Asignar, reprogramar o cancelar citas |
-| RF28 | Gestionar las agendas diarias de los médicos. | CU28 — Gestionar agendas diarias |
-| RF29 | Gestionar listas de espera teniendo en cuenta las prioridades y los huecos de agenda. | CU29 — Gestionar lista de espera |
-| RF30 | Generar informes operativos sobre ocupación de agendas, tiempos de espera y cancelaciones. | CU30 — Generar informes operativos |
+| RF16 | Gestionar las agendas diarias de los médicos. | CU28 — Gestionar agendas diarias |
+| RF17 | Gestionar listas de espera teniendo en cuenta las prioridades y los huecos de agenda. | CU29 — Gestionar lista de espera |
+| RF18 | Generar informes operativos sobre ocupación de agendas, tiempos de espera y cancelaciones. | CU30 — Generar informes operativos |
 
 ### Administradores del sistema
 
 | RF | Requisito funcional | Caso de uso propuesto |
 | --- | --- | --- |
-| RF31 | Configurar el catálogo de tipos de prueba y sus atributos. | CU31 — Configurar tipos de prueba |
-| RF32 | Configurar protocolos. | CU32 — Configurar protocolos |
-| RF33 | Configurar horarios. | CU33 — Configurar horarios |
-| RF34 | Configurar políticas de citación y prioridades. | CU34 — Configurar políticas de citación |
-| RF35 | Gestionar roles y permisos. | CU35 — Gestionar roles y permisos |
-| RF36 | Registrar y permitir auditar actividades y accesos a datos clínicos. | CU36 — Auditar actividades y accesos |
-| RF37 | Configurar la integración con los sistemas hospitalarios externos. | CU37 — Configurar integraciones hospitalarias |
-| RF38 | Generar estadísticas globales y reportes de uso. | CU38 — Generar estadísticas globales |
+| RF19 | Configurar el catálogo de tipos de prueba y sus atributos. | CU31 — Configurar tipos de prueba |
+| RF20 | Configurar protocolos. | CU32 — Configurar protocolos |
+| RF21 | Configurar horarios. | CU33 — Configurar horarios |
+| RF22 | Configurar políticas de citación y prioridades. | CU34 — Configurar políticas de citación |
+| RF23 | Gestionar roles y permisos. | CU35 — Gestionar roles y permisos |
+| RF24 | Registrar y permitir auditar actividades y accesos a datos clínicos. | CU36 — Auditar actividades y accesos |
+| RF25 | Configurar la integración con los sistemas hospitalarios externos. | CU37 — Configurar integraciones hospitalarias |
+| RF26 | Generar estadísticas globales y reportes de uso. | CU38 — Generar estadísticas globales |
 
 ## Catálogo de tipos de prueba
 
