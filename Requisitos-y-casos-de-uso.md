@@ -10,11 +10,13 @@ Grupo: 3B1.01 — Ingeniería del Software II, curso 2026/2027.
 
 Fuente: enunciado de la práctica v1.15.3.
 
-Los identificadores y el desglose siguiente son una propuesta de análisis. Los 38 casos de uso no son una cifra impuesta por el enunciado.
+Los identificadores y el desglose siguiente son una propuesta de análisis. Los 26 casos de uso no son una cifra impuesta por el enunciado.
 
 Un requisito funcional describe una capacidad del sistema. Un caso de uso describe cómo un actor consigue un objetivo.
 
 Como simplificación inicial, el enunciado recomienda relacionar un requisito funcional con un caso de uso y un caso de uso con una iteración. El equipo debe validar esta división antes de planificarla.
+
+Cada caso de uso mantiene el mismo número que su requisito funcional correspondiente: RF01 → CU01, RF02 → CU02, etc.
 
 ## Actores del sistema
 
@@ -40,9 +42,9 @@ En los diagramas del sistema completo aparecen los usuarios humanos. En los diag
 
 ## Requisitos funcionales y casos de uso
 
-### Pacientes
+**Pendiente:** definir e incorporar el requisito y el caso de uso de inicio de sesión.
 
-AÑADIR CASO DE USO LOGIN
+### Pacientes
 
 | RF | Requisito funcional | Caso de uso propuesto |
 | --- | --- | --- |
@@ -62,7 +64,7 @@ AÑADIR CASO DE USO LOGIN
 | RF09 | Consultar y gestionar el estado de las solicitudes del médico. | CU09 — Consultar y gestionar solicitudes |
 | RF10 | Consultar las agendas de realización disponibles. | CU10 — Consultar disponibilidad de agendas |
 | RF11 | Gestionar informes de pruebas de pacientes. | CU11 — Crear informe de prueba, consultar informe o incorporar imagen de informe |
-| RF12 | Registrar de realización de una prueba e incidencias. | CU12 — Registrar realización de prueba o incidencia de realización |
+| RF12 | Registrar la realización de una prueba e incidencias. | CU12 — Registrar realización de prueba o incidencia de realización |
 | RF13 | Consultar estadísticas de sus solicitudes: tiempos de espera, uso de recursos y adherencia al seguimiento. | CU13 — Consultar estadísticas de solicitudes |
 
 ### Personal administrativo / Admisión
@@ -71,22 +73,22 @@ AÑADIR CASO DE USO LOGIN
 | --- | --- | --- |
 | RF14 | Gestionar pacientes en el sistema. | CU14 — Dar de alta paciente, modificar datos del paciente o dar de baja al paciente |
 | RF15 | Gestionar citas. | CU15 — Asignar, reprogramar o cancelar citas |
-| RF16 | Gestionar las agendas diarias de los médicos. | CU28 — Gestionar agendas diarias |
-| RF17 | Gestionar listas de espera teniendo en cuenta las prioridades y los huecos de agenda. | CU29 — Gestionar lista de espera |
-| RF18 | Generar informes operativos sobre ocupación de agendas, tiempos de espera y cancelaciones. | CU30 — Generar informes operativos |
+| RF16 | Gestionar las agendas diarias de los médicos. | CU16 — Gestionar agendas diarias |
+| RF17 | Gestionar listas de espera teniendo en cuenta las prioridades y los huecos de agenda. | CU17 — Gestionar lista de espera |
+| RF18 | Generar informes operativos sobre ocupación de agendas, tiempos de espera y cancelaciones. | CU18 — Generar informes operativos |
 
 ### Administradores del sistema
 
 | RF | Requisito funcional | Caso de uso propuesto |
 | --- | --- | --- |
-| RF19 | Configurar el catálogo de tipos de prueba y sus atributos. | CU31 — Configurar tipos de prueba |
-| RF20 | Configurar protocolos. | CU32 — Configurar protocolos |
-| RF21 | Configurar horarios. | CU33 — Configurar horarios |
-| RF22 | Configurar políticas de citación y prioridades. | CU34 — Configurar políticas de citación |
-| RF23 | Gestionar roles y permisos. | CU35 — Gestionar roles y permisos |
-| RF24 | Registrar y permitir auditar actividades y accesos a datos clínicos. | CU36 — Auditar actividades y accesos |
-| RF25 | Configurar la integración con los sistemas hospitalarios externos. | CU37 — Configurar integraciones hospitalarias |
-| RF26 | Generar estadísticas globales y reportes de uso. | CU38 — Generar estadísticas globales |
+| RF19 | Configurar el catálogo de tipos de prueba y sus atributos. | CU19 — Configurar tipos de prueba |
+| RF20 | Configurar protocolos. | CU20 — Configurar protocolos |
+| RF21 | Configurar horarios. | CU21 — Configurar horarios |
+| RF22 | Configurar políticas de citación y prioridades. | CU22 — Configurar políticas de citación |
+| RF23 | Gestionar roles y permisos. | CU23 — Gestionar roles y permisos |
+| RF24 | Registrar y permitir auditar actividades y accesos a datos clínicos. | CU24 — Auditar actividades y accesos |
+| RF25 | Configurar la integración con los sistemas hospitalarios externos. | CU25 — Configurar integraciones hospitalarias |
+| RF26 | Generar estadísticas globales y reportes de uso. | CU26 — Generar estadísticas globales |
 
 ## Catálogo de tipos de prueba
 
@@ -136,17 +138,18 @@ No se fijan aquí valores que el enunciado no establece, como tiempos máximos d
 
 | Referencia | Punto que debe resolver el equipo |
 | --- | --- |
-| RF04 / CU04 | La cancelación del paciente se ha interpretado como una solicitud, dado que el administrativo gestiona finalmente las citas. Acordar si se aprueba o se ejecuta automáticamente. |
-| RF05 / CU05 | El paciente es destinatario. Concretar los eventos o temporizadores que disparan los avisos, sus canales y su contenido. |
+| Inicio de sesión | Definir el requisito y el caso de uso de acceso al sistema, los actores implicados y su relación con el SSO corporativo. |
+| RF01 / CU01 | La cancelación del paciente se ha interpretado como una solicitud, dado que el administrativo gestiona finalmente las citas. Acordar si se aprueba o se ejecuta automáticamente. |
+| RF02 / CU02 | El paciente es destinatario. Concretar los eventos o temporizadores que disparan los avisos, sus canales y su contenido. |
 | Acceso del paciente a informes | El texto menciona avisos de disponibilidad de informes, pero no define claramente la consulta de su contenido por el paciente. Aclarar el alcance. |
-| RF12 / CU12 | Se genera necesidad de cita de seguimiento; no se presupone asignación automática de una cita. La asignación corresponde al administrativo. |
-| RF13 / CU13 | Concretar los estados de las solicitudes y qué operaciones permite realizar al médico. |
-| RF17 / CU17 | La creación de imágenes se interpreta como incorporación o registro desde la prueba o RIS/PACS. Validar esta interpretación. |
+| RF08 / CU08 | Se genera necesidad de cita de seguimiento; no se presupone asignación automática de una cita. La asignación corresponde al administrativo. |
+| RF09 / CU09 | Concretar los estados de las solicitudes y qué operaciones permite realizar al médico. |
+| RF11 / CU11 | La creación de imágenes se interpreta como incorporación o registro desde la prueba o RIS/PACS. Validar esta interpretación. |
 | Funciones del médico como paciente | Aclarar cuáles le aplican y cuándo actúa como paciente. Reutilizar los casos de uso correspondientes sin duplicarlos. |
-| RF24 / CU24 | Definir si la baja desactiva al paciente conservando su historial u otro comportamiento. |
-| RF25 y RF28 | Diferenciar la asignación de una cita concreta de la organización de la agenda diaria. |
-| RF36 / CU36 | Distinguir el registro automático de auditoría de su consulta por el administrador y concretar el alcance. |
-| RF37 / CU37 | Separar la configuración administrativa de integraciones del intercambio de datos, que se describirá en los contratos e interfaces y casos de uso afectados. |
+| RF14 / CU14 | Definir si la baja desactiva al paciente conservando su historial u otro comportamiento. |
+| RF15 / CU15 y RF16 / CU16 | Diferenciar la asignación de una cita concreta de la organización de la agenda diaria. |
+| RF24 / CU24 | Distinguir el registro automático de auditoría de su consulta por el administrador y concretar el alcance. |
+| RF25 / CU25 | Separar la configuración administrativa de integraciones del intercambio de datos, que se describirá en los contratos e interfaces y casos de uso afectados. |
 | Plataformas cliente | Acordar las aplicaciones a implementar y justificar la capacidad de extensión a las plataformas mencionadas. |
 
 Los acuerdos se documentarán en el acta correspondiente y en DECISIONS.md cuando proceda.
