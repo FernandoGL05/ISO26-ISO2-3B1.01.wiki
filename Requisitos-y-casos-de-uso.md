@@ -42,53 +42,35 @@ En los diagramas del sistema completo aparecen los usuarios humanos. En los diag
 
 ## Requisitos funcionales y casos de uso
 
-**Pendiente:** definir e incorporar el requisito y el caso de uso de inicio de sesión.
-
-### Pacientes
-
-| RF | Requisito funcional | Caso de uso propuesto |
-| --- | --- | --- |
-| RF01 | Gestionar las citas del paciente. | CU01 — Consultar, confirmar, solicitar cambio o solicitar cancelación de citas |
-| RF02 | Recibir notificaciones y recordatorios de citas, preparación previa y disponibilidad de informes. | CU02 — Notificar al paciente |
-| RF03 | Consultar el historial de pruebas realizadas. | CU03 — Consultar historial de pruebas |
-| RF04 | Comunicar incidencias. | CU04 — Comunicar incidencia |
-| RF05 | Responder encuestas de satisfacción. | CU05 — Responder encuesta de satisfacción |
-| RF06 | Consultar información sobre pruebas de seguimiento y revisiones periódicas. | CU06 — Consultar seguimiento y revisiones |
-
-### Médicos
-
-| RF | Requisito funcional | Caso de uso propuesto |
-| --- | --- | --- |
-| RF07 | Prescribir pruebas médicas. | CU07 — Prescribir prueba diagnóstica o prescribir seguimiento periódico |
-| RF08 | Generar automáticamente la necesidad de nuevas citas a partir del seguimiento prescrito. | CU08 — Generar necesidad de cita de seguimiento |
-| RF09 | Consultar y gestionar el estado de las solicitudes del médico. | CU09 — Consultar y gestionar solicitudes |
-| RF10 | Consultar las agendas de realización disponibles. | CU10 — Consultar disponibilidad de agendas |
-| RF11 | Gestionar informes de pruebas de pacientes. | CU11 — Crear informe de prueba, consultar informe o incorporar imagen de informe |
-| RF12 | Registrar la realización de una prueba e incidencias. | CU12 — Registrar realización de prueba o incidencia de realización |
-| RF13 | Consultar estadísticas de sus solicitudes: tiempos de espera, uso de recursos y adherencia al seguimiento. | CU13 — Consultar estadísticas de solicitudes |
-
-### Personal administrativo / Admisión
-
-| RF | Requisito funcional | Caso de uso propuesto |
-| --- | --- | --- |
-| RF14 | Gestionar pacientes en el sistema. | CU14 — Dar de alta paciente, modificar datos del paciente o dar de baja al paciente |
-| RF15 | Gestionar citas. | CU15 — Asignar, reprogramar o cancelar citas |
-| RF16 | Gestionar las agendas diarias de los médicos. | CU16 — Gestionar agendas diarias |
-| RF17 | Gestionar listas de espera teniendo en cuenta las prioridades y los huecos de agenda. | CU17 — Gestionar lista de espera |
-| RF18 | Generar informes operativos sobre ocupación de agendas, tiempos de espera y cancelaciones. | CU18 — Generar informes operativos |
-
-### Administradores del sistema
-
-| RF | Requisito funcional | Caso de uso propuesto |
-| --- | --- | --- |
-| RF19 | Configurar el catálogo de tipos de prueba y sus atributos. | CU19 — Configurar tipos de prueba |
-| RF20 | Configurar protocolos. | CU20 — Configurar protocolos |
-| RF21 | Configurar horarios. | CU21 — Configurar horarios |
-| RF22 | Configurar políticas de citación y prioridades. | CU22 — Configurar políticas de citación |
-| RF23 | Gestionar roles y permisos. | CU23 — Gestionar roles y permisos |
-| RF24 | Registrar y permitir auditar actividades y accesos a datos clínicos. | CU24 — Auditar actividades y accesos |
-| RF25 | Configurar la integración con los sistemas hospitalarios externos. | CU25 — Configurar integraciones hospitalarias |
-| RF26 | Generar estadísticas globales y reportes de uso. | CU26 — Generar estadísticas globales |
+| **RF** | **Actor** | **Requisito funcional** | **Caso de uso propuesto** |
+|---|---|---|---|
+| RF01 | Paciente, Médico, Personal administrativo / Admisión, Administrador del sistema | Iniciar sesión en el sistema. | CU01 — Iniciar sesión |
+| RF02 | Paciente | Gestionar las citas del paciente. | CU02 — Consultar, confirmar, solicitar cambio o solicitar cancelación de citas |
+| RF03 | Paciente | Recibir notificaciones y recordatorios de citas, preparación previa y disponibilidad de informes. | CU03 — Notificar al paciente |
+| RF04 | Paciente | Consultar el historial de pruebas realizadas. | CU04 — Consultar historial de pruebas |
+| RF05 | Paciente | Comunicar incidencias. | CU05 — Comunicar incidencia |
+| RF06 | Paciente | Responder encuestas de satisfacción. | CU06 — Responder encuesta de satisfacción |
+| RF07 | Paciente | Consultar información sobre pruebas de seguimiento y revisiones periódicas. | CU07 — Consultar seguimiento y revisiones |
+| RF08 | Médico | Prescribir pruebas médicas. | CU08 — Prescribir prueba diagnóstica o prescribir seguimiento periódico |
+| RF09 | Médico | Generar automáticamente la necesidad de nuevas citas a partir del seguimiento prescrito. | CU09 — Generar necesidad de cita de seguimiento |
+| RF10 | Médico | Consultar y gestionar el estado de las solicitudes del médico. | CU10 — Consultar y gestionar solicitudes |
+| RF11 | Médico | Consultar las agendas de realización disponibles. | CU11 — Consultar disponibilidad de agendas |
+| RF12 | Médico | Gestionar informes de pruebas de pacientes. | CU12 — Crear informe de prueba, consultar informe o incorporar imagen de informe |
+| RF13 | Médico | Registrar la realización de una prueba e incidencias. | CU13 — Registrar realización de prueba o incidencia de realización |
+| RF14 | Médico | Consultar estadísticas de sus solicitudes: tiempos de espera, uso de recursos y adherencia al seguimiento. | CU14 — Consultar estadísticas de solicitudes |
+| RF15 | Personal administrativo / Admisión | Gestionar pacientes en el sistema. | CU15 — Dar de alta paciente, modificar datos del paciente o dar de baja al paciente |
+| RF16 | Personal administrativo / Admisión | Gestionar citas. | CU16 — Asignar, reprogramar o cancelar citas |
+| RF17 | Personal administrativo / Admisión | Gestionar las agendas diarias de los médicos. | CU17 — Gestionar agendas diarias |
+| RF18 | Personal administrativo / Admisión | Gestionar listas de espera teniendo en cuenta las prioridades y los huecos de agenda. | CU18 — Gestionar lista de espera |
+| RF19 | Personal administrativo / Admisión | Generar informes operativos sobre ocupación de agendas, tiempos de espera y cancelaciones. | CU19 — Generar informes operativos |
+| RF20 | Administrador del sistema | Configurar el catálogo de tipos de prueba y sus atributos. | CU20 — Configurar tipos de prueba |
+| RF21 | Administrador del sistema | Configurar protocolos. | CU21 — Configurar protocolos |
+| RF22 | Administrador del sistema | Configurar horarios. | CU22 — Configurar horarios |
+| RF23 | Administrador del sistema | Configurar políticas de citación y prioridades. | CU23 — Configurar políticas de citación |
+| RF24 | Administrador del sistema | Gestionar roles y permisos. | CU24 — Gestionar roles y permisos |
+| RF25 | Administrador del sistema | Registrar y permitir auditar actividades y accesos a datos clínicos. | CU25 — Auditar actividades y accesos |
+| RF26 | Administrador del sistema | Configurar la integración con los sistemas hospitalarios externos. | CU26 — Configurar integraciones hospitalarias |
+| RF27 | Administrador del sistema | Generar estadísticas globales y reportes de uso. | CU27 — Generar estadísticas globales |
 
 ## Catálogo de tipos de prueba
 
