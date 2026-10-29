@@ -93,3 +93,58 @@ Se ha concretado la división de los CDU en cliente-servidor, con la necesidad d
 3. Indicar el esfuerzo de cada CDU de cara a la planificación.
 4. Realizar la planificación.
 5. Terminar diagramas de CDU.
+
+#  ======== Acta 4 (25/10/2026) ========
+Inicio del pdf del trabajo teórico de teoría
+
+## Asistencia
+* Fernando Gallego López 👍  
+* Diego Calcerrada Romero 👎 
+* Ernesto Morales Mora 👍 
+* Ainhoa Mendoza Ruiz 👍 
+* Javier Herreros Pinilla 👎 
+* Miguel Gomez-Carreño Rodriguez-Escalona 👍 
+* Rubén Humanes de Paz 👎 
+
+## Reunión
+Duración: 2h
+Medio: Discord
+
+## Detalles
+
+### Creación del documento
+Se creó el escrito del trabajo teórico, definiendo en él los requisitos y la planificación del proyecto a desarrollar.
+
+## Puntos clave reunión.
+1. Escritura de la definición de requisitos.
+2. Inicio de la definición de la planificación.
+
+## Próximos pasos
+1. Terminar la planificación.
+2. Empezar el apartado de gestión de la configuración.
+3. Empezar el apartado de control de calidad.
+
+#  ======== Acta 5 (29/10/2026) ========
+Reunión presencial para continuar la elaboración del escrito
+
+## Asistencia
+* Fernando Gallego López :+1: 
+* Diego Calcerrada Romero :+1:
+* Ernesto Morales Mora :+1:
+* Ainhoa Mendoza Ruiz :+1:
+* Javier Herreros Pinilla 👎
+* Miguel Gomez-Carreño Rodriguez-Escalona :+1:
+* Rubén Humanes de Paz :+1:
+
+## Reunión
+Duración: 
+Medio: Presencial
+
+## Detalles
+
+
+## Puntos clave reunión
+
+
+## Próximos pasos
+
