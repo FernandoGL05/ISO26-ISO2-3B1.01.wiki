@@ -141,6 +141,7 @@ Reunión presencial para continuar la elaboración del escrito
 
 ## Reunión
 Duración: 2:30h
+
 Medio: Presencial
 
 ## Detalles
@@ -154,4 +155,5 @@ Realización de tablas de planificación.
 
 ## Próximos pasos
 1.Revisión del trabajo realizado hasta el momento
+
 2.Diagramas de casos de uso 
