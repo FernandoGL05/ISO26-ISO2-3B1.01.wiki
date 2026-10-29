@@ -131,13 +131,13 @@ Se creó el escrito del trabajo teórico, definiendo en él los requisitos y la 
 Reunión presencial para continuar la elaboración del escrito
 
 ## Asistencia
-* Fernando Gallego López :+1: 👍
-* Diego Calcerrada Romero :+1: 👍
-* Ernesto Morales Mora :+1: 👍
-* Ainhoa Mendoza Ruiz :+1: 👍
+* Fernando Gallego López :+1: 
+* Diego Calcerrada Romero :+1: 
+* Ernesto Morales Mora :+1: 
+* Ainhoa Mendoza Ruiz :+1: 
 * Javier Herreros Pinilla 👎
-* Miguel Gomez-Carreño Rodriguez-Escalona :+1: 👍
-* Rubén Humanes de Paz :+1: 👍
+* Miguel Gomez-Carreño Rodriguez-Escalona :+1: 
+* Rubén Humanes de Paz :+1: 
 
 ## Reunión
 Duración: 2:30h
