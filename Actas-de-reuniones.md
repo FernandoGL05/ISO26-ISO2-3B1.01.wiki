@@ -111,16 +111,19 @@ Duración: 2h
 Medio: Discord
 
 ## Detalles
+Se empezó a debatir sobre cómo se podría realizar el trabajo teórico.
+Se ubicaron los requisitos en las diferentes etapas del proyecto.
+Se realizó una estimación de tiempo para cada requisito.
 
 ### Creación del documento
 Se creó el escrito del trabajo teórico, definiendo en él los requisitos y la planificación del proyecto a desarrollar.
 
 ## Puntos clave reunión.
-1. Escritura de la definición de requisitos.
-2. Inicio de la definición de la planificación.
+1. Ubicación de requisitos en las etapas
+2. Estimación de tiempo para cada requisito
 
 ## Próximos pasos
-1. Terminar la planificación.
+1. Realizar tablas de planificación.
 2. Empezar el apartado de gestión de la configuración.
 3. Empezar el apartado de control de calidad.
 
@@ -128,23 +131,27 @@ Se creó el escrito del trabajo teórico, definiendo en él los requisitos y la 
 Reunión presencial para continuar la elaboración del escrito
 
 ## Asistencia
-* Fernando Gallego López :+1: 
-* Diego Calcerrada Romero :+1:
-* Ernesto Morales Mora :+1:
-* Ainhoa Mendoza Ruiz :+1:
+* Fernando Gallego López :+1: 👍
+* Diego Calcerrada Romero :+1: 👍
+* Ernesto Morales Mora :+1: 👍
+* Ainhoa Mendoza Ruiz :+1: 👍
 * Javier Herreros Pinilla 👎
-* Miguel Gomez-Carreño Rodriguez-Escalona :+1:
-* Rubén Humanes de Paz :+1:
+* Miguel Gomez-Carreño Rodriguez-Escalona :+1: 👍
+* Rubén Humanes de Paz :+1: 👍
 
 ## Reunión
-Duración: 
+Duración: 2:30h
 Medio: Presencial
 
 ## Detalles
-
+Discutir sobre el modo de realización de las tablas.
+Asignar las diferentes horas de trabajo a cada miembro del grupo.
+Realizar las tablas del cliente.
+Realizar las tablas del servidor.
 
 ## Puntos clave reunión
-
+Realización de tablas de planificación.
 
 ## Próximos pasos
-
+1.Revisión del trabajo realizado hasta el momento
+2.Diagramas de casos de uso 
