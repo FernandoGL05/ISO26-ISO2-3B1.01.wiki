@@ -141,7 +141,6 @@ Reunión presencial para continuar la elaboración del escrito
 
 ## Reunión
 Duración: 2:30h
-
 Medio: Presencial
 
 ## Detalles
