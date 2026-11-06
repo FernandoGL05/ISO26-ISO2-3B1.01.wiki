@@ -1,4 +1,5 @@
-```text
+<div align="center">
+<pre>
     ◢■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■◣
   ◢╔════════════════════════════════════════════════════════════╗◣
   █║                                                             ║█
@@ -12,7 +13,8 @@
   █║                                                             ║█
   ◥╚════════════════════════════════════════════════════════════╝◤
     ◥■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■◤
-```
+</pre>
+</div>
 
 ![Asignatura](https://img.shields.io/badge/Asignatura-Ingeniería%20del%20Software%20II-1f6feb?style=for-the-badge)
 ![Grupo](https://img.shields.io/badge/Grupo-3B1.01-8957e5?style=for-the-badge)
