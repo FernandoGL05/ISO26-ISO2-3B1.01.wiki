@@ -34,7 +34,7 @@
 | 📝 **Secretario** | Diego Calcerrada Romero |
 | 👥 **Integrantes** | 7 |
 | 📆 **Periodo registrado** | 04/10/2026 – 29/10/2026 |
-| 📑 **Actas registradas** | 5 |
+| 📑 **Actas registradas** | 6 |
 
 ---
 
@@ -47,20 +47,21 @@
 | [**Acta 3**](#acta-3-18102026) | 18/10/2026 | Debate de requisitos y casos de uso | 💬 Discord | 7/7 |
 | [**Acta 4**](#acta-4-25102026) | 25/10/2026 | Inicio del PDF del trabajo teórico | 💬 Discord | 4/7 |
 | [**Acta 5**](#acta-5-29102026) | 29/10/2026 | Continuación del escrito y tablas de planificación | 🏫 Presencial | 6/7 |
+| [**Acta 6**](#acta-6-06112026) | 06/11/2026 | Unificación del formato de la wiki | 💬 Discord | 6/7 |
 
 ---
 
 **👥 Registro de asistencia**
 
-| Integrante | A1 | A2 | A3 | A4 | A5 | Total |
-|---|:-:|:-:|:-:|:-:|:-:|:-:|
-| Fernando Gallego López · *Coordinador* | ✅ | ✅ | ✅ | ✅ | ✅ | 5/5 |
-| Diego Calcerrada Romero · *Secretario* | ✅ | ✅ | ✅ | ❌ | ✅ | 4/5 |
-| Ernesto Morales Mora | ✅ | ✅ | ✅ | ✅ | ✅ | 5/5 |
-| Ainhoa Mendoza Ruiz | ✅ | ✅ | ✅ | ✅ | ✅ | 5/5 |
-| Javier Herreros Pinilla | ✅ | ✅ | ✅ | ❌ | ❌ | 3/5 |
-| Miguel Gomez-Carreño Rodriguez-Escalona | ✅ | ✅ | ✅ | ✅ | ✅ | 5/5 |
-| Rubén Humanes de Paz | ✅ | ✅ | ✅ | ❌ | ✅ | 4/5 |
+| Integrante | A1 | A2 | A3 | A4 | A5 | A6 | Total |
+|---|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+| Fernando Gallego López · *Coordinador* | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 6/6 |
+| Diego Calcerrada Romero · *Secretario* | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | 5/6 |
+| Ernesto Morales Mora | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 6/6 |
+| Ainhoa Mendoza Ruiz | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 6/6 |
+| Javier Herreros Pinilla | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | 4/6 |
+| Miguel Gomez-Carreño Rodriguez-Escalona | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 6/6 |
+| Rubén Humanes de Paz | ✅ | ✅ | ✅ | ❌ | ✅ | ❌ | 4/6 |
 
 **Leyenda:** ✅ Asistió · ❌ No asistió
 
