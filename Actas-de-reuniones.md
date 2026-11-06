@@ -237,6 +237,42 @@ Se creó el escrito del trabajo teórico, definiendo en él los requisitos y la 
 
 ---
 
+## Acta 6 (06/11/2026)
+
+> *Modificación del formato de la wiki para unificar todas las páginas*
+
+| 📅 Fecha | ⏱️ Duración | 📍 Medio | 👥 Asistencia |
+|:-:|:-:|:-:|:-:|
+| 06/11/2026 | 50 min | Discord | 6/7 |
+
+**👥 Asistentes**
+
+- ✅ **Presentes (6):** Fernando Gallego López, Diego Calcerrada Romero, Ernesto Morales Mora, Ainhoa Mendoza Ruiz, Miguel Gomez-Carreño Rodriguez-Escalona y Javier Herreros Pinilla.
+- ❌ **Ausentes (1):** Rubén Humanes de Paz.
+
+**📋 Puntos tratados**
+
+1. Modificación de la página de inicio.
+2. Modificación de la página de actas.
+3. Modificación de la página de decisiones.
+4. Modificación de la página de equipo y roles.
+5. Modificación de la página de autoevaluación.
+6. Modificación de la página de planificación.
+7. Modificación de la página de requisitos.
+
+**🗒️ Desarrollo y acuerdos**
+
+Se han discutido los diferentes formatos que añadir a la Wiki del trabajo y se ha decidido como organizar cada página, añadiendo elementos visuales como tablas, gráficos o emoticonos que permiten al visitante de la página poder navegar por ella de forma más intuitiva.
+
+**➡️ Próximos pasos**
+
+1. Terminación de los diferentes apartados del trabajo teórico:
+ - Planificación
+ - Gestión de la configuración
+ - Gestión de la calidad
+
+---
+
 **🧾 Plantilla para nuevas actas**
 
 <details>
