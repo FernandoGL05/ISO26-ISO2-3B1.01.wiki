@@ -1,159 +1,263 @@
-Reuniones grupales 
-
-# ======== Acta 1 (4/10/2026) ========
-Reunión incial para la coordinación del equipo y elección de los roles.
-
-## Asistencia
-* Fernando Gallego López :+1: 
-* Diego Calcerrada Romero :+1:
-* Ernesto Morales Mora :+1:
-* Ainhoa Mendoza Ruiz :+1:
-* Javier Herreros Pinilla :+1:
-* Miguel Gomez-Carreño Rodriguez-Escalona :+1:
-* Rubén Humanes de Paz :+1:
-
-## Detalles 
-Elección de los roles:
-* Fernando Gallego López -> Coordinador
-* Diego calcerrada ROmero -> Secretario
-
-## Puntos clave reunión
-1. Creación del repositorio de Github
-2. Elección de los roles
-3. Revisión del proyecto
-
-## Próximos pasos
-1. Especificación de los requisitos
-2. Creación de la wiki del repositiorio
-3. Organización de las ramas  en el repositorio
-
-
-
-#  ======== Acta 2 (11/10/2026) ========
-Creación de las ramas y la wiki, especificación de los requisitos.
-
-## Asistencia
-* Fernando Gallego López :+1: 
-* Diego Calcerrada Romero :+1:
-* Ernesto Morales Mora :+1:
-* Ainhoa Mendoza Ruiz :+1:
-* Javier Herreros Pinilla :+1:
-* Miguel Gomez-Carreño Rodriguez-Escalona :+1:
-* Rubén Humanes de Paz :+1:
-
-## Detalles
+````text
+    ◢■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■◣
+  ◢╔═════════════════════════════════════════════════════════════╗◣
+  █║                                                             ║█
+  █║                  ✚  ACTAS DE REUNIONES  ✚                   ║█
+  █║                  ════════════════════════                   ║█
+  █║                                                             ║█
+  █║      ISO26-ISO2-3B1.01  ·  Ingeniería del Software II       ║█
+  █║                                                             ║█
+  █║     Registro de reuniones del equipo · Curso 2026/2027      ║█
+  █║                                                             ║█
+  ◥╚═════════════════════════════════════════════════════════════╝◤
+    ◥■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■◤
+````
  
-### Creación de las ramas
-Se han creado las ramas /develop y /features, y se ha probado a hacer pull request para comprobar que la protección de las ramas es la correcta.
-
-### Creación del DECISIONS.md
-Se ha creado un fichero DECISIONS.md en el que se va a incluir cada decisión tomada para la implementación de las funciones y el prompt introducido en el Copilot, así como la justificación de este.
-
-### Especificación de los requisitos 
-Se ha llevado a cabo una lectura conjunta del enunciado del proyecto y se han espicificado los requisitos funcionales a implementar.
-
-## Puntos clave reunión
+![Grupo](https://img.shields.io/badge/Grupo-3B1.01-8957e5?style=for-the-badge)
+![Actas](https://img.shields.io/badge/Actas-5-1f6feb?style=for-the-badge)
+![Curso](https://img.shields.io/badge/Curso-2026%2F2027-d29922?style=for-the-badge)
+ 
+[![Issues](https://img.shields.io/github/issues/FernandoGL05/ISO26-ISO2-3B1.01?style=flat-square&color=2da44e)](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/issues)
+[![Pull requests](https://img.shields.io/github/issues-pr/FernandoGL05/ISO26-ISO2-3B1.01?style=flat-square&color=8957e5)](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pulls)
+ 
+🏠 [[Inicio]]
+ 
+---
+ 
+## 🗂️ Datos generales
+ 
+| | |
+|---|---|
+| 🎯 **Coordinador** | Fernando Gallego López |
+| 📝 **Secretario** | Diego Calcerrada Romero |
+| 👥 **Integrantes** | 7 |
+| 📆 **Periodo registrado** | 04/10/2026 – 29/10/2026 |
+| 📑 **Actas registradas** | 5 |
+ 
+---
+ 
+## 📚 Índice de actas
+ 
+| Acta | Fecha | Asunto | Medio | Asistencia |
+|:-:|:-:|---|:-:|:-:|
+| [**Acta 1**](#acta-1-04102026) | 04/10/2026 | Coordinación del equipo y elección de roles | — | 7/7 |
+| [**Acta 2**](#acta-2-11102026) | 11/10/2026 | Creación de ramas y wiki, especificación de requisitos | — | 7/7 |
+| [**Acta 3**](#acta-3-18102026) | 18/10/2026 | Debate de requisitos y casos de uso | 💬 Discord | 7/7 |
+| [**Acta 4**](#acta-4-25102026) | 25/10/2026 | Inicio del PDF del trabajo teórico | 💬 Discord | 4/7 |
+| [**Acta 5**](#acta-5-29102026) | 29/10/2026 | Continuación del escrito y tablas de planificación | 🏫 Presencial | 6/7 |
+ 
+---
+ 
+## 👥 Registro de asistencia
+ 
+| Integrante | A1 | A2 | A3 | A4 | A5 | Total |
+|---|:-:|:-:|:-:|:-:|:-:|:-:|
+| Fernando Gallego López · *Coordinador* | ✅ | ✅ | ✅ | ✅ | ✅ | 5/5 |
+| Diego Calcerrada Romero · *Secretario* | ✅ | ✅ | ✅ | ❌ | ✅ | 4/5 |
+| Ernesto Morales Mora | ✅ | ✅ | ✅ | ✅ | ✅ | 5/5 |
+| Ainhoa Mendoza Ruiz | ✅ | ✅ | ✅ | ✅ | ✅ | 5/5 |
+| Javier Herreros Pinilla | ✅ | ✅ | ✅ | ❌ | ❌ | 3/5 |
+| Miguel Gomez-Carreño Rodriguez-Escalona | ✅ | ✅ | ✅ | ✅ | ✅ | 5/5 |
+| Rubén Humanes de Paz | ✅ | ✅ | ✅ | ❌ | ✅ | 4/5 |
+ 
+**Leyenda:** ✅ Asistió · ❌ No asistió
+ 
+---
+ 
+## Acta 1 (04/10/2026)
+ 
+> *Reunión inicial para la coordinación del equipo y la elección de los roles.*
+ 
+| 📅 Fecha | ⏱️ Duración | 📍 Medio | 👥 Asistencia |
+|:-:|:-:|:-:|:-:|
+| 04/10/2026 | *No registrada* | *No registrado* | 7/7 |
+ 
+### 👥 Asistentes
+ 
+✅ Asistencia completa: los siete integrantes del grupo.
+ 
+### 📋 Puntos tratados
+ 
+1. Creación del repositorio de GitHub.
+2. Elección de los roles.
+3. Revisión del proyecto.
+### 🗒️ Desarrollo y acuerdos
+ 
+Elección de los roles del equipo:
+ 
+| Integrante | Rol |
+|---|---|
+| Fernando Gallego López | 🎯 Coordinador |
+| Diego Calcerrada Romero | 📝 Secretario |
+ 
+### ➡️ Próximos pasos
+ 
+1. Especificación de los requisitos.
+2. Creación de la wiki del repositorio.
+3. Organización de las ramas en el repositorio.
+---
+ 
+## Acta 2 (11/10/2026)
+ 
+> *Creación de las ramas y la wiki, y especificación de los requisitos.*
+ 
+| 📅 Fecha | ⏱️ Duración | 📍 Medio | 👥 Asistencia |
+|:-:|:-:|:-:|:-:|
+| 11/10/2026 | *No registrada* | *No registrado* | 7/7 |
+ 
+### 👥 Asistentes
+ 
+✅ Asistencia completa: los siete integrantes del grupo.
+ 
+### 📋 Puntos tratados
+ 
 1. Creación de las ramas.
-2. Creación del DECIIONS.md
-3. Especificación requisitos.
-
-## Próximos pasos
-1. Creación de los diagramas de casos de uso
-2. Planificación de las iteraciones
-
-
-
-#  ======== Acta 3 (18/10/2026) ========
-Debate requisitos y CDU.
-
-## Asistencia
-* Fernando Gallego López :+1: 
-* Diego Calcerrada Romero :+1:
-* Ernesto Morales Mora :+1:
-* Ainhoa Mendoza Ruiz :+1:
-* Javier Herreros Pinilla :+1:
-* Miguel Gomez-Carreño Rodriguez-Escalona :+1:
-* Rubén Humanes de Paz :+1:
-
-## Reunión
-Duración: 1h
-Medio: Discord
-
-## Detalles
+2. Creación del `DECISIONS.md`.
+3. Especificación de requisitos.
+### 🗒️ Desarrollo y acuerdos
+ 
+**🌿 Creación de las ramas**
+Se han creado las ramas `develop` y `features`, y se ha probado a hacer un *pull request* para comprobar que la protección de las ramas es la correcta.
+ 
+**⚖️ Creación del `DECISIONS.md`**
+Se ha creado un fichero `DECISIONS.md` en el que se recogerá cada decisión tomada para la implementación de las funciones y el *prompt* introducido en Copilot, así como su justificación.
+ 
+**📋 Especificación de los requisitos**
+Se ha llevado a cabo una lectura conjunta del enunciado del proyecto y se han especificado los requisitos funcionales a implementar.
+ 
+### ➡️ Próximos pasos
+ 
+1. Creación de los diagramas de casos de uso.
+2. Planificación de las iteraciones.
+---
+ 
+## Acta 3 (18/10/2026)
+ 
+> *Debate de requisitos y casos de uso (CDU).*
+ 
+| 📅 Fecha | ⏱️ Duración | 📍 Medio | 👥 Asistencia |
+|:-:|:-:|:-:|:-:|
+| 18/10/2026 | 1 h | Discord | 7/7 |
+ 
+### 👥 Asistentes
+ 
+✅ Asistencia completa: los siete integrantes del grupo.
+ 
+### 📋 Puntos tratados
+ 
+1. Reducción de los requisitos a 24-26, en lugar de los 38 iniciales.
+2. Anotación de las dudas sobre el enunciado.
+### 🗒️ Desarrollo y acuerdos
+ 
 Se han debatido los diferentes casos de uso entre los miembros del equipo para llegar a un planteamiento común.
-Se ha concretado la división de los CDU en cliente-servidor, con la necesidad de indicar las acciones del cliente y el servidor en el mismo caso de uso.
-
-## Puntos clave reunión
-1. Se han reducido los requisitos a 24-26 en lugar de los 38 iniciales.
-2. Se han apuntado las dudas sobre el enunciado.
-
-## Próximos pasos
+ 
+> [!IMPORTANT]
+> **Acuerdo:** los CDU se dividen en **cliente-servidor**, indicando las acciones del cliente y del servidor en el mismo caso de uso.
+ 
+### ➡️ Próximos pasos
+ 
 1. Concretar los CDU 03 y 06.
 2. Concretar qué se entiende por informes operativos.
 3. Indicar el esfuerzo de cada CDU de cara a la planificación.
 4. Realizar la planificación.
-5. Terminar diagramas de CDU.
-
-#  ======== Acta 4 (25/10/2026) ========
-Inicio del pdf del trabajo teórico de teoría
-
-## Asistencia
-* Fernando Gallego López 👍  
-* Diego Calcerrada Romero 👎 
-* Ernesto Morales Mora 👍 
-* Ainhoa Mendoza Ruiz 👍 
-* Javier Herreros Pinilla 👎 
-* Miguel Gomez-Carreño Rodriguez-Escalona 👍 
-* Rubén Humanes de Paz 👎 
-
-## Reunión
-Duración: 2h
-Medio: Discord
-
-## Detalles
-Se empezó a debatir sobre cómo se podría realizar el trabajo teórico.
-Se ubicaron los requisitos en las diferentes etapas del proyecto.
-Se realizó una estimación de tiempo para cada requisito.
-
-### Creación del documento
+5. Terminar los diagramas de CDU.
+---
+ 
+## Acta 4 (25/10/2026)
+ 
+> *Inicio del PDF del trabajo teórico.*
+ 
+| 📅 Fecha | ⏱️ Duración | 📍 Medio | 👥 Asistencia |
+|:-:|:-:|:-:|:-:|
+| 25/10/2026 | 2 h | Discord | 4/7 |
+ 
+### 👥 Asistentes
+ 
+- ✅ **Presentes (4):** Fernando Gallego López, Ernesto Morales Mora, Ainhoa Mendoza Ruiz y Miguel Gomez-Carreño Rodriguez-Escalona.
+- ❌ **Ausentes (3):** Diego Calcerrada Romero, Javier Herreros Pinilla y Rubén Humanes de Paz.
+### 📋 Puntos tratados
+ 
+1. Ubicación de los requisitos en las etapas del proyecto.
+2. Estimación de tiempo para cada requisito.
+### 🗒️ Desarrollo y acuerdos
+ 
+- Se empezó a debatir cómo realizar el trabajo teórico.
+- Se ubicaron los requisitos en las diferentes etapas del proyecto.
+- Se realizó una estimación de tiempo para cada requisito.
+**📄 Creación del documento**
 Se creó el escrito del trabajo teórico, definiendo en él los requisitos y la planificación del proyecto a desarrollar.
-
-## Puntos clave reunión.
-1. Ubicación de requisitos en las etapas
-2. Estimación de tiempo para cada requisito
-
-## Próximos pasos
-1. Realizar tablas de planificación.
+ 
+### ➡️ Próximos pasos
+ 
+1. Realizar las tablas de planificación.
 2. Empezar el apartado de gestión de la configuración.
 3. Empezar el apartado de control de calidad.
-
-#  ======== Acta 5 (29/10/2026) ========
-Reunión presencial para continuar la elaboración del escrito
-
-## Asistencia
-* Fernando Gallego López :+1: 
-* Diego Calcerrada Romero :+1: 
-* Ernesto Morales Mora :+1: 
-* Ainhoa Mendoza Ruiz :+1: 
-* Javier Herreros Pinilla 👎
-* Miguel Gomez-Carreño Rodriguez-Escalona :+1: 
-* Rubén Humanes de Paz :+1: 
-
-## Reunión
-Duración: 2:30h
-
-Medio: Presencial
-
-## Detalles
-Discutir sobre el modo de realización de las tablas.
-Asignar las diferentes horas de trabajo a cada miembro del grupo.
-Realizar las tablas del cliente.
-Realizar las tablas del servidor.
-
-## Puntos clave reunión
-Realización de tablas de planificación.
-
-## Próximos pasos
-1.Revisión del trabajo realizado hasta el momento
-
-2.Diagramas de casos de uso 
+---
+ 
+## Acta 5 (29/10/2026)
+ 
+> *Reunión presencial para continuar la elaboración del escrito.*
+ 
+| 📅 Fecha | ⏱️ Duración | 📍 Medio | 👥 Asistencia |
+|:-:|:-:|:-:|:-:|
+| 29/10/2026 | 2 h 30 min | Presencial | 6/7 |
+ 
+### 👥 Asistentes
+ 
+- ✅ **Presentes (6):** Fernando Gallego López, Diego Calcerrada Romero, Ernesto Morales Mora, Ainhoa Mendoza Ruiz, Miguel Gomez-Carreño Rodriguez-Escalona y Rubén Humanes de Paz.
+- ❌ **Ausente (1):** Javier Herreros Pinilla.
+### 📋 Puntos tratados
+ 
+1. Realización de las tablas de planificación.
+### 🗒️ Desarrollo y acuerdos
+ 
+- Se discutió el modo de realización de las tablas.
+- Se asignaron las horas de trabajo a cada miembro del grupo.
+- Se realizaron las tablas del cliente.
+- Se realizaron las tablas del servidor.
+### ➡️ Próximos pasos
+ 
+1. Revisión del trabajo realizado hasta el momento.
+2. Diagramas de casos de uso.
+---
+ 
+## 🧾 Plantilla para nuevas actas
+ 
+<details>
+<summary>Desplegar plantilla</summary>
+````markdown
+## Acta N (DD/MM/AAAA)
+ 
+> *Asunto de la reunión.*
+ 
+| 📅 Fecha | ⏱️ Duración | 📍 Medio | 👥 Asistencia |
+|:-:|:-:|:-:|:-:|
+| DD/MM/AAAA | X h | Discord / Presencial | N/7 |
+ 
+### 👥 Asistentes
+ 
+- ✅ **Presentes (N):** ...
+- ❌ **Ausentes (N):** ...
+ 
+### 📋 Puntos tratados
+ 
+1. ...
+ 
+### 🗒️ Desarrollo y acuerdos
+ 
+...
+ 
+### ➡️ Próximos pasos
+ 
+1. ...
+````
+ 
+</details>
+> [!NOTE]
+> Los compromisos de cada acta se vinculan a sus [issues](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/issues) correspondientes. Cada nueva acta debe añadirse también al índice, al registro de asistencia y al contador de actas.
+ 
+````text
+────────────────────────────────────────────────────────────────
+  ISO26-ISO2-3B1.01  ·  Última actualización: 06/11/2026
+────────────────────────────────────────────────────────────────
+````
