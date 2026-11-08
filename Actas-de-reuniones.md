@@ -276,13 +276,13 @@ Se han discutido los diferentes formatos que añadir a la Wiki del trabajo y se 
 
 ---
 
-## Acta 7 (08/11/2006)
+## Acta 7 (08/11/2026)
 
 > *Avance trabajo teórico.*
 
 | 📅 Fecha | ⏱️ Duración | 📍 Medio | 👥 Asistencia |
 |:-:|:-:|:-:|:-:|
-| 08/11/2006 | 2 h | Discord | 7/7 |
+| 08/11/2026 | 2 h | Discord | 7/7 |
 
 **👥 Asistentes**
 
