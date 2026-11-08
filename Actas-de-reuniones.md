@@ -15,6 +15,7 @@
 </pre>
 </div>
 
+
 ![Grupo](https://img.shields.io/badge/Grupo-3B1.01-8957e5?style=for-the-badge)
 ![Actas](https://img.shields.io/badge/Actas-5-1f6feb?style=for-the-badge)
 ![Curso](https://img.shields.io/badge/Curso-2026%2F2027-d29922?style=for-the-badge)
@@ -48,20 +49,21 @@
 | [**Acta 4**](#acta-4-25102026) | 25/10/2026 | Inicio del PDF del trabajo teórico | 💬 Discord | 4/7 |
 | [**Acta 5**](#acta-5-29102026) | 29/10/2026 | Continuación del escrito y tablas de planificación | 🏫 Presencial | 6/7 |
 | [**Acta 6**](#acta-6-06112026) | 06/11/2026 | Unificación del formato de la wiki | 💬 Discord | 6/7 |
+| [**Acta 7**](#acta-7-08112026) | 08/11/2026 | Avance del trabajo teórico | 💬 Discord | 7/7 |
 
 ---
 
 **👥 Registro de asistencia**
 
-| Integrante | A1 | A2 | A3 | A4 | A5 | A6 | Total |
-|---|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-| Fernando Gallego López · *Coordinador* | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 6/6 |
-| Diego Calcerrada Romero · *Secretario* | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | 5/6 |
-| Ernesto Morales Mora | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 6/6 |
-| Ainhoa Mendoza Ruiz | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 6/6 |
-| Javier Herreros Pinilla | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | 4/6 |
-| Miguel Gomez-Carreño Rodriguez-Escalona | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 6/6 |
-| Rubén Humanes de Paz | ✅ | ✅ | ✅ | ❌ | ✅ | ❌ | 4/6 |
+| Integrante | A1 | A2 | A3 | A4 | A5 | A6 | A7 | Total |
+|---|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+| Fernando Gallego López · *Coordinador* | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 7/7 |
+| Diego Calcerrada Romero · *Secretario* | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | 6/7 |
+| Ernesto Morales Mora | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 7/7 |
+| Ainhoa Mendoza Ruiz | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 7/7 |
+| Javier Herreros Pinilla | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | 5/7 |
+| Miguel Gomez-Carreño Rodriguez-Escalona | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 7/7 |
+| Rubén Humanes de Paz | ✅ | ✅ | ✅ | ❌ | ✅ | ❌ | ✅ | 5/7 |
 
 **Leyenda:** ✅ Asistió · ❌ No asistió
 
@@ -271,6 +273,36 @@ Se han discutido los diferentes formatos que añadir a la Wiki del trabajo y se 
  - Planificación
  - Gestión de la configuración
  - Gestión de la calidad
+
+---
+
+## Acta 7 (08/11/2006)
+
+> *Avance trabajo teórico.*
+
+| 📅 Fecha | ⏱️ Duración | 📍 Medio | 👥 Asistencia |
+|:-:|:-:|:-:|:-:|
+| 08/11/2006 | 2 h | Discord | 7/7 |
+
+**👥 Asistentes**
+
+✅ Asistencia completa: los siete integrantes del grupo.
+
+**📋 Puntos tratados**
+
+1. Finalización de la gestión de la configuración.
+2. Finalización de la planificación.
+3. Avance de la gestión de calidad
+
+**🗒️ Desarrollo y acuerdos**
+
+Se han acabado los apartados de gestión de la configuración, definiendo todos los puntos del plan de CM, y la planificación del desarrollo del proyecto; queda pendiente de revisar la gestión de calidad para llevar a cabo la entrega final del trabajo teórico.
+
+**➡️ Próximos pasos**
+
+1. Revisión final de la gestión de calidad.
+2. Entrega del trabajo teórico.
+
 
 ---
 
