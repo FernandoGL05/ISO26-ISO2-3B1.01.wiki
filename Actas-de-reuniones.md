@@ -75,7 +75,7 @@
 
 | 📅 Fecha | ⏱️ Duración | 📍 Medio | 👥 Asistencia |
 |:-:|:-:|:-:|:-:|
-| 04/10/2026 | *No registrada* | *No registrado* | 7/7 |
+| 04/10/2026 | *No registrada* | Discord | 7/7 |
 
 **👥 Asistentes**
 
@@ -110,7 +110,7 @@ Elección de los roles del equipo:
 
 | 📅 Fecha | ⏱️ Duración | 📍 Medio | 👥 Asistencia |
 |:-:|:-:|:-:|:-:|
-| 11/10/2026 | *No registrada* | *No registrado* | 7/7 |
+| 11/10/2026 | *No registrada* | Discord | 7/7 |
 
 **👥 Asistentes**
 
