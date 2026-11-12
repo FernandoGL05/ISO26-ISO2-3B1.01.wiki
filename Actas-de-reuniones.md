@@ -50,20 +50,22 @@
 | [**Acta 5**](#acta-5-29102026) | 29/10/2026 | Continuación del escrito y tablas de planificación | 🏫 Presencial | 6/7 |
 | [**Acta 6**](#acta-6-06112026) | 06/11/2026 | Unificación del formato de la wiki | 💬 Discord | 6/7 |
 | [**Acta 7**](#acta-7-08112026) | 08/11/2026 | Avance del trabajo teórico | 💬 Discord | 7/7 |
+| [**Acta 8**](#acta-8-12112026) | 12/11/2026 | Finalización del trabajo teórico | 💬 Discord | 7/7 |
 
 ---
 
 **👥 Registro de asistencia**
 
-| Integrante | A1 | A2 | A3 | A4 | A5 | A6 | A7 | Total |
-|---|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-| Fernando Gallego López · *Coordinador* | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 7/7 |
-| Diego Calcerrada Romero · *Secretario* | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | 6/7 |
-| Ernesto Morales Mora | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 7/7 |
-| Ainhoa Mendoza Ruiz | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 7/7 |
-| Javier Herreros Pinilla | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | 5/7 |
-| Miguel Gomez-Carreño Rodriguez-Escalona | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 7/7 |
-| Rubén Humanes de Paz | ✅ | ✅ | ✅ | ❌ | ✅ | ❌ | ✅ | 5/7 |
+| Integrante | A1 | A2 | A3 | A4 | A5 | A6 | A7 | A8 | Total |
+|---|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+| Fernando Gallego López · *Coordinador* | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 8/8 |
+| Diego Calcerrada Romero · *Secretario* | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | 7/8 |
+| Ernesto Morales Mora | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 8/8 |
+| Ainhoa Mendoza Ruiz | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 8/8 |
+| Javier Herreros Pinilla | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | 6/8 |
+| Miguel Gomez-Carreño Rodriguez-Escalona | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 8/8 |
+| Rubén Humanes de Paz | ✅ | ✅ | ✅ | ❌ | ✅ | ❌ | ✅ | ✅ | 6/8 |
+
 
 **Leyenda:** ✅ Asistió · ❌ No asistió
 
@@ -303,6 +305,33 @@ Se han acabado los apartados de gestión de la configuración, definiendo todos 
 1. Revisión final de la gestión de calidad.
 2. Entrega del trabajo teórico.
 
+---
+
+## Acta 8 (12/11/2026)
+
+> *Finalización del trabajo teórico. *
+
+| 📅 Fecha | ⏱️ Duración | 📍 Medio | 👥 Asistencia |
+|:-:|:-:|:-:|:-:|
+| 12/11/226 | 1 h | Discord | 7/7 |
+
+**👥 Asistentes**
+
+✅ Asistencia completa: los siete integrantes del grupo.
+
+**📋 Puntos tratados**
+
+1. Revisión final de la gestión de calidad.
+2. Entrega del trabajo teórico.
+
+**🗒️ Desarrollo y acuerdos**
+
+Se ha revisado el trabajo teórico para aclarar conceptos y detectar posibles errores.
+Se ha hecho la entrega del hito 1 trabajo teórico a fecha de 12/11/2026.
+
+**➡️ Próximos pasos**
+
+< A esperas del hito 2 del trabajo e implementación >
 
 ---
 
@@ -345,6 +374,6 @@ Se han acabado los apartados de gestión de la configuración, definiendo todos 
 
 ````text
 ────────────────────────────────────────────────────────────────
-  ISO26-ISO2-3B1.01  ·  Última actualización: 06/11/2026
+  ISO26-ISO2-3B1.01  ·  Última actualización: 12/11/2026
 ────────────────────────────────────────────────────────────────
 ````
