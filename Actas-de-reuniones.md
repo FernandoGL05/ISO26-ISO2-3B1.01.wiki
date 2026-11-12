@@ -1,23 +1,23 @@
 <div align="center">
 <pre>
    ◢■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■◣
-  ◢╔══════════════════════════════════════════════════════════════╗◣
-  █║                                                              ║█
-  █║                   ✚  ACTAS DE REUNIONES  ✚                  ║█
-  █║                   ════════════════════════                   ║█
-  █║                                                              ║█
-  █║       ISO26-ISO2-3B1.01  ·  Ingeniería del Software II       ║█
-  █║                                                              ║█
-  █║      Registro de reuniones del equipo · Curso 2026/2027      ║█
-  █║                                                              ║█
-  ◥╚══════════════════════════════════════════════════════════════╝◤
+  ◢╔═══════════════════════════════════════════════════════════════╗◣
+  █║                                                               ║█
+  █║                   ✚  ACTAS DE REUNIONES  ✚                    ║█
+  █║                   ════════════════════════                    ║█
+  █║                                                               ║█
+  █║       ISO26-ISO2-3B1.01  ·  Ingeniería del Software II        ║█
+  █║                                                               ║█
+  █║      Registro de reuniones del equipo · Curso 2026/2027       ║█
+  █║                                                               ║█
+  ◥╚═══════════════════════════════════════════════════════════════╝◤
    ◥■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■◤
 </pre>
 </div>
 
 
 ![Grupo](https://img.shields.io/badge/Grupo-3B1.01-8957e5?style=for-the-badge)
-![Actas](https://img.shields.io/badge/Actas-5-1f6feb?style=for-the-badge)
+![Actas](https://img.shields.io/badge/Actas-8-1f6feb?style=for-the-badge)
 ![Curso](https://img.shields.io/badge/Curso-2026%2F2027-d29922?style=for-the-badge)
 
 [![Issues](https://img.shields.io/github/issues/FernandoGL05/ISO26-ISO2-3B1.01?style=flat-square&color=2da44e)](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/issues)
@@ -35,7 +35,7 @@
 | 📝 **Secretario** | Diego Calcerrada Romero |
 | 👥 **Integrantes** | 7 |
 | 📆 **Periodo registrado** | 04/10/2026 – 29/10/2026 |
-| 📑 **Actas registradas** | 6 |
+| 📑 **Actas registradas** | 8 |
 
 ---
 
