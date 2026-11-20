@@ -35,7 +35,7 @@
 | 📝 **Secretario** | Diego Calcerrada Romero |
 | 👥 **Integrantes** | 7 |
 | 📆 **Periodo registrado** | 04/10/2026 – 29/10/2026 |
-| 📑 **Actas registradas** | 8 |
+| 📑 **Actas registradas** | 9 |
 
 ---
 
