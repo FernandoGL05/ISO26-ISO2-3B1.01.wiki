@@ -17,7 +17,7 @@
 
 
 ![Grupo](https://img.shields.io/badge/Grupo-3B1.01-8957e5?style=for-the-badge)
-![Actas](https://img.shields.io/badge/Actas-8-1f6feb?style=for-the-badge)
+![Actas](https://img.shields.io/badge/Actas-9-1f6feb?style=for-the-badge)
 ![Curso](https://img.shields.io/badge/Curso-2026%2F2027-d29922?style=for-the-badge)
 
 [![Issues](https://img.shields.io/github/issues/FernandoGL05/ISO26-ISO2-3B1.01?style=flat-square&color=2da44e)](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/issues)
@@ -51,20 +51,22 @@
 | [**Acta 6**](#acta-6-06112026) | 06/11/2026 | Unificación del formato de la wiki | 💬 Discord | 6/7 |
 | [**Acta 7**](#acta-7-08112026) | 08/11/2026 | Avance del trabajo teórico | 💬 Discord | 7/7 |
 | [**Acta 8**](#acta-8-12112026) | 12/11/2026 | Finalización del trabajo teórico | 💬 Discord | 7/7 |
+| [**Acta 9**](#acta-9-18112026) | 18/11/2026 | Implementación del CDU 1 | 💬 Discord | 7/7 |
 
 ---
 
 **👥 Registro de asistencia**
 
-| Integrante | A1 | A2 | A3 | A4 | A5 | A6 | A7 | A8 | Total |
-|---|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-| Fernando Gallego López · *Coordinador* | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 8/8 |
-| Diego Calcerrada Romero · *Secretario* | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | 7/8 |
-| Ernesto Morales Mora | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 8/8 |
-| Ainhoa Mendoza Ruiz | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 8/8 |
-| Javier Herreros Pinilla | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | 6/8 |
-| Miguel Gomez-Carreño Rodriguez-Escalona | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 8/8 |
-| Rubén Humanes de Paz | ✅ | ✅ | ✅ | ❌ | ✅ | ❌ | ✅ | ✅ | 6/8 |
+| Integrante | A1 | A2 | A3 | A4 | A5 | A6 | A7 | A8 | A9 | Total |
+|---|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+| Fernando Gallego López · *Coordinador* | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 9/9 |
+| Diego Calcerrada Romero · *Secretario* | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | 8/9 |
+| Ernesto Morales Mora | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 9/9 |
+| Ainhoa Mendoza Ruiz | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 9/9 |
+| Javier Herreros Pinilla | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | 7/9 |
+| Miguel Gomez-Carreño Rodriguez-Escalona | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 9/9 |
+| Rubén Humanes de Paz | ✅ | ✅ | ✅ | ❌ | ✅ | ❌ | ✅ | ✅ | ✅ | 7/9 |
+ 
 
 
 **Leyenda:** ✅ Asistió · ❌ No asistió
@@ -332,6 +334,32 @@ Se ha hecho la entrega del hito 1 trabajo teórico a fecha de 12/11/2026.
 **➡️ Próximos pasos**
 
 < A esperas del hito 2 del trabajo e implementación >
+
+---
+
+## Acta 9 (18/11/2026)
+
+> *Asunto de la reunión.*
+
+| 📅 Fecha | ⏱️ Duración | 📍 Medio | 👥 Asistencia |
+|:-:|:-:|:-:|:-:|
+| 18/11/2026 | 2 h | Discord | 7/7 |
+
+**👥 Asistentes**
+
+✅ Asistencia completa: los siete integrantes del grupo.
+
+**📋 Puntos tratados**
+
+1. Implementación del código del CDU 1
+
+**🗒️ Desarrollo y acuerdos**
+
+Se ha creado el código correspondiente para el CDU 1 tanto como para cliente como para servidor.
+
+**➡️ Próximos pasos**
+
+1. Implementación de los siguientes casos de uso (CDU2)
 
 ---
 
