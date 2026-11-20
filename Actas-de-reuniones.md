@@ -51,7 +51,7 @@
 | [**Acta 6**](#acta-6-06112026) | 06/11/2026 | Unificación del formato de la wiki | 💬 Discord | 6/7 |
 | [**Acta 7**](#acta-7-08112026) | 08/11/2026 | Avance del trabajo teórico | 💬 Discord | 7/7 |
 | [**Acta 8**](#acta-8-12112026) | 12/11/2026 | Finalización del trabajo teórico | 💬 Discord | 7/7 |
-| [**Acta 9**](#acta-9-18112026) | 18/11/2026 | Implementación del CDU 1 | 💬 Discord | 7/7 |
+| [**Acta 9**](#acta-9-19112026) | 19/11/2026 | Implementación del CDU 1 | 💬 Discord | 7/7 |
 
 ---
 
@@ -337,13 +337,13 @@ Se ha hecho la entrega del hito 1 trabajo teórico a fecha de 12/11/2026.
 
 ---
 
-## Acta 9 (18/11/2026)
+## Acta 9 (19/11/2026)
 
 > *Asunto de la reunión.*
 
 | 📅 Fecha | ⏱️ Duración | 📍 Medio | 👥 Asistencia |
 |:-:|:-:|:-:|:-:|
-| 18/11/2026 | 2 h | Discord | 7/7 |
+| 19/11/2026 | 2 h | Discord | 7/7 |
 
 **👥 Asistentes**
 
