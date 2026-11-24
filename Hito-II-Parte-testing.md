@@ -8,9 +8,9 @@ Cada pareja implementa uno de los tres programas. Cada programa vive en su propi
  
 | Problema | Pareja | Repositorio | Rama de código |
 |----------|--------|-------------|----------------|
-| 1 | @usuario1, @usuario2 | [ISO2-2026-GrupoA01-Testing-P1](https://github.com/ORGANIZACION/ISO2-2026-GrupoA01-Testing-P1) | `develop` |
-| 2 | @usuario3, @usuario4 | [ISO2-2026-GrupoA01-Testing-P2](https://github.com/ORGANIZACION/ISO2-2026-GrupoA01-Testing-P2) | `develop` |
-| 3 | @usuario5, @usuario6 | [ISO2-2026-GrupoA01-Testing-P3](https://github.com/ORGANIZACION/ISO2-2026-GrupoA01-Testing-P3) | `develop` |
+| 1 | @usuario1, @usuario2 | [ISO2-2026-GrupoA01-Testing-P1](https://github.com/diego-cr-code/ISO2-2026-GrupoB101-Testing-P1) | `develop` |
+| 2 | @usuario3, @usuario4 | [ISO2-2026-GrupoA01-Testing-P2](https://github.com/diego-cr-code/ISO2-2026-GrupoB101-Testing-P2) | `develop` |
+| 3 | @usuario5, @usuario6 | [ISO2-2026-GrupoA01-Testing-P3](https://github.com/diego-cr-code/ISO2-2026-GrupoB101-Testing-P3) | `develop` |
 
 ## 2. Estructura Maven de referencia
  
