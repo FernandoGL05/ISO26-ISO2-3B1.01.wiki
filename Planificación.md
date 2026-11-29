@@ -1,10 +1,22 @@
 <div align="center">
-
-# 📅 Planificación del proyecto con IA
-**Sistema de Gestión de Radiodiagnóstico · SESCAM**  
-Ingeniería del Software II · Grupo 3B1.01 · Curso 2026/2027
-
+<pre>
+    ◢■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■◣
+  ◢╔════════════════════════════════════════════════════════════╗◣
+  █║                                                             ║█
+  █║               📅  PLANIFICACIÓN DEL PROYECTO  📅            ║█
+  █║               ══════════════════════════════                ║█
+  █║                                                             ║█
+  █║       SISTEMA DE GESTIÓN DE RADIODIAGNÓSTICO · SESCAM       ║█
+  █║                                                             ║█
+  █║       Ingeniería del Software II  ·  Curso 2026/2027        ║█
+  █║       Grupo 3B1.01                                          ║█
+  █║                                                             ║█
+  ◥╚════════════════════════════════════════════════════════════╝◤
+    ◥■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■◤
+</pre>
 </div>
+
+## 📅 Planificación del proyecto
 
 ## Organización y objetivo
 
