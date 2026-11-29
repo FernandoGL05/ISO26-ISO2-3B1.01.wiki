@@ -17,9 +17,9 @@
 
 
 ![Grupo](https://img.shields.io/badge/Grupo-3B1.01-8957e5?style=for-the-badge)
-![Actas](https://img.shields.io/badge/Actas-9-1f6feb?style=for-the-badge)
+![Actas](https://img.shields.io/badge/Actas-10-1f6feb?style=for-the-badge)
 ![Curso](https://img.shields.io/badge/Curso-2026%2F2027-d29922?style=for-the-badge)
-
+ 
 [![Issues](https://img.shields.io/github/issues/FernandoGL05/ISO26-ISO2-3B1.01?style=flat-square&color=2da44e)](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/issues)
 [![Pull requests](https://img.shields.io/github/issues-pr/FernandoGL05/ISO26-ISO2-3B1.01?style=flat-square&color=8957e5)](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pulls)
 
@@ -35,7 +35,7 @@
 | 📝 **Secretario** | Diego Calcerrada Romero |
 | 👥 **Integrantes** | 7 |
 | 📆 **Periodo registrado** | 04/10/2026 – 29/10/2026 |
-| 📑 **Actas registradas** | 9 |
+| 📑 **Actas registradas** | 10 |
 
 ---
 
@@ -52,23 +52,22 @@
 | [**Acta 7**](#acta-7-08112026) | 08/11/2026 | Avance del trabajo teórico | 💬 Discord | 7/7 |
 | [**Acta 8**](#acta-8-12112026) | 12/11/2026 | Finalización del trabajo teórico | 💬 Discord | 7/7 |
 | [**Acta 9**](#acta-9-19112026) | 19/11/2026 | Implementación del CDU 1 | 💬 Discord | 7/7 |
+| [**Acta 10**](#acta-10-29112026) | 29/11/2026 | Actualización de la wiki, etiquetas de los CDU y creación de agente.md | 💬 Discord | 7/7 |
 
 ---
 
 **👥 Registro de asistencia**
 
-| Integrante | A1 | A2 | A3 | A4 | A5 | A6 | A7 | A8 | A9 | Total |
-|---|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-| Fernando Gallego López · *Coordinador* | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 9/9 |
-| Diego Calcerrada Romero · *Secretario* | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | 8/9 |
-| Ernesto Morales Mora | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 9/9 |
-| Ainhoa Mendoza Ruiz | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 9/9 |
-| Javier Herreros Pinilla | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | 7/9 |
-| Miguel Gomez-Carreño Rodriguez-Escalona | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 9/9 |
-| Rubén Humanes de Paz | ✅ | ✅ | ✅ | ❌ | ✅ | ❌ | ✅ | ✅ | ✅ | 7/9 |
+| Integrante | A1 | A2 | A3 | A4 | A5 | A6 | A7 | A8 | A9 | A10 | Total |
+|---|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+| Fernando Gallego López · *Coordinador* | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 10/10 |
+| Diego Calcerrada Romero · *Secretario* | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 9/10 |
+| Ernesto Morales Mora | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 10/10 |
+| Ainhoa Mendoza Ruiz | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 10/10 |
+| Javier Herreros Pinilla | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | 8/10 |
+| Miguel Gomez-Carreño Rodriguez-Escalona | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 10/10 |
+| Rubén Humanes de Paz | ✅ | ✅ | ✅ | ❌ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | 8/10 |
  
-
-
 **Leyenda:** ✅ Asistió · ❌ No asistió
 
 ---
@@ -339,7 +338,7 @@ Se ha hecho la entrega del hito 1 trabajo teórico a fecha de 12/11/2026.
 
 ## Acta 9 (19/11/2026)
 
-> *Asunto de la reunión.*
+> *Implementación del CDU 1*
 
 | 📅 Fecha | ⏱️ Duración | 📍 Medio | 👥 Asistencia |
 |:-:|:-:|:-:|:-:|
@@ -360,6 +359,35 @@ Se ha creado el código correspondiente para el CDU 1 tanto como para cliente co
 **➡️ Próximos pasos**
 
 1. Implementación de los siguientes casos de uso (CDU2)
+
+---
+## Acta 10 (29/11/2026)
+
+> *Actualización de la wiki, corrección de las etiquetas de los CDU y creación de agente.md.*
+
+| 📅 Fecha | ⏱️ Duración | 📍 Medio | 👥 Asistencia |
+|:-:|:-:|:-:|:-:|
+| 29/11/2026 | 1,5 h | Discord | 7/7 |
+
+**👥 Asistentes**
+
+✅ Asistencia completa: los siete integrantes del grupo.
+
+**📋 Puntos tratados**
+
+1. Actualización de la planificación.
+2. Actualización Gestión de la calidad en la wiki.
+3. Parche de arreglo de la etiqueta de los CDU 11, 12 y 13.
+4. Creación de agente.md
+
+**🗒️ Desarrollo y acuerdos**
+
+Se han actualizado las páginas de planificación y gestión de la planificación con los últimos contenidos y arreglos del trabajo. Se han arreglado las etiquetas de los CDU 11, 12 y 13 que anteriormente aparecían como CDU 10, 11 y 12. 
+Se ha añadido agente.md para aprovechar los prompts que los miembros del equipo vean útiles, esto permite que otros miembros hagan uso de ellos para trabajar de forma más eficiente.
+
+**➡️ Próximos pasos**
+
+1. Implementación de los CDU restantes.
 
 ---
 
