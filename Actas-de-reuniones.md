@@ -17,7 +17,7 @@
 
 
 ![Grupo](https://img.shields.io/badge/Grupo-3B1.01-8957e5?style=for-the-badge)
-![Actas](https://img.shields.io/badge/Actas-10-1f6feb?style=for-the-badge)
+![Actas](https://img.shields.io/badge/Actas-11-1f6feb?style=for-the-badge)
 ![Curso](https://img.shields.io/badge/Curso-2026%2F2027-d29922?style=for-the-badge)
  
 [![Issues](https://img.shields.io/github/issues/FernandoGL05/ISO26-ISO2-3B1.01?style=flat-square&color=2da44e)](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/issues)
@@ -35,7 +35,7 @@
 | 📝 **Secretario** | Diego Calcerrada Romero |
 | 👥 **Integrantes** | 7 |
 | 📆 **Periodo registrado** | 04/10/2026 – 29/10/2026 |
-| 📑 **Actas registradas** | 10 |
+| 📑 **Actas registradas** | 11 |
 
 ---
 
@@ -53,20 +53,21 @@
 | [**Acta 8**](#acta-8-12112026) | 12/11/2026 | Finalización del trabajo teórico | 💬 Discord | 7/7 |
 | [**Acta 9**](#acta-9-19112026) | 19/11/2026 | Implementación del CDU 1 | 💬 Discord | 7/7 |
 | [**Acta 10**](#acta-10-29112026) | 29/11/2026 | Actualización de la wiki, etiquetas de los CDU y creación de agente.md | 💬 Discord | 7/7 |
+| [**Acta 11**](#acta-11-04122026) | 04/12/2026 | Release, versionado, diagramas de análisis y diseño y corrección de calidad | 💬 Discord | 7/7 |
 
 ---
 
 **👥 Registro de asistencia**
 
-| Integrante | A1 | A2 | A3 | A4 | A5 | A6 | A7 | A8 | A9 | A10 | Total |
-|---|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-| Fernando Gallego López · *Coordinador* | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 10/10 |
-| Diego Calcerrada Romero · *Secretario* | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 9/10 |
-| Ernesto Morales Mora | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 10/10 |
-| Ainhoa Mendoza Ruiz | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 10/10 |
-| Javier Herreros Pinilla | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | 8/10 |
-| Miguel Gomez-Carreño Rodriguez-Escalona | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 10/10 |
-| Rubén Humanes de Paz | ✅ | ✅ | ✅ | ❌ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | 8/10 |
+| Integrante | A1 | A2 | A3 | A4 | A5 | A6 | A7 | A8 | A9 | A10 | A11 | Total |
+|---|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+| Fernando Gallego López · *Coordinador* | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 11/11 |
+| Diego Calcerrada Romero · *Secretario* | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 10/11 |
+| Ernesto Morales Mora | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 11/11 |
+| Ainhoa Mendoza Ruiz | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 11/11 |
+| Javier Herreros Pinilla | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 9/11 |
+| Miguel Gomez-Carreño Rodriguez-Escalona | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 11/11 |
+| Rubén Humanes de Paz | ✅ | ✅ | ✅ | ❌ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | 9/11 |
  
 **Leyenda:** ✅ Asistió · ❌ No asistió
 
@@ -388,6 +389,40 @@ Se ha añadido agente.md para aprovechar los prompts que los miembros del equipo
 **➡️ Próximos pasos**
 
 1. Implementación de los CDU restantes.
+
+---
+
+## Acta 11 (04/12/2026)
+
+> *Revisión de los cambios necesarios del proyecto.*
+
+| 📅 Fecha | ⏱️ Duración | 📍 Medio | 👥 Asistencia |
+|:-:|:-:|:-:|:-:|
+| 04/12/2026 | 2,5 h | Discord | 7/7 |
+
+**👥 Asistentes**
+
+✅ Asistencia completa: los siete integrantes del grupo.
+
+**📋 Puntos tratados**
+
+1. Release
+2. Versionado
+3. Diagramas de análisis y diseño
+4. Corrección del apartado de calidad
+
+**🗒️ Desarrollo y acuerdos**
+
+Se ha llevado a cabo la primera release y se ha corregido el problema del versionado.
+Se han revisado los diagramas de análisis y diseño que se habían realizado.
+Se ha corregido el apartado de calidad, incluyendo y detallando ciertas características de calidad de las que se han tomado en cuenta para el desarrollo del proyecto.
+
+**➡️ Próximos pasos**
+
+1. Subir la siguiente release
+2. Subir los diagramas
+3. Documentar el proyecto
+4. Continuar con la implementación de los CDU
 
 ---
 
