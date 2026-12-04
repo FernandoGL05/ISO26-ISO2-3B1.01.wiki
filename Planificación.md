@@ -116,6 +116,32 @@ La replanificación no implica que estén resueltas las conexiones pendientes, c
 
 ---
 
+## Desviaciones respecto a la planificación inicial
+
+Durante las primeras iteraciones del proyecto se produjeron desviaciones respecto a la planificación establecida en el Trabajo Teórico 1 y recogida en la Wiki.
+
+El equipo priorizó la implementación de funcionalidades y la integración del código, desarrollando algunos casos de uso antes de las fechas previstas y dejando otros pendientes de iteraciones anteriores.
+
+Aunque se realizaron pruebas automatizadas y se integraron funcionalidades mediante Pull Requests, no se completó correctamente el cierre de las iteraciones conforme al Proceso Unificado de Desarrollo.
+
+Las principales desviaciones detectadas fueron:
+
+- Desarrollo de casos de uso fuera de las iteraciones previstas.
+- Creación tardía de issues y subissues.
+- Vinculación incompleta entre tareas, ramas y Pull Requests.
+- Ausencia de incrementos de versión de los módulos al finalizar las iteraciones.
+- Ausencia de releases correspondientes a los incrementos desarrollados.
+- Documentación incompleta de las disciplinas de análisis, diseño y pruebas.
+- Seguimiento insuficiente de las horas reales y del estado de las tareas.
+
+Tras la revisión del proyecto realizada por la profesora el 03/12/2026, se propone una regularización del trabajo desarrollado y una replanificación de las actividades pendientes.
+
+Se conservarán las fechas previstas originales y se registrarán las fechas reales respaldadas por evidencias del repositorio. Las entregas no realizadas se identificarán expresamente como tales, sin alterar el historial de desarrollo.
+
+El objetivo de la replanificación es completar las actividades pendientes de las iteraciones anteriores y preparar el cierre de la IT7 conforme al PUD, incorporando los entregables RADIT, las pruebas, el versionado y la trazabilidad correspondientes.
+
+Las decisiones y modificaciones de la planificación se registrarán en las actas de reunión y en DECISIONS.md.
+
 ## Incorporación de las actividades de gestión de la calidad
 
 **Fecha:** 04/12/2026.
