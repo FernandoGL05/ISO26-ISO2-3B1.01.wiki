@@ -145,5 +145,48 @@ contra horarios y agendas configurados.
 
 ---
 
+<html>
+<body>
+<!--StartFragment--><h2><span>Incorporación de las actividades de gestión de la calidad</span></h2><p><strong><span>Fecha:</span></strong><span> 04/12/2026.</span></p><p><strong><span>Decisión relacionada:</span></strong><span> D-026.</span></p><p><strong><span>Issue asociada:</span></strong><span> #49.</span></p><p><span>Tras las observaciones de la profesora, se ha actualizado el plan de gestión de la calidad, concretando tres características prioritarias de la ISO/IEC 25010 y sus correspondientes requisitos medibles.</span></p><p><span>Se propone incorporar las siguientes actividades a la planificación del proyecto:</span></p>
+Iteración | Requisito | Actividad | Casos de uso afectados | Estado
+-- | -- | -- | -- | --
+IT7 | RNF-CAL-01 | Verificar la autenticación y autorización | CU03, CU04, CU12 y CU13 | Pendiente
+IT7 | RNF-CAL-02 | Verificar los escenarios de fallo de comunicación y recuperación | CU03 y CU04 | Pendiente
+IT7 y siguientes | RNF-CAL-03 | Comprobar la cobertura mínima del 75 % por módulo y los resultados de las pruebas | Módulos modificados | Pendiente
+IT8 | RNF-CAL-01 | Verificar los permisos de acceso | CU05 y CU06 | Pendiente
+IT10 | RNF-CAL-01, RNF-CAL-02 y RNF-CAL-03 | Verificación global, regresión y publicación de informes definitivos | Sistema completo | Pendiente
+
+<p><span>Los responsables y esfuerzos de estas actividades deberán acordarse por el equipo e incorporarse a la replanificación y al Excel de imputaciones.</span></p><p><span>Esta actualización no modifica las fechas previstas originales de las iteraciones.</span></p><h3><span>Trazabilidad</span></h3><ul><li><p><a href="https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/issues/49"><span>Issue #49 — Actualización del plan de gestión de la calidad</span></a><span>.</span></p></li><li><p><a href="https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/blob/develop/DECISIONS.md"><span>Decisión D-026 en DECISIONS.md</span></a><span>.</span></p></li><li><p><a href="https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/wiki/Gesti%C3%B3n-de-la-calidad"><span>Página de Gestión de la calidad</span></a><span>.</span></p></li></ul><!--EndFragment-->
+</body>
+</html>## Incorporación de las actividades de gestión de la calidad
+
+**Fecha:** 04/12/2026.
+
+**Decisión relacionada:** D-026.
+
+**Issue asociada:** #49.
+
+Tras las observaciones de la profesora, se ha actualizado el plan de gestión de la calidad, concretando tres características prioritarias de la ISO/IEC 25010 y sus correspondientes requisitos medibles.
+
+Se propone incorporar las siguientes actividades a la planificación del proyecto:
+
+| Iteración | Requisito | Actividad | Casos de uso afectados | Estado |
+|---|---|---|---|---|
+| IT7 | RNF-CAL-01 | Verificar la autenticación y autorización | CU03, CU04, CU12 y CU13 | Pendiente |
+| IT7 | RNF-CAL-02 | Verificar los escenarios de fallo de comunicación y recuperación | CU03 y CU04 | Pendiente |
+| IT7 y siguientes | RNF-CAL-03 | Comprobar la cobertura mínima del 75 % por módulo y los resultados de las pruebas | Módulos modificados | Pendiente |
+| IT8 | RNF-CAL-01 | Verificar los permisos de acceso | CU05 y CU06 | Pendiente |
+| IT10 | RNF-CAL-01, RNF-CAL-02 y RNF-CAL-03 | Verificación global, regresión y publicación de informes definitivos | Sistema completo | Pendiente |
+
+Los responsables y esfuerzos de estas actividades deberán acordarse por el equipo e incorporarse a la replanificación y al Excel de imputaciones.
+
+Esta actualización no modifica las fechas previstas originales de las iteraciones.
+
+### Trazabilidad
+
+- [[Issue #49 — Actualización del plan de gestión de la calidad](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/issues/49)](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/issues/49).
+- [[Decisión D-026 en DECISIONS.md](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/blob/develop/DECISIONS.md)](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/blob/develop/DECISIONS.md).
+- [[Página de Gestión de la calidad](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/wiki/Gesti%C3%B3n-de-la-calidad)](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/wiki/Gesti%C3%B3n-de-la-calidad).
+
 *Replanificación propuesta: 29/11/2026.*  
 *Objetivo de finalización: 14/12/2026.*
