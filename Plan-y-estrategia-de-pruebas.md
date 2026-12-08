@@ -150,7 +150,13 @@ El fragmento ilustra el formato de los datos; `ValidadorDeEjemplo` representa un
 
 La cobertura de líneas se calcula como líneas cubiertas / (líneas cubiertas + líneas no cubiertas) × 100. No se utilizará una media entre módulos para ocultar un incumplimiento individual. La cobertura no sustituye la verificación de los requisitos.
 
-La configuración actual de JaCoCo establece un umbral de 0,75 para líneas y `haltOnFailure=false`. Por ello, un build verde no demuestra por sí solo el cumplimiento del umbral. El responsable deberá revisar ambos informes y registrar las desviaciones. Cualquier cambio en esta configuración requerirá una decisión y PR conforme al procedimiento del equipo.
+Desde el 08/12/2026, JaCoCo establece un umbral obligatorio de 0,75 para la cobertura de líneas por módulo y utiliza `haltOnFailure=true`.
+
+Si cualquiera de los módulos incumple este umbral, Maven fallará durante la fase `verify` y GitHub Actions finalizará incorrectamente.
+
+El responsable deberá revisar ambos informes y registrar las posibles desviaciones.
+
+Esta configuración se ha aprobado e integrado mediante la [PR #90](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pull/90), vinculada a la issue #86 y a la decisión D-030.
 
 Las pruebas omitidas o bloqueadas se identificarán y justificarán; no se contarán como superadas. Un requisito de calidad pendiente de verificación no se declarará cumplido.
 
