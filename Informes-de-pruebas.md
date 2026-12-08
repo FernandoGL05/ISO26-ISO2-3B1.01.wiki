@@ -82,11 +82,19 @@ No se han registrado pruebas fallidas en esta ejecución.
 
 #### Surefire — Servidor
 
+![JaCoCo servidor](https://github.com/user-attachments/assets/b5708cc0-c267-4007-aadf-200f49cfdf9f)
+
 #### JaCoCo — Servidor
+
+![Surefire servidor](https://github.com/user-attachments/assets/0d5fb032-ce2e-49a0-b533-a9a67f09fbc4)
 
 #### Surefire — Cliente
 
+![JaCoCo cliente](https://github.com/user-attachments/assets/e86f7c54-d926-4312-9413-888fe91a0320)
+
 #### JaCoCo — Cliente
+
+![Surefire cliente](https://github.com/user-attachments/assets/6f14c916-4471-4485-bb7f-7b5775407931)
 
 ## 4. Seguimiento histórico
 
