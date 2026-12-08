@@ -24,7 +24,7 @@ Cliente y servidor se desarrollan en paralelo, acordando previamente sus contrat
 
 La siguiente replanificación agrupa casos relacionados en iteraciones más amplias. Debe validarse con el avance real y registrarse en acta.
 
-## Fases e iteraciones
+## Fases e iteraciones (plan original)
 
 | **Iteración** | **Fase**     | **Casos de uso / alcance**                                                                                  | **Periodo previsto** | **Esfuerzo** |
 | ------------- | ------------ | ----------------------------------------------------------------------------------------------------------- | -------------------- | ------------ |
@@ -44,6 +44,34 @@ La siguiente replanificación agrupa casos relacionados en iteraciones más ampl
 Las iteraciones se solapan cuando sus tareas son independientes. Dentro de cada grupo se respetan las dependencias: horarios antes de agendas, realización antes de informes e informes antes de consultar su contenido en el historial.
 
 Las fechas representan ventanas de trabajo, no fechas reales de finalización ni autorización para omitir dependencias.
+
+## Replanificación y seguimiento de iteraciones (D-027)
+
+Tabla de seguimiento pedida por la profesora. Fechas reales obtenidas del historial de develop (creación de la rama y fusión del PR).
+
+- **Inicio:** día en que se creó la primera rama de un caso de uso de la iteración.
+- **Fin previsto (original):** fecha del plan inicial. No se modifica.
+- **Fin previsto (replanificado):** nueva fecha acordada en la [D-027](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/blob/develop/DECISIONS.md) para las iteraciones no cerradas.
+- **Fin real:** día en que se fusionó el último PR de la iteración.
+- **Versión del módulo:** versión de cliente y servidor en el pom al cerrar la iteración (se versionan juntos). Antes de la release v0.1.0 no se incrementó la versión y queda registrada la real, 1.0.0-SNAPSHOT.
+- **Release:** solo en los hitos de entrega, publicada en main.
+
+| **Iteración** | **Casos de uso** | **Inicio** | **Fin previsto (original)** | **Fin previsto (replanificado)** | **Fin real** | **Versión del módulo** | **Release** | **Horas previstas** | **Horas reales** |
+| --- | --- | --- | --- | --- | --- | --- | --- | ---: | ---: |
+| IT0 | Estructura Maven y entorno | 22/10 | 27/10 | — | 23/10 | 1.0.0-SNAPSHOT | — | 40 h | Pendiente |
+| IT1 | CU01, CU24 | 19/11 | 03/11 | — | 04/12 (CU01 24/11, CU24 04/12) | 1.0.0-SNAPSHOT | — | 68 h | Pendiente |
+| IT7 | CU03, CU04, CU12, CU13 | 21/11 | 09/12 | — | 23/11 | 1.0.0-SNAPSHOT | — | 168 h | Pendiente |
+| IT8 | CU05, CU06, CU25 | 21/11 | 09/12 | — | 04/12 (CU05 21/11, CU06 22/11, CU25 04/12) | 1.0.0-SNAPSHOT | — | 81 h | Pendiente |
+| Línea base | Todo lo integrado en develop a 04/12 | 04/12 | — | — | 04/12 | 1.1.0 | v0.1.0 | — | — |
+| IT2 | CU15, CU20 | 03/12 | 06/11 | 07/12 | 08/12 (CU15 07/12, CU20 08/12) | 1.2.0 | — | 70 h | Pendiente |
+| IT3 | CU22, CU23, CU17 | 22/11 | 13/11 | 09/12 | Pendiente | 1.3.0 (prevista) | — | 118 h | Pendiente |
+| IT4 | CU08, CU16 | 22/11 | 19/11 | 09/12 | Pendiente (CU08 integrado 22/11) | 1.4.0 (prevista) | — | 106 h | Pendiente |
+| IT5 | CU21, CU10, CU11, CU02, CU18 | 21/11 | 30/11 | 10/12 | Pendiente (CU02 21/11, CU11 23/11, CU18 25/11) | 1.5.0 (prevista) | — | 170 h | Pendiente |
+| IT6 | CU09, CU07, CU26 | 22/11 | 04/12 | 10/12 | Pendiente (CU07 y CU09 22/11) | 1.6.0 (prevista) | v0.2.0 (prevista 10/12) | 117 h | Pendiente |
+| IT9 | CU14, CU19, CU27 | — | 10/12 | 11/12 | Pendiente | 1.7.0 (prevista) | — | 117 h | Pendiente |
+| IT10 | Pruebas, correcciones, documentación y empaquetado | — | 14/12 | 14/12 | Pendiente | 1.7.x | v1.0.0 (prevista 14/12) | 80 h | Pendiente |
+
+Las filas están ordenadas por fecha real de cierre. IT7 e IT8 se cerraron antes que IT2 a IT6: es la desviación descrita más abajo. Las horas reales las completa cada integrante a partir de sus imputaciones.
 
 ## Responsables
 
@@ -138,7 +166,7 @@ Tras la revisión del proyecto realizada por la profesora el 03/12/2026, se prop
 
 Se conservarán las fechas previstas originales y se registrarán las fechas reales respaldadas por evidencias del repositorio. Las entregas no realizadas se identificarán expresamente como tales, sin alterar el historial de desarrollo.
 
-El objetivo de la replanificación es completar las actividades pendientes de las iteraciones anteriores y preparar el cierre de la IT7 conforme al PUD, incorporando los entregables RADIT, las pruebas, el versionado y la trazabilidad correspondientes.
+El objetivo de la replanificación (D-027, tabla «Replanificación y seguimiento de iteraciones») es completar los casos de uso pendientes en el orden de iteraciones del plan hasta el 14/12, incorporando los entregables RADIT, las pruebas, el versionado y la trazabilidad correspondientes.
 
 Las decisiones y modificaciones de la planificación se registrarán en las actas de reunión y en DECISIONS.md.
 
