@@ -106,14 +106,38 @@ No se han registrado pruebas fallidas en esta ejecución.
 En cada iteración se añadirán nuevas filas sin eliminar
 los resultados anteriores.
 
-## 5. Control de cobertura
+## 5. Control obligatorio de cobertura
 
-En esta ejecución el umbral mínimo de JaCoCo está
-configurado al 75 % de líneas con haltOnFailure=false.
+Desde el 08/12/2026, el control obligatorio de cobertura de JaCoCo está activado.
 
-Se establece como siguiente actividad activar
-haltOnFailure=true para impedir la integración de cambios
-que incumplan el umbral de cobertura.
+- Configuración: `haltOnFailure=true`.
+- Contador: LINE.
+- Elemento: BUNDLE.
+- Umbral mínimo: 75 % por módulo.
+- Fase Maven: verify.
+- Decisión: D-030.
+- [Issue #86](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/issues/86).
+- [Pull Request #90](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pull/90).
+- Commit de integración: `c6c2b026`.
+
+### Validación de la activación
+
+Fecha: 08/12/2026, 20:06.
+
+| Módulo | Versión | Pruebas | Fallos | Errores | Omitidas | Umbral del 75 % |
+|---|---|---:|---:|---:|---:|---|
+| Servidor | 1.2.0 | 428 | 0 | 0 | 0 | Superado |
+| Cliente | 1.2.0 | 73 | 0 | 0 | 0 | Superado |
+| Total | — | 501 | 0 | 0 | 0 | Superado |
+
+- Resultado local: BUILD SUCCESS.
+- CI de la Pull Request: SUCCESS.
+- CI posterior a la integración: SUCCESS.
+- Revisión humana: aprobada.
+
+[Evidencia del CI posterior a la integración](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/actions/runs/48139742742).
+
+Los informes anteriores se conservan como evidencia histórica.
 
 ## 6. Referencias y trazabilidad
 
