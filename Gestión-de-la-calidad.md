@@ -51,7 +51,18 @@ Para verificar las pruebas y generar los informes se utilizará, desde la raíz 
 mvn clean install site site:stage
 ```
 
-La configuración de JaCoCo establece un mínimo del 75 % de cobertura de líneas. Actualmente `haltOnFailure=false`, por lo que un BUILD SUCCESS no garantiza por sí solo el cumplimiento de dicho umbral. El responsable de pruebas deberá revisar y registrar expresamente los resultados.
+Desde el 08/12/2026, el requisito RNF-CAL-03 se verifica automáticamente mediante JaCoCo con `haltOnFailure=true`.
+
+Se exige una cobertura mínima del 75 % de líneas en cada módulo. El incumplimiento del umbral provoca el fallo de Maven durante la fase `verify` y del CI.
+
+La validación local ha obtenido 501 pruebas superadas, sin fallos, errores ni pruebas omitidas. Ambos módulos cumplen el umbral establecido.
+
+**Evidencias:**
+
+- [Issue #86](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/issues/86).
+- [Pull Request #90](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pull/90).
+- Decisión D-030.
+- [GitHub Actions](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/actions/runs/48139175847).
 
 Los informes y sus enlaces se incorporarán a la página Informes de pruebas de la Wiki. La aceptación de los requisitos de calidad exigirá evidencias objetivas asociadas al commit o versión verificada.
 
