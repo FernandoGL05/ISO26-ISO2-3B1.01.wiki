@@ -64,7 +64,7 @@ Tabla de seguimiento pedida por la profesora. Fechas reales obtenidas del histor
 | IT8 | CU05, CU06, CU25 | 21/11 | 09/12 | — | 04/12 (CU05 21/11, CU06 22/11, CU25 04/12) | 1.0.0-SNAPSHOT | — | 81 h | Pendiente |
 | Línea base | Todo lo integrado en develop a 04/12 | 04/12 | — | — | 04/12 | 1.1.0 | v0.1.0 | — | — |
 | IT2 | CU15, CU20 | 03/12 | 06/11 | 07/12 | 08/12 (CU15 07/12, CU20 08/12) | 1.2.0 | — | 70 h | Pendiente |
-| IT3 | CU22, CU23, CU17 | 22/11 | 13/11 | 09/12 | Pendiente | 1.3.0 (prevista) | — | 118 h | Pendiente |
+| IT3 | CU22, CU23, CU17 | 22/11 | 13/11 | 09/12 | 09/12 (CU22 08/12, CU23 09/12, CU17 09/12) | 1.3.0 | — | 118 h | Pendiente |
 | IT4 | CU08, CU16 | 22/11 | 19/11 | 09/12 | Pendiente (CU08 integrado 22/11) | 1.4.0 (prevista) | — | 106 h | Pendiente |
 | IT5 | CU21, CU10, CU11, CU02, CU18 | 21/11 | 30/11 | 10/12 | Pendiente (CU02 21/11, CU11 23/11, CU18 25/11) | 1.5.0 (prevista) | — | 170 h | Pendiente |
 | IT6 | CU09, CU07, CU26 | 22/11 | 04/12 | 10/12 | Pendiente (CU07 y CU09 22/11) | 1.6.0 (prevista) | v0.2.0 (prevista 10/12) | 117 h | Pendiente |
