@@ -102,6 +102,8 @@ No se han registrado pruebas fallidas en esta ejecución.
 |---|---|---|---|---:|---:|---:|---:|---:|---:|
 | 08/12/2026 | 26cae72 | Servidor | 1.1.0 | 349 | 0 | 0 | 83,97 % | 83 % | 65 % |
 | 08/12/2026 | 26cae72 | Cliente | 1.1.0 | 69 | 0 | 0 | 76,19 % | 75 % | 55 % |
+| 09/12/2026 | 5613896 (PR #96, cierre de IT3) | Servidor | 1.3.0 | 530 | 0 | 0 | 84,66 % | 84 % | 66 % |
+| 09/12/2026 | 5613896 (PR #96, cierre de IT3) | Cliente | 1.3.0 | 83 | 0 | 0 | 78,99 % | 78 % | 57 % |
 
 En cada iteración se añadirán nuevas filas sin eliminar
 los resultados anteriores.
