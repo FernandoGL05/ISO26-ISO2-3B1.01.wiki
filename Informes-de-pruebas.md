@@ -96,6 +96,85 @@ No se han registrado pruebas fallidas en esta ejecución.
 
 ![Surefire cliente](https://github.com/user-attachments/assets/6f14c916-4471-4485-bb7f-7b5775407931)
 
+---
+
+### Ejecución del 10/12/2026
+
+- **Rama:** develop.
+- **Commit:** f6ff191.
+- **Última integración:** PR #102 — Pruebas retrospectivas y documentación de CU08.
+- **Última release publicada:** v0.1.0.
+- **Versión del proyecto raíz:** 0.2.0-SNAPSHOT.
+- **Versión de cliente y servidor:** 1.4.0.
+- **Issues asociadas:** #100 y #101.
+- **Resultado de Maven:** BUILD SUCCESS.
+
+#### Resultados de Surefire
+
+| Métrica | Servidor | Cliente | Total |
+|---|---:|---:|---:|
+| Tests | 655 | 122 | 777 |
+| Superados | 655 | 122 | 777 |
+| Fallos | 0 | 0 | 0 |
+| Errores | 0 | 0 | 0 |
+| Omitidos | 0 | 0 | 0 |
+| Porcentaje de éxito | 100 % | 100 % | 100 % |
+| Tiempo de pruebas | 7,515 s | 3,908 s | 11,423 s |
+
+#### Resultados de JaCoCo
+
+| Métrica | Servidor | Cliente |
+|---|---:|---:|
+| Líneas totales | 7817 | 2045 |
+| Líneas cubiertas | 6582 | 1638 |
+| Líneas no cubiertas | 1235 | 407 |
+| Cobertura de líneas | 84,20 % | 80,10 % |
+| Cobertura de instrucciones | 83,47 % | 79,20 % |
+| Cobertura de ramas | 65,99 % | 59,71 % |
+| Cumplimiento del mínimo del 75 % de líneas | Sí | Sí |
+
+#### Evaluación de los resultados
+
+Se han superado las 777 pruebas automatizadas del proyecto sin fallos, errores ni pruebas omitidas.
+
+Ambos módulos cumplen el requisito RNF-CAL-03 y el control obligatorio de cobertura establecido en D-030.
+
+Respecto a la ejecución del 09/12/2026, la cobertura de líneas del cliente aumenta del 78,99 % al 80,10 %.
+
+Se mantiene como área de mejora la cobertura del paquete de presentación del cliente y la cobertura de ramas de ambos módulos.
+
+Estos resultados no implican la verificación completa de todos los requisitos del sistema.
+
+#### Incidencias detectadas
+
+No se han registrado pruebas fallidas en esta ejecución.
+
+Las integraciones específicas de CU08 con CU15 y CU20 permanecen documentadas como pendientes de decisión.
+
+#### Trazabilidad
+
+- [PR #102](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pull/102).
+- [Issue #100 — Servidor](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/issues/100).
+- [Issue #101 — Cliente](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/issues/101).
+- [Diseño de pruebas CU08](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/blob/develop/docs/pruebas/CU08-diseno-pruebas.md).
+- [CI posterior a la integración — SUCCESS](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/actions/runs/48439343348).
+
+#### Evidencias gráficas
+
+##### Surefire — Servidor
+
+
+##### JaCoCo — Servidor
+
+
+##### Surefire — Cliente
+
+
+##### JaCoCo — Cliente
+
+
+---
+
 ## 4. Seguimiento histórico
 
 | Fecha | Commit | Módulo | Versión | Tests | Fallos | Errores | Líneas | Instrucciones | Ramas |
@@ -104,6 +183,8 @@ No se han registrado pruebas fallidas en esta ejecución.
 | 08/12/2026 | 26cae72 | Cliente | 1.1.0 | 69 | 0 | 0 | 76,19 % | 75 % | 55 % |
 | 09/12/2026 | 5613896 (PR #96, cierre de IT3) | Servidor | 1.3.0 | 530 | 0 | 0 | 84,66 % | 84 % | 66 % |
 | 09/12/2026 | 5613896 (PR #96, cierre de IT3) | Cliente | 1.3.0 | 83 | 0 | 0 | 78,99 % | 78 % | 57 % |
+| 10/12/2026 | f6ff191 (PR #102, CU08) | Servidor | 1.4.0 | 655 | 0 | 0 | 84,20 % | 83,47 % | 65,99 % |
+| 10/12/2026 | f6ff191 (PR #102, CU08) | Cliente | 1.4.0 | 122 | 0 | 0 | 80,10 % | 79,20 % | 59,71 % |
 
 En cada iteración se añadirán nuevas filas sin eliminar
 los resultados anteriores.
