@@ -163,14 +163,19 @@ Las integraciones específicas de CU08 con CU15 y CU20 permanecen documentadas c
 
 ##### Surefire — Servidor
 
+![Surefire servidor](https://github.com/user-attachments/assets/e871c8e6-0dab-4014-b6e9-3b80b699c286)
 
 ##### JaCoCo — Servidor
 
+![JaCoCo servidor](https://github.com/user-attachments/assets/4f67b9f1-ffe6-4c99-af7c-01c4006f597f)
 
 ##### Surefire — Cliente
 
+![Surefire cliente](https://github.com/user-attachments/assets/daadc144-6b99-4a3a-899d-a751002d21b0)
 
 ##### JaCoCo — Cliente
+
+![JaCoCo cliente](https://github.com/user-attachments/assets/27056f0c-9669-4101-be28-88aceeb1a56d)
 
 
 ---
