@@ -22,3 +22,9 @@ ISO2-2026-GrupoA01-Testing-P1/
     ├── main/java/...     # código de la aplicación
     └── test/java/...     # pruebas (se usarán en los siguientes pasos)
 ```
+
+## 3. Indicaciones
+
+- Hay que subir un .zip con los repositorios al campus para la entrega
+- En los pdf de cada problema hay que poner el enlace a su correspondiente repositorio
+- Indicar qué hace cada pareja en cada apartado
