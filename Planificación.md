@@ -65,7 +65,7 @@ Tabla de seguimiento pedida por la profesora. Fechas reales obtenidas del histor
 | Línea base | Todo lo integrado en develop a 04/12 | 04/12 | — | — | 04/12 | 1.1.0 | v0.1.0 | — | — |
 | IT2 | CU15, CU20 | 03/12 | 06/11 | 07/12 | 08/12 (CU15 07/12, CU20 08/12) | 1.2.0 | — | 70 h | Pendiente |
 | IT3 | CU22, CU23, CU17 | 22/11 | 13/11 | 09/12 | 09/12 (CU22 08/12, CU23 09/12, CU17 09/12) | 1.3.0 | — | 118 h | Pendiente |
-| IT4 | CU08, CU16 | 22/11 | 19/11 | 09/12 | Pendiente (CU08 integrado 22/11) | 1.4.0 (prevista) | — | 106 h | Pendiente |
+| IT4 | CU08, CU16 | 22/11 | 19/11 | 09/12 | 09/12 (CU08 22/11, CU16 09/12) | 1.4.0 | — | 106 h | Pendiente |
 | IT5 | CU21, CU10, CU11, CU02, CU18 | 21/11 | 30/11 | 10/12 | Pendiente (CU02 21/11, CU11 23/11, CU18 25/11) | 1.5.0 (prevista) | — | 170 h | Pendiente |
 | IT6 | CU09, CU07, CU26 | 22/11 | 04/12 | 10/12 | Pendiente (CU07 y CU09 22/11) | 1.6.0 (prevista) | v0.2.0 (prevista 10/12) | 117 h | Pendiente |
 | IT9 | CU14, CU19, CU27 | — | 10/12 | 11/12 | Pendiente | 1.7.0 (prevista) | — | 117 h | Pendiente |
@@ -73,6 +73,18 @@ Tabla de seguimiento pedida por la profesora. Fechas reales obtenidas del histor
 
 Las filas están ordenadas por fecha real de cierre. IT7 e IT8 se cerraron antes que IT2 a IT6: es la desviación descrita más abajo. Las horas reales las completa cada integrante a partir de sus imputaciones.
 
+### Regularización retrospectiva de CU08 (IT4)
+
+- Implementación original: 22/11/2026, PR #17, versión 1.0.0-SNAPSHOT.
+- Finalización de la intervención retrospectiva de análisis, diseño y pruebas: 10/12/2026, PR #102.
+- Issues asociadas: #100 (servidor) y #101 (cliente).
+- Versiones de los módulos durante la validación: 1.4.0.
+- Validación: 777 pruebas superadas, sin fallos, errores ni omisiones.
+- Cobertura de líneas: servidor 84,20 % y cliente 80,10 %.
+- Documentación de análisis y diseño: [CU08](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/blob/develop/docs/CU08-prescripciones-diagnosticas.md).
+- Diseño de pruebas: [CU08](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/blob/develop/docs/pruebas/CU08-diseno-pruebas.md).
+
+Se conserva la fecha de cierre de IT4 y no se incrementa la versión, al tratarse de una intervención retrospectiva sin modificaciones del código de producción. Las integraciones pendientes con CU15 y CU20 quedan documentadas.
 ## Responsables
 
 | **Integrante**                    | **Casos de uso** |
