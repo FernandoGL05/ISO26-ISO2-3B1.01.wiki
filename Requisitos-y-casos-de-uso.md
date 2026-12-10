@@ -85,6 +85,10 @@ Un **requisito funcional** describe una capacidad del sistema, mientras que un *
 | **`RF27`** | ⚙️ Administrador | Generar estadísticas globales y reportes de uso. | **`CU27`** — Generar estadísticas globales |
 
 ---
+## Diagrama de casos de uso del SISTEMA
+<img width="872" height="621" alt="CDU-ISO-II" src="https://github.com/user-attachments/assets/71f80c32-c10a-42d3-b60d-605c88b8b90c" />
+
+---
 
 ## 🔬 Catálogo de tipos de prueba
 
