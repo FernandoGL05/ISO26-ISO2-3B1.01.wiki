@@ -57,10 +57,10 @@ Tabla de seguimiento de las iteraciones del proyecto, actualizada a fecha de 11/
 | IT3 | CU22, CU23, CU17 | 22/11 | 13/11 | 09/12 | 09/12 | 1.3.0 | — | 118 h | Pendiente |
 | IT4 | CU08, CU16 | 22/11 | 19/11 | 09/12 | 09/12 | 1.4.0 | — | 106 h | Pendiente |
 | IT5 | CU21, CU10, CU11, CU02, CU18 | 21/11 | 30/11 | 10/12 | 11/12 | 1.5.0 | — | 170 h | Pendiente |
-| IT6 | CU09, CU07, CU26 | 22/11 | 04/12 | 10/12 | 11/12 | 1.6.0 | v0.2.0 (pendiente) | 117 h | Pendiente |
+| IT6 | CU09, CU07, CU26 | 22/11 | 04/12 | 10/12 | 11/12 | 1.6.0 | v0.2.0 (11/12) | 117 h | Pendiente |
 | IT7 | CU03, CU04, CU12, CU13 | 21/11 | 09/12 | — | 23/11 | 1.0.0-SNAPSHOT | — | 168 h | Pendiente |
 | IT8 | CU05, CU06, CU25 | 21/11 | 09/12 | — | 04/12 | 1.0.0-SNAPSHOT | — | 81 h | Pendiente |
-| IT9 | CU14, CU19, CU27 | — | 10/12 | 11/12 | Pendiente | 1.7.0 (prevista) | — | 117 h | Pendiente |
+| IT9 | CU14, CU19, CU27 | — | 10/12 | 11/12 | Pendiente | 1.7.0 (prevista; en desarrollo 1.7.0-SNAPSHOT) | — | 117 h | Pendiente |
 | IT10 | Pruebas, correcciones, documentación y empaquetado | — | 14/12 | 14/12 | Pendiente | 1.7.x (prevista) | v1.0.0 (prevista 14/12) | 80 h | Pendiente |
 | Línea base | Funcionalidades integradas hasta el 04/12 | 04/12 | — | — | 04/12 | 1.1.0 | v0.1.0 | — | — |
 | **Total** | | | | | | | | **1.135 h** | **Pendiente** |
@@ -75,11 +75,12 @@ Tabla de seguimiento de las iteraciones del proyecto, actualizada a fecha de 11/
 - Tras el cierre de IT5, la PR #117 estableció las versiones de cliente y servidor en 1.6.0-SNAPSHOT, iniciando el ciclo de desarrollo correspondiente a IT6.
 - Según la decisión D-036, las versiones de los módulos mantienen el sufijo -SNAPSHOT mientras la iteración está abierta. Dicho sufijo se elimina al cerrar la iteración.
 - Las versiones del proyecto y las versiones de los módulos son independientes.
-- La release v0.1.0 fue publicada el 04/12/2026. Las releases v0.2.0 y v1.0.0 permanecen pendientes de publicación.
+- La release v0.1.0 fue publicada el 04/12/2026 y la release v0.2.0 el 11/12/2026. La release v1.0.0 permanece pendiente de publicación.
 - Las horas reales se completarán a partir de las imputaciones de los integrantes del equipo.
 - Las fechas previstas incumplidas deberán revisarse y acordarse en las correspondientes actas de reunión.
 - La IT6 se cerró el 11/12/2026 mediante la PR #126, correspondiente al CU26, estableciendo las versiones de cliente y servidor en 1.6.0, conforme a las decisiones D-036 y D-038.
-- La release v0.2.0 queda pendiente de publicación tras el cierre de IT6.
+- La release v0.2.0 se publicó el 11/12/2026 tras el cierre de IT6: PR #128 de `release/0.2.0` a `main`, etiqueta `v0.2.0` y Release en GitHub. El proyecto quedó en 0.2.0 y los módulos en 1.6.0. El PR #129 devuelve la release a develop.
+- Tras la release, el PR #130 estableció el proyecto en 1.0.0-SNAPSHOT y los módulos en 1.7.0-SNAPSHOT, iniciando el ciclo de desarrollo correspondiente a IT9, conforme a la decisión D-036.
 - Las fechas de cierre de las iteraciones reflejan el cierre histórico de integración y versionado. Las actividades retrospectivas pendientes se registran por separado y no implican que todas las disciplinas estuvieran completas en la fecha original.
 - La columna Inicio representa la fecha real registrada de comienzo de los trabajos de la iteración, no la fecha prevista del plan original.
 - Las desviaciones respecto a las fechas replanificadas se documentarán en las actas de reunión y en DECISIONS.md.
@@ -94,6 +95,9 @@ Tabla de seguimiento de las iteraciones del proyecto, actualizada a fecha de 11/
 - [PR #117 — Apertura de IT6](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pull/117)
 - [Releases del proyecto](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/releases)
 - [PR #126 — Cierre de IT6](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pull/126)
+- [PR #128 — Release v0.2.0](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pull/128)
+- [Release v0.2.0](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/releases/tag/v0.2.0)
+- [PR #130 — Apertura de IT9](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pull/130)
 
 ### Regularización retrospectiva de los casos de uso
 
