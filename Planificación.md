@@ -69,9 +69,9 @@ Esta regla es la misma que aplican los `pom.xml` de develop:
 
 | Momento | Pom raíz | Servidor y cliente |
 | --- | --- | --- |
-| IT5 abierta (ahora) | 0.2.0-SNAPSHOT | 1.5.0-SNAPSHOT |
-| Cierre IT5 (PR del CU21) | 0.2.0-SNAPSHOT | 1.5.0 |
-| IT6 abierta | 0.2.0-SNAPSHOT | 1.6.0-SNAPSHOT |
+| IT5 abierta | 0.2.0-SNAPSHOT | 1.5.0-SNAPSHOT |
+| Cierre IT5 (PR #60 del CU21, 11/12) | 0.2.0-SNAPSHOT | 1.5.0 |
+| IT6 abierta (ahora) | 0.2.0-SNAPSHOT | 1.6.0-SNAPSHOT |
 | Cierre IT6 (PR del CU26) | 0.2.0-SNAPSHOT | 1.6.0 |
 | Release v0.2.0 | 0.2.0 | 1.6.0 |
 | IT9 abierta | 1.0.0-SNAPSHOT | 1.7.0-SNAPSHOT |
@@ -90,7 +90,7 @@ Nota: el PR #105 (CU10) puso los módulos en 1.5.0 antes de que se integrara el 
 | IT2 | CU15, CU20 | 03/12 | 06/11 | 07/12 | 08/12 (CU15 07/12, CU20 08/12) | 1.2.0 | — | 70 h | Pendiente |
 | IT3 | CU22, CU23, CU17 | 22/11 | 13/11 | 09/12 | 09/12 (CU22 08/12, CU23 09/12, CU17 09/12) | 1.3.0 | — | 118 h | Pendiente |
 | IT4 | CU08, CU16 | 22/11 | 19/11 | 09/12 | 09/12 (CU08 22/11, CU16 09/12) | 1.4.0 | — | 106 h | Pendiente |
-| IT5 | CU21, CU10, CU11, CU02, CU18 | 21/11 | 30/11 | 10/12 | Pendiente (CU02 21/11, CU11 23/11, CU18 25/11) | 1.5.0 (prevista) | — | 170 h | Pendiente |
+| IT5 | CU21, CU10, CU11, CU02, CU18 | 21/11 | 30/11 | 10/12 | 11/12 (CU02 21/11, CU11 23/11, CU18 25/11, CU10 11/12, CU21 11/12) | 1.5.0 | — | 170 h | Pendiente |
 | IT6 | CU09, CU07, CU26 | 22/11 | 04/12 | 10/12 | Pendiente (CU07 y CU09 22/11) | 1.6.0 (prevista) | v0.2.0 (prevista 10/12) | 117 h | Pendiente |
 | IT9 | CU14, CU19, CU27 | — | 10/12 | 11/12 | Pendiente | 1.7.0 (prevista) | — | 117 h | Pendiente |
 | IT10 | Pruebas, correcciones, documentación y empaquetado | — | 14/12 | 14/12 | Pendiente | 1.7.x | v1.0.0 (prevista 14/12) | 80 h | Pendiente |
