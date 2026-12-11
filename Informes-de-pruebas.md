@@ -177,8 +177,65 @@ Las integraciones específicas de CU08 con CU15 y CU20 permanecen documentadas c
 
 ![JaCoCo cliente](https://github.com/user-attachments/assets/27056f0c-9669-4101-be28-88aceeb1a56d)
 
+### Ejecución del 11/12/2026 — CU02
+
+- **Iteración:** IT5 (pruebas retrospectivas).
+- **Fecha:** 11/12/2026, 12:19:42.
+- **Rama:** develop.
+- **Commit:** `24fd223`.
+- **PR:** [#111](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pull/111).
+- **Versiones:** servidor y cliente 1.4.0.
+- **Comando:** `mvn -B clean install site site:stage`.
+- **Resultado:** BUILD SUCCESS.
+- **Tiempo de ejecución:** 33,910 segundos.
+
+| Indicador | Servidor | Cliente |
+|---|---:|---:|
+| Pruebas ejecutadas | 699 | 147 |
+| Fallos | 0 | 0 |
+| Errores | 0 | 0 |
+| Omitidas | 0 | 0 |
+| Tasa de éxito | 100 % | 100 % |
+| Cobertura de instrucciones | 83,78 % | 79,46 % |
+| Cobertura de ramas | 66,36 % | 60,40 % |
+| Cobertura de líneas | 84,54 % | 80,29 % |
+
+**Total: 846 pruebas superadas.**
+
+Ambos módulos cumplen el umbral obligatorio del 75 % de cobertura de líneas establecido en RNF-CAL-03 y D-030.
+
+#### Surefire — Servidor
+
+![Surefire servidor](https://github.com/user-attachments/assets/08328875-2ad9-4061-b4f7-f82346b3db16)
+
+#### JaCoCo — Servidor
+
+![JaCoCo servidor](https://github.com/user-attachments/assets/8dee19eb-df5f-4cff-a446-0b494e7c946e)
+
+#### Surefire — Cliente
+
+![Surefire cliente](https://github.com/user-attachments/assets/61fd2e45-3c9b-447a-9642-f058e297662d)
+
+#### JaCoCo — Cliente
+
+![JaCoCo cliente](https://github.com/user-attachments/assets/d16e6092-567f-4d3c-a08c-4ac154d285ad)
+
+#### Incidencias y trazabilidad
+
+Durante la integración con CU16 se detectó un fallo en CP-CU02-79 debido a las nuevas validaciones de horarios operativos de la PR #108. Se corrigieron las precondiciones de la prueba sin modificar código de producción.
+
+La ejecución final no presenta fallos, errores ni pruebas omitidas.
+
+- [Issue #106 — CU02 servidor](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/issues/106).
+- [Issue #107 — CU02 cliente](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/issues/107).
+- [Evidencias de pruebas](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/issues/106#issuecomment-7619121462).
+- [CI de la PR](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/actions/runs/48771276349).
+- [CI posterior al merge](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/actions/runs/48771668416).
+- [Diseño formal de pruebas](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/blob/24fd223/docs/pruebas/CU02-diseno-pruebas.md).
 
 ---
+
+## 4. Seguimiento histórico
 
 ## 4. Seguimiento histórico
 
@@ -190,6 +247,8 @@ Las integraciones específicas de CU08 con CU15 y CU20 permanecen documentadas c
 | 09/12/2026 | 5613896 (PR #96, cierre de IT3) | Cliente | 1.3.0 | 83 | 0 | 0 | 78,99 % | 78 % | 57 % |
 | 10/12/2026 | f6ff191 (PR #102, CU08) | Servidor | 1.4.0 | 655 | 0 | 0 | 84,20 % | 83,47 % | 65,99 % |
 | 10/12/2026 | f6ff191 (PR #102, CU08) | Cliente | 1.4.0 | 122 | 0 | 0 | 80,10 % | 79,20 % | 59,71 % |
+| 11/12/2026 | 24fd223 (PR #111, CU02) | Servidor | 1.4.0 | 699 | 0 | 0 | 84,54 % | 83,78 % | 66,36 % |
+| 11/12/2026 | 24fd223 (PR #111, CU02) | Cliente | 1.4.0 | 147 | 0 | 0 | 80,29 % | 79,46 % | 60,40 % |
 
 En cada iteración se añadirán nuevas filas sin eliminar
 los resultados anteriores.
