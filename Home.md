@@ -71,18 +71,26 @@ gitGraph
    commit id: "inicio"
    branch develop
    checkout develop
-   commit id: "integración"
-   branch feature/caso-de-uso
-   checkout feature/caso-de-uso
+   commit id: "1.x.0-SNAPSHOT"
+   branch feature/CUxx
+   checkout feature/CUxx
    commit id: "desarrollo"
    commit id: "pruebas"
    checkout develop
-   merge feature/caso-de-uso
-   branch release/v1.0
-   checkout release/v1.0
-   commit id: "preparación"
+   merge feature/CUxx id: "cierre iteración (1.x.0)"
+   branch release/0.1.0
+   checkout release/0.1.0
+   commit id: "versión 0.1.0"
    checkout main
-   merge release/v1.0 tag: "v1.0"
+   merge release/0.1.0 tag: "v0.1.0"
+   checkout develop
+   merge release/0.1.0
+   branch chore/version-0.2.0-SNAPSHOT
+   checkout chore/version-0.2.0-SNAPSHOT
+   commit id: "0.2.0-SNAPSHOT"
+   checkout develop
+   merge chore/version-0.2.0-SNAPSHOT
+   checkout main
    branch hotfix/urgente
    checkout hotfix/urgente
    commit id: "corrección"
@@ -90,13 +98,16 @@ gitGraph
    merge hotfix/urgente
 ```
 
+Las releases usan ramas `release/X.Y.Z` (por ejemplo `release/0.1.0`) y etiquetas `vX.Y.Z`. Después de cada release y de cada cierre de iteración, una rama `chore/version-<siguiente>-SNAPSHOT` devuelve develop a `-SNAPSHOT` (regla completa en [Planificación](Planificación), D-036).
+
 | | Rama | Propósito |
 |:-:|---|---|
 | 🟢 | `main` | Versiones entregables |
 | 🔵 | `develop` | Integración del trabajo terminado |
 | 🟣 | `feature/...` | Desarrollo de tareas y casos de uso |
 | 🟠 | `bugfix/...` | Corrección de errores ya integrados en `develop` |
-| 🟡 | `release/...` | Preparación de versiones |
+| 🟡 | `release/X.Y.Z` | Preparación de una release (p. ej. `release/0.1.0`) |
+| ⚪ | `chore/...`, `test/...`, `docs/...` | Cambios de versión y configuración, pruebas y documentación |
 | 🔴 | `hotfix/...` | Correcciones urgentes de versiones entregadas |
 
 > [!TIP]
@@ -121,6 +132,6 @@ gitGraph
 
 ```text
 ────────────────────────────────────────────────────────────────
-  ISO26-ISO2-3B1.01  ·  Última actualización: 06/11/2026
+  ISO26-ISO2-3B1.01  ·  Última actualización: 11/12/2026
 ────────────────────────────────────────────────────────────────
 ```
