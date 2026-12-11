@@ -53,8 +53,32 @@ Tabla de seguimiento pedida por la profesora. Fechas reales obtenidas del histor
 - **Fin previsto (original):** fecha del plan inicial. No se modifica.
 - **Fin previsto (replanificado):** nueva fecha acordada en la [D-027](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/blob/develop/DECISIONS.md) para las iteraciones no cerradas.
 - **Fin real:** día en que se fusionó el último PR de la iteración.
-- **Versión del módulo:** versión de cliente y servidor en el pom al cerrar la iteración (se versionan juntos). Antes de la release v0.1.0 no se incrementó la versión y queda registrada la real, 1.0.0-SNAPSHOT.
+- **Versión del módulo:** versión que tienen cliente y servidor en su pom al cerrar la iteración, sin `-SNAPSHOT`. Antes de la release v0.1.0 la versión no se incrementó y se registra la real, 1.0.0-SNAPSHOT.
 - **Release:** solo en los hitos de entrega, publicada en main.
+
+### Regla de versiones (D-027 y D-036)
+
+Esta regla es la misma que aplican los `pom.xml` de develop:
+
+1. **Dos numeraciones.** El pom raíz (`radiodiagnostico`) sigue las releases de main: 0.1.0, 0.2.0, 1.0.0. Los módulos `servidor` y `cliente` siguen las iteraciones: 1.5.0, 1.6.0, 1.7.0. Cada release indica qué versión de los módulos contiene; por ejemplo, la v0.1.0 contiene cliente y servidor 1.1.0.
+2. **En desarrollo, siempre `-SNAPSHOT`.** Mientras una iteración está abierta, en develop los módulos llevan su versión con `-SNAPSHOT` (`X.Y.0-SNAPSHOT`), y el pom raíz lleva la próxima release con `-SNAPSHOT`.
+3. **El `-SNAPSHOT` solo se quita** en el PR que cierra la iteración (los módulos quedan en `X.Y.0`) o en la rama `release/X.Y.Z` (el pom raíz queda en `X.Y.Z`). Justo después se abre una rama `chore/version-<siguiente>-SNAPSHOT` con su PR.
+4. **Solo cambia la versión el PR que cierra la iteración.** Los PR de cada caso de uso no la tocan.
+5. **Dependencia del cliente.** El cliente depende del servidor a través de la propiedad `servidor.version` del pom raíz (`<version>${servidor.version}</version>`). Esa propiedad se actualiza en el mismo commit en el que cambia la versión del servidor.
+6. **Correcciones** después del cierre de una iteración: suben el último número (`1.5.0` → `1.5.1`).
+
+| Momento | Pom raíz | Servidor y cliente |
+| --- | --- | --- |
+| IT5 abierta (ahora) | 0.2.0-SNAPSHOT | 1.5.0-SNAPSHOT |
+| Cierre IT5 (PR del CU21) | 0.2.0-SNAPSHOT | 1.5.0 |
+| IT6 abierta | 0.2.0-SNAPSHOT | 1.6.0-SNAPSHOT |
+| Cierre IT6 (PR del CU26) | 0.2.0-SNAPSHOT | 1.6.0 |
+| Release v0.2.0 | 0.2.0 | 1.6.0 |
+| IT9 abierta | 1.0.0-SNAPSHOT | 1.7.0-SNAPSHOT |
+| Cierre IT9 | 1.0.0-SNAPSHOT | 1.7.0 |
+| Release v1.0.0 | 1.0.0 | 1.7.x |
+
+Nota: el PR #105 (CU10) puso los módulos en 1.5.0 antes de que se integrara el CU21. Como esa versión no se publicó, la rama `chore/version-snapshot-modulos` los devuelve a 1.5.0-SNAPSHOT (D-036).
 
 | **Iteración** | **Casos de uso** | **Inicio** | **Fin previsto (original)** | **Fin previsto (replanificado)** | **Fin real** | **Versión del módulo** | **Release** | **Horas previstas** | **Horas reales** |
 | --- | --- | --- | --- | --- | --- | --- | --- | ---: | ---: |
@@ -159,7 +183,7 @@ El plazo deberá revisarse si la disponibilidad o el avance real no permiten cum
 | 10/12/2026         | Funcionalidades previstas integradas y comienzo de estabilización final. |
 | **14/12/2026**     | **Producto validado, documentado y empaquetado para entregar.**          |
 
-Las versiones y etiquetas se fijarán para los incrementos realmente integrados y comprobados. La versión final prevista es 1.0.0; no se considera publicada hasta completar la aceptación.
+Las versiones y etiquetas se asignan solo a incrementos integrados y comprobados, según la regla de versiones de esta página. La versión final prevista del proyecto es la 1.0.0 (cliente y servidor 1.7.x), y no se considera publicada hasta completar la aceptación.
 
 ## Issues, integración y seguimiento
 
