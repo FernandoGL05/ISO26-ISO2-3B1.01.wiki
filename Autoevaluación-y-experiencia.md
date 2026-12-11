@@ -1,24 +1,307 @@
-<html>
-<body>
-<!--StartFragment--><h1><span>🎓 AUTOEVALUACIÓN Y EXPERIENCIA 🎓</span></h1><pre><code><span>╔══════════════════════════════════════════════════════════════════╗
-║                                                                  ║
-║               🎓 AUTOEVALUACIÓN Y EXPERIENCIA 🎓                ║
-║                                                                  ║
-║                 ═══════════════════════════════                  ║
-║                                                                  ║
-║        SISTEMA DE GESTIÓN DE RADIODIAGNÓSTICO · SESCAM           ║
-║                                                                  ║
-║             Ingeniería del Software II · Curso 2026/2027         ║
-║                         Grupo 3B1.01                             ║
-║                                                                  ║
-╚══════════════════════════════════════════════════════════════════╝</span></code></pre><h2><span>🎓 Autoevaluación y experiencia</span></h2><p><span>Esta página recoge la reflexión individual y grupal sobre el proceso de desarrollo del Sistema de Gestión de Radiodiagnóstico del SESCAM. Su objetivo es evaluar la implicación de cada integrante, las competencias adquiridas, las dificultades encontradas y los aspectos que pueden mejorarse de cara a futuros proyectos.</span></p><blockquote><p><span>[!IMPORTANT]</span><br><strong><span>Autoevaluación individual obligatoria:</span></strong><span> cada miembro del equipo debe completar su propio apartado, realizando una reflexión personal y sincera sobre su participación en el proyecto.</span></p></blockquote><div><hr></div><h2><span>👥 1. Autoevaluaciones individuales</span></h2><p><span>Cada integrante dispone de un apartado independiente que deberá cumplimentar de acuerdo con su experiencia durante el desarrollo del proyecto.</span></p><h3><span>👑 Fernando Gallego López — Coordinador</span></h3><p><strong><span>1. Contribución personal al proyecto</span></strong></p><ul><li><p><span>Tareas y responsabilidades desempeñadas:</span></p></li><li><p><span>Principales aportaciones realizadas:</span></p></li></ul><p><strong><span>2. Valoración del trabajo individual</span></strong></p><ul><li><p><span>Grado de implicación y cumplimiento de las tareas:</span></p></li><li><p><span>Competencias técnicas y organizativas desarrolladas:</span></p></li></ul><p><strong><span>3. Dificultades encontradas</span></strong></p><ul><li><p><span>Problemas o dificultades durante el desarrollo:</span></p></li><li><p><span>Cómo se resolvieron:</span></p></li></ul><p><strong><span>4. Trabajo en equipo</span></strong></p><ul><li><p><span>Comunicación y colaboración con los compañeros:</span></p></li><li><p><span>Aspectos positivos y aspectos que mejorar:</span></p></li></ul><p><strong><span>5. Reflexión final</span></strong></p><ul><li><p><span>Aprendizajes más importantes adquiridos:</span></p></li><li><p><span>Qué haría de forma diferente en futuros proyectos:</span></p></li></ul><div><hr></div><h3><span>📝 Diego Calcerrada Romero — Secretario</span></h3><p><strong><span>1. Contribución personal al proyecto</span></strong></p><ul><li><p><span>Tareas y responsabilidades desempeñadas:</span></p></li><li><p><span>Principales aportaciones realizadas:</span></p></li></ul><p><strong><span>2. Valoración del trabajo individual</span></strong></p><ul><li><p><span>Grado de implicación y cumplimiento de las tareas:</span></p></li><li><p><span>Competencias técnicas y organizativas desarrolladas:</span></p></li></ul><p><strong><span>3. Dificultades encontradas</span></strong></p><ul><li><p><span>Problemas o dificultades durante el desarrollo:</span></p></li><li><p><span>Cómo se resolvieron:</span></p></li></ul><p><strong><span>4. Trabajo en equipo</span></strong></p><ul><li><p><span>Comunicación y colaboración con los compañeros:</span></p></li><li><p><span>Aspectos positivos y aspectos que mejorar:</span></p></li></ul><p><strong><span>5. Reflexión final</span></strong></p><ul><li><p><span>Aprendizajes más importantes adquiridos:</span></p></li><li><p><span>Qué haría de forma diferente en futuros proyectos:</span></p></li></ul><div><hr></div><h3><span>💻 Ernesto Morales Mora — Desarrollo</span></h3><p><strong><span>1. Contribución personal al proyecto</span></strong></p><ul><li><p><span>Tareas y responsabilidades desempeñadas:</span></p></li><li><p><span>Principales aportaciones realizadas:</span></p></li></ul><p><strong><span>2. Valoración del trabajo individual</span></strong></p><ul><li><p><span>Grado de implicación y cumplimiento de las tareas:</span></p></li><li><p><span>Competencias técnicas y organizativas desarrolladas:</span></p></li></ul><p><strong><span>3. Dificultades encontradas</span></strong></p><ul><li><p><span>Problemas o dificultades durante el desarrollo:</span></p></li><li><p><span>Cómo se resolvieron:</span></p></li></ul><p><strong><span>4. Trabajo en equipo</span></strong></p><ul><li><p><span>Comunicación y colaboración con los compañeros:</span></p></li><li><p><span>Aspectos positivos y aspectos que mejorar:</span></p></li></ul><p><strong><span>5. Reflexión final</span></strong></p><ul><li><p><span>Aprendizajes más importantes adquiridos:</span></p></li><li><p><span>Qué haría de forma diferente en futuros proyectos:</span></p></li></ul><div><hr></div><h3><span>💻 Ainhoa Mendoza Ruiz — Desarrollo</span></h3><p><strong><span>1. Contribución personal al proyecto</span></strong></p><ul><li><p><span>Tareas y responsabilidades desempeñadas:</span></p></li><li><p><span>Principales aportaciones realizadas:</span></p></li></ul><p><strong><span>2. Valoración del trabajo individual</span></strong></p><ul><li><p><span>Grado de implicación y cumplimiento de las tareas:</span></p></li><li><p><span>Competencias técnicas y organizativas desarrolladas:</span></p></li></ul><p><strong><span>3. Dificultades encontradas</span></strong></p><ul><li><p><span>Problemas o dificultades durante el desarrollo:</span></p></li><li><p><span>Cómo se resolvieron:</span></p></li></ul><p><strong><span>4. Trabajo en equipo</span></strong></p><ul><li><p><span>Comunicación y colaboración con los compañeros:</span></p></li><li><p><span>Aspectos positivos y aspectos que mejorar:</span></p></li></ul><p><strong><span>5. Reflexión final</span></strong></p><ul><li><p><span>Aprendizajes más importantes adquiridos:</span></p></li><li><p><span>Qué haría de forma diferente en futuros proyectos:</span></p></li></ul><div><hr></div><h3><span>💻 Javier Herreros Pinilla — Desarrollo</span></h3><p><strong><span>1. Contribución personal al proyecto</span></strong></p><ul><li><p><span>Tareas y responsabilidades desempeñadas:</span></p></li><li><p><span>Principales aportaciones realizadas:</span></p></li></ul><p><strong><span>2. Valoración del trabajo individual</span></strong></p><ul><li><p><span>Grado de implicación y cumplimiento de las tareas:</span></p></li><li><p><span>Competencias técnicas y organizativas desarrolladas:</span></p></li></ul><p><strong><span>3. Dificultades encontradas</span></strong></p><ul><li><p><span>Problemas o dificultades durante el desarrollo:</span></p></li><li><p><span>Cómo se resolvieron:</span></p></li></ul><p><strong><span>4. Trabajo en equipo</span></strong></p><ul><li><p><span>Comunicación y colaboración con los compañeros:</span></p></li><li><p><span>Aspectos positivos y aspectos que mejorar:</span></p></li></ul><p><strong><span>5. Reflexión final</span></strong></p><ul><li><p><span>Aprendizajes más importantes adquiridos:</span></p></li><li><p><span>Qué haría de forma diferente en futuros proyectos:</span></p></li></ul><div><hr></div><h3><span>💻 Miguel Gómez-Carreño Rodríguez-Escalona — Desarrollo</span></h3><p><strong><span>1. Contribución personal al proyecto</span></strong></p><ul><li><p><span>Tareas y responsabilidades desempeñadas:</span></p></li><li><p><span>Principales aportaciones realizadas:</span></p></li></ul><p><strong><span>2. Valoración del trabajo individual</span></strong></p><ul><li><p><span>Grado de implicación y cumplimiento de las tareas:</span></p></li><li><p><span>Competencias técnicas y organizativas desarrolladas:</span></p></li></ul><p><strong><span>3. Dificultades encontradas</span></strong></p><ul><li><p><span>Problemas o dificultades durante el desarrollo:</span></p></li><li><p><span>Cómo se resolvieron:</span></p></li></ul><p><strong><span>4. Trabajo en equipo</span></strong></p><ul><li><p><span>Comunicación y colaboración con los compañeros:</span></p></li><li><p><span>Aspectos positivos y aspectos que mejorar:</span></p></li></ul><p><strong><span>5. Reflexión final</span></strong></p><ul><li><p><span>Aprendizajes más importantes adquiridos:</span></p></li><li><p><span>Qué haría de forma diferente en futuros proyectos:</span></p></li></ul><div><hr></div><h3><span>💻 Rubén Humanes de Paz — Desarrollo</span></h3><p><strong><span>1. Contribución personal al proyecto</span></strong></p><ul><li><p><span>Tareas y responsabilidades desempeñadas:</span></p></li><li><p><span>Principales aportaciones realizadas:</span></p></li></ul><p><strong><span>2. Valoración del trabajo individual</span></strong></p><ul><li><p><span>Grado de implicación y cumplimiento de las tareas:</span></p></li><li><p><span>Competencias técnicas y organizativas desarrolladas:</span></p></li></ul><p><strong><span>3. Dificultades encontradas</span></strong></p><ul><li><p><span>Problemas o dificultades durante el desarrollo:</span></p></li><li><p><span>Cómo se resolvieron:</span></p></li></ul><p><strong><span>4. Trabajo en equipo</span></strong></p><ul><li><p><span>Comunicación y colaboración con los compañeros:</span></p></li><li><p><span>Aspectos positivos y aspectos que mejorar:</span></p></li></ul><p><strong><span>5. Reflexión final</span></strong></p><ul><li><p><span>Aprendizajes más importantes adquiridos:</span></p></li><li><p><span>Qué haría de forma diferente en futuros proyectos:</span></p></li></ul><div><hr></div><h2><span>📊 2. Evaluación global del equipo</span></h2><p><span>Esta sección recoge las conclusiones generales del equipo sobre el desarrollo del proyecto, independientemente de las valoraciones individuales.</span></p><h3><span>💡 Lecciones aprendidas</span></h3><ul><li><p><span>🟢 Organización y asignación de tareas mediante </span><em><span>issues</span></em><span> y tableros de proyecto.</span></p></li><li><p><span>🟢 Aplicación práctica del control de versiones y la estrategia de ramas (</span><code><span>feature</span></code><span>, </span><code><span>develop</span></code><span>, </span><code><span>main</span></code><span>).</span></p></li><li><p><span>🟢 Importancia de la comunicación y coordinación entre los integrantes.</span></p></li><li><p><span>🟡 Gestión del tiempo y anticipación ante imprevistos técnicos o de análisis.</span></p></li></ul><h3><span>🛠️ Áreas de mejora identificadas</span></h3><ul><li><p><span>Consistencia en la documentación técnica y trazabilidad de los requisitos.</span></p></li><li><p><span>Coordinación en la revisión de </span><em><span>pull requests</span></em><span> por pares.</span></p></li><li><p><span>Profundización en los aspectos de calidad, seguridad y pruebas del sistema.</span></p></li><li><p><span>Mejor planificación y distribución de las tareas durante las distintas iteraciones.</span></p></li></ul><h3><span>🎯 Valoración general</span></h3><p><span>La realización del proyecto ha permitido aplicar los conocimientos adquiridos durante la asignatura de Ingeniería del Software II en un entorno de trabajo colaborativo. También ha servido para comprender la importancia de la planificación, la organización, la comunicación y el uso de herramientas de desarrollo compartido.</span></p><div><hr></div><h2><span>📚 3. Documentación relacionada</span></h2>
-Documento | Relación con la autoevaluación
--- | --
-👥 Equipo y roles | Responsabilidades asignadas a cada integrante.
-📝 Actas de reuniones | Seguimiento de la participación y los acuerdos del equipo.
-📅 Planificación | Comparación entre las tareas planificadas y las realizadas.
-⚖️ Decisiones | Reflexión sobre las decisiones adoptadas durante el proyecto.
+# 🎓 Autoevaluación y experiencia
 
-<blockquote><p><span>[!TIP]</span><br><span>Cada integrante deberá cambiar su estado a 🟢 Completado una vez haya terminado su autoevaluación individual.</span></p></blockquote><div><hr></div><p><em><span>Leyenda: 🟢 Completado · 🟡 En curso · 🔴 Pendiente</span></em></p><div><hr></div><p><strong><span>ISO26-ISO2-3B1.01</span></strong><span> · Última actualización: 04/12/2026</span></p><!--EndFragment-->
-</body>
-</html>
+<div align="center">
+<pre>
+   ◢■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■◣
+  ◢╔═══════════════════════════════════════════════════════════════╗◣
+  █║                                                               ║█
+  █║              🎓 AUTOEVALUACIÓN Y EXPERIENCIA 🎓              ║█
+  █║                   ════════════════════════                    ║█
+  █║                                                               ║█
+  █║       ISO26-ISO2-3B1.01  ·  Ingeniería del Software II        ║█
+  █║                                                               ║█
+  █║      Registro de reuniones del equipo · Curso 2026/2027       ║█
+  █║                                                               ║█
+  ◥╚═══════════════════════════════════════════════════════════════╝◤
+   ◥■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■◤
+</pre>
+</div>
+ 
+Esta página recoge la reflexión grupal e individual sobre el proceso de desarrollo del Sistema de Gestión de Radiodiagnóstico del SESCAM: cómo ha ido el proyecto, qué nota creemos merecer, qué hemos aprendido y qué opinamos de la asignatura.
+ 
+> [!IMPORTANT]
+> **Autoevaluación individual obligatoria:** cada miembro del equipo debe completar su propio apartado (sección 3) con una reflexión personal y sincera.
+ 
+## 📑 Índice
+ 
+1. [📔 Diario del proyecto](#-1-diario-del-proyecto)
+2. [📊 Autoevaluación del grupo](#-2-autoevaluación-del-grupo)
+3. [👥 Autoevaluaciones personales](#-3-autoevaluaciones-personales)
+4. [🏫 Evaluación de la asignatura](#-4-evaluación-de-la-asignatura)
+5. [💡 Consejos para los alumnos del próximo curso](#-5-consejos-para-los-alumnos-del-próximo-curso)
+6. [📚 Documentación relacionada](#-6-documentación-relacionada)
+ 
+---
+ 
+## 📔 1. Diario del proyecto
+ 
+Registro cronológico de los aspectos más importantes con los que nos hemos encontrado: **errores que nos obligaron a cambiar la planificación**, incidencias de **GitHub** (ramas, conflictos, *pull requests*, Actions, permisos...) y de **Maven** (dependencias, *build*, plugins, versiones de Java...).
+ 
+### 🗓️ Resumen por iteración
+ 
+| Fecha / Iteración | Tipo | Qué ocurrió | Impacto en la planificación | Cómo se resolvió | Lección |
+|---|---|---|---|---|---|
+| | 🐞 Error | | | | |
+| | 🐙 GitHub | | | | |
+| | 📦 Maven | | | | |
+| | 📅 Planificación | | | | |
+ 
+> Añade tantas filas como necesites. Tipos sugeridos: 🐞 Error · 🐙 GitHub · 📦 Maven · 📅 Planificación · 🧩 Análisis/requisitos.
+ 
+### 🔎 Incidencias destacadas
+ 
+Desarrolla aquí, con más detalle, las 3-5 incidencias que más afectaron al proyecto. Usa esta plantilla para cada una:
+ 
+#### Incidencia 1: *(título breve)*
+ 
+- **Fecha e iteración:**
+- **Contexto:** qué estábamos haciendo.
+- **Problema:** qué falló y cómo lo detectamos (mensaje de error, *issue*, PR afectado...).
+- **Cambio en la planificación:** qué tareas se retrasaron, se reasignaron o se replantearon.
+- **Solución:** qué hicimos finalmente.
+- **Enlaces:** *issue* / *pull request* / *commit* relacionados.
+ 
+---
+ 
+## 📊 2. Autoevaluación del grupo
+ 
+### 🎯 Nota que creemos merecer
+ 
+| Nota estimada del grupo | **__ / 10** |
+|---|---|
+ 
+### ⚖️ Justificación de la nota
+ 
+Justificamos la nota por bloques (completar con datos concretos del proyecto):
+ 
+| Aspecto | Valoración | Justificación |
+|---|---|---|
+| Requisitos funcionales implementados | | |
+| Calidad del código y pruebas | | |
+| Uso de Git/GitHub (ramas, PR, revisiones) | | |
+| Gestión con Maven y *releases* | | |
+| Documentación y trazabilidad | | |
+| Planificación y cumplimiento de plazos | | |
+| Trabajo en equipo | | |
+ 
+### 🔗 Traza de un requisito funcional
+ 
+Para respaldar la nota, mostramos la trazabilidad completa de **al menos un requisito funcional**, desde su definición hasta la *release* en la que se entregó.
+ 
+#### Requisito: *RF-XX — (nombre del requisito)*
+ 
+| Etapa | Elemento | Enlace / Referencia |
+|---|---|---|
+| 1. Requisito | Descripción y criterios de aceptación | |
+| 2. Caso de uso / historia de usuario | | |
+| 3. Diseño | Diagramas o decisiones asociadas | |
+| 4. *Issue* | Tarea(s) en el tablero del proyecto | |
+| 5. Rama `feature` | | |
+| 6. Commits | | |
+| 7. *Pull request* | Revisión y aprobación | |
+| 8. Pruebas | Casos de prueba que lo verifican | |
+| 9. Integración en `develop` | | |
+| 10. *Release* | Versión (`vX.Y.Z`) y fecha | |
+ 
+**Resumen de la traza:** *(2-3 líneas explicando cómo el requisito llegó hasta la release y qué problemas hubo por el camino).*
+ 
+### 💡 Lecciones aprendidas
+ 
+- 🟢 Organización y asignación de tareas mediante *issues* y tableros de proyecto.
+- 🟢 Aplicación práctica del control de versiones y la estrategia de ramas (`feature`, `develop`, `main`).
+- 🟢 Importancia de la comunicación y coordinación entre los integrantes.
+- 🟡 Gestión del tiempo y anticipación ante imprevistos técnicos o de análisis.
+ 
+### 🛠️ Áreas de mejora identificadas
+ 
+- Consistencia en la documentación técnica y trazabilidad de los requisitos.
+- Coordinación en la revisión de *pull requests* por pares.
+- Profundización en los aspectos de calidad, seguridad y pruebas del sistema.
+- Mejor planificación y distribución de las tareas durante las distintas iteraciones.
+ 
+### 🎯 Valoración general
+ 
+La realización del proyecto ha permitido aplicar los conocimientos adquiridos durante la asignatura de Ingeniería del Software II en un entorno de trabajo colaborativo. También ha servido para comprender la importancia de la planificación, la organización, la comunicación y el uso de herramientas de desarrollo compartido.
+ 
+---
+ 
+## 👥 3. Autoevaluaciones personales
+ 
+Cada integrante completa su apartado con **(a)** la nota individual que cree merecer, con su justificación, y **(b)** lo que ha aprendido o en qué ha mejorado.
+ 
+### 📋 Resumen de notas individuales
+ 
+| Integrante | Rol | Nota que creo merecer | Estado |
+|---|---|---|---|
+| Fernando Gallego López | 👑 Coordinador | __ / 10 | 🔴 |
+| Diego Calcerrada Romero | 📝 Secretario | __ / 10 | 🔴 |
+| Ernesto Morales Mora | 💻 Desarrollo | __ / 10 | 🔴 |
+| Ainhoa Mendoza Ruiz | 💻 Desarrollo | __ / 10 | 🔴 |
+| Javier Herreros Pinilla | 💻 Desarrollo | __ / 10 | 🔴 |
+| Miguel Gómez-Carreño Rodríguez-Escalona | 💻 Desarrollo | __ / 10 | 🔴 |
+| Rubén Humanes de Paz | 💻 Desarrollo | __ / 10 | 🔴 |
+ 
+> [!TIP]
+> Cada integrante deberá cambiar su estado a 🟢 Completado una vez haya terminado su autoevaluación individual.
+ 
+---
+ 
+### 👑 Fernando Gallego López — Coordinador
+ 
+**1. Nota individual: __ / 10**
+ 
+- **Justificación de la nota** (tareas realizadas, implicación, cumplimiento de plazos):
+ 
+**2. Qué he aprendido y en qué he mejorado**
+ 
+- **Aprendizajes técnicos** (Git/GitHub, Maven, pruebas, diseño...):
+- **Competencias organizativas y de equipo:**
+- **Dificultades encontradas y cómo las resolví:**
+- **Qué haría de forma diferente en futuros proyectos:**
+ 
+---
+ 
+### 📝 Diego Calcerrada Romero — Secretario
+ 
+**1. Nota individual: __ / 10**
+ 
+- **Justificación de la nota** (tareas realizadas, implicación, cumplimiento de plazos):
+ 
+**2. Qué he aprendido y en qué he mejorado**
+ 
+- **Aprendizajes técnicos** (Git/GitHub, Maven, pruebas, diseño...):
+- **Competencias organizativas y de equipo:**
+- **Dificultades encontradas y cómo las resolví:**
+- **Qué haría de forma diferente en futuros proyectos:**
+ 
+---
+ 
+### 💻 Ernesto Morales Mora — Desarrollo
+ 
+**1. Nota individual: __ / 10**
+ 
+- **Justificación de la nota** (tareas realizadas, implicación, cumplimiento de plazos):
+ 
+**2. Qué he aprendido y en qué he mejorado**
+ 
+- **Aprendizajes técnicos** (Git/GitHub, Maven, pruebas, diseño...):
+- **Competencias organizativas y de equipo:**
+- **Dificultades encontradas y cómo las resolví:**
+- **Qué haría de forma diferente en futuros proyectos:**
+ 
+---
+ 
+### 💻 Ainhoa Mendoza Ruiz — Desarrollo
+ 
+**1. Nota individual: __ / 10**
+ 
+- **Justificación de la nota** (tareas realizadas, implicación, cumplimiento de plazos):
+ 
+**2. Qué he aprendido y en qué he mejorado**
+ 
+- **Aprendizajes técnicos** (Git/GitHub, Maven, pruebas, diseño...):
+- **Competencias organizativas y de equipo:**
+- **Dificultades encontradas y cómo las resolví:**
+- **Qué haría de forma diferente en futuros proyectos:**
+ 
+---
+ 
+### 💻 Javier Herreros Pinilla — Desarrollo
+ 
+**1. Nota individual: __ / 10**
+ 
+- **Justificación de la nota** (tareas realizadas, implicación, cumplimiento de plazos):
+ 
+**2. Qué he aprendido y en qué he mejorado**
+ 
+- **Aprendizajes técnicos** (Git/GitHub, Maven, pruebas, diseño...):
+- **Competencias organizativas y de equipo:**
+- **Dificultades encontradas y cómo las resolví:**
+- **Qué haría de forma diferente en futuros proyectos:**
+ 
+---
+ 
+### 💻 Miguel Gómez-Carreño Rodríguez-Escalona — Desarrollo
+ 
+**1. Nota individual: __ / 10**
+ 
+- **Justificación de la nota** (tareas realizadas, implicación, cumplimiento de plazos):
+ 
+**2. Qué he aprendido y en qué he mejorado**
+ 
+- **Aprendizajes técnicos** (Git/GitHub, Maven, pruebas, diseño...):
+- **Competencias organizativas y de equipo:**
+- **Dificultades encontradas y cómo las resolví:**
+- **Qué haría de forma diferente en futuros proyectos:**
+ 
+---
+ 
+### 💻 Rubén Humanes de Paz — Desarrollo
+ 
+**1. Nota individual: __ / 10**
+ 
+- **Justificación de la nota** (tareas realizadas, implicación, cumplimiento de plazos):
+ 
+**2. Qué he aprendido y en qué he mejorado**
+ 
+- **Aprendizajes técnicos** (Git/GitHub, Maven, pruebas, diseño...):
+- **Competencias organizativas y de equipo:**
+- **Dificultades encontradas y cómo las resolví:**
+- **Qué haría de forma diferente en futuros proyectos:**
+ 
+---
+ 
+## 🏫 4. Evaluación de la asignatura
+ 
+Opinión del grupo sobre Ingeniería del Software II (consensuada entre todos los integrantes).
+ 
+| | Comentarios |
+|---|---|
+| 👍 **Lo que nos ha gustado** | |
+| 👎 **Lo que no nos ha gustado** | |
+| 🔄 **Lo que cambiaríamos** | |
+| 🧠 **Utilidad para nuestra formación** | |
+| ⏱️ **Carga de trabajo y planificación de la asignatura** | |
+ 
+**Valoración global de la asignatura: __ / 10**
+ 
+**Comentarios adicionales:**
+ 
+---
+ 
+## 💡 5. Consejos para los alumnos del próximo curso
+ 
+> Borrador a revisar y completar por el equipo con la experiencia real del proyecto.
+ 
+1. **Empezad pronto y planificad con margen.** Los imprevistos técnicos y de análisis siempre aparecen; contad con ellos en cada iteración.
+2. **Usad *issues* y el tablero del proyecto desde el primer día**, y enlazad cada *issue* con su rama y su *pull request*: facilita enormemente la trazabilidad.
+3. **Respetad la estrategia de ramas** (`feature` → `develop` → `main`) y haced *commits* pequeños y descriptivos.
+4. **Revisad los *pull requests* entre compañeros** con regularidad; no dejéis que se acumulen.
+5. **Cuidad el `pom.xml` de Maven:** fijad versiones de dependencias y de Java y comprobad que el *build* funciona en limpio antes de cada *release*.
+6. **Documentad mientras desarrolláis**, no al final; mantened la trazabilidad requisito → código → prueba → *release*.
+7. **Escribid pruebas desde el principio**, no solo al final del proyecto.
+8. **Comunicaos con frecuencia** y dejad constancia de los acuerdos en las actas de reuniones.
+9. **Repartid la carga de forma equilibrada** y revisad en cada iteración si la distribución sigue funcionando.
+10. **Pedid ayuda pronto** a los profesores cuando algo os bloquee.
+ 
+*(Añadid aquí vuestros propios consejos.)*
+ 
+---
+ 
+## 📚 6. Documentación relacionada
+ 
+| Documento | Relación con la autoevaluación |
+|---|---|
+| 👥 Equipo y roles | Responsabilidades asignadas a cada integrante. |
+| 📝 Actas de reuniones | Seguimiento de la participación y los acuerdos del equipo. |
+| 📅 Planificación | Comparación entre las tareas planificadas y las realizadas. |
+| ⚖️ Decisiones | Reflexión sobre las decisiones adoptadas durante el proyecto. |
+| 🚀 Releases | Versiones entregadas y trazabilidad de los requisitos. |
+ 
+---
+ 
+*Leyenda: 🟢 Completado · 🟡 En curso · 🔴 Pendiente*
+ 
+---
+ 
+**ISO26-ISO2-3B1.01** · Última actualización: 11/12/2026
