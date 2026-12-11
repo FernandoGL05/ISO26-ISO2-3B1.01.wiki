@@ -57,7 +57,7 @@ Tabla de seguimiento de las iteraciones del proyecto, actualizada a fecha de 11/
 | IT3 | CU22, CU23, CU17 | 22/11 | 13/11 | 09/12 | 09/12 | 1.3.0 | — | 118 h | Pendiente |
 | IT4 | CU08, CU16 | 22/11 | 19/11 | 09/12 | 09/12 | 1.4.0 | — | 106 h | Pendiente |
 | IT5 | CU21, CU10, CU11, CU02, CU18 | 21/11 | 30/11 | 10/12 | 11/12 | 1.5.0 | — | 170 h | Pendiente |
-| IT6 | CU09, CU07, CU26 | 22/11 | 04/12 | 10/12 | Pendiente | 1.6.0-SNAPSHOT (en desarrollo) | v0.2.0 (pendiente) | 117 h | Pendiente |
+| IT6 | CU09, CU07, CU26 | 22/11 | 04/12 | 10/12 | 11/12 | 1.6.0 | v0.2.0 (pendiente) | 117 h | Pendiente |
 | IT7 | CU03, CU04, CU12, CU13 | 21/11 | 09/12 | — | 23/11 | 1.0.0-SNAPSHOT | — | 168 h | Pendiente |
 | IT8 | CU05, CU06, CU25 | 21/11 | 09/12 | — | 04/12 | 1.0.0-SNAPSHOT | — | 81 h | Pendiente |
 | IT9 | CU14, CU19, CU27 | — | 10/12 | 11/12 | Pendiente | 1.7.0 (prevista) | — | 117 h | Pendiente |
@@ -78,6 +78,11 @@ Tabla de seguimiento de las iteraciones del proyecto, actualizada a fecha de 11/
 - La release v0.1.0 fue publicada el 04/12/2026. Las releases v0.2.0 y v1.0.0 permanecen pendientes de publicación.
 - Las horas reales se completarán a partir de las imputaciones de los integrantes del equipo.
 - Las fechas previstas incumplidas deberán revisarse y acordarse en las correspondientes actas de reunión.
+- La IT6 se cerró el 11/12/2026 mediante la PR #126, correspondiente al CU26, estableciendo las versiones de cliente y servidor en 1.6.0, conforme a las decisiones D-036 y D-038.
+- La release v0.2.0 queda pendiente de publicación tras el cierre de IT6.
+- Las fechas de cierre de las iteraciones reflejan el cierre histórico de integración y versionado. Las actividades retrospectivas pendientes se registran por separado y no implican que todas las disciplinas estuvieran completas en la fecha original.
+- La columna Inicio representa la fecha real registrada de comienzo de los trabajos de la iteración, no la fecha prevista del plan original.
+- Las desviaciones respecto a las fechas replanificadas se documentarán en las actas de reunión y en DECISIONS.md.
 
 ### Trazabilidad
 
@@ -88,6 +93,7 @@ Tabla de seguimiento de las iteraciones del proyecto, actualizada a fecha de 11/
 - [PR #60 — Cierre de IT5](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pull/60)
 - [PR #117 — Apertura de IT6](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pull/117)
 - [Releases del proyecto](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/releases)
+- [PR #126 — Cierre de IT6](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pull/126)
 
 ### Regularización retrospectiva de CU08 (IT4)
 
