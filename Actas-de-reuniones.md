@@ -14,31 +14,31 @@
    ◥■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■◤
 </pre>
 </div>
-
-
+ 
+ 
 ![Grupo](https://img.shields.io/badge/Grupo-3B1.01-8957e5?style=for-the-badge)
-![Actas](https://img.shields.io/badge/Actas-11-1f6feb?style=for-the-badge)
+![Actas](https://img.shields.io/badge/Actas-13-1f6feb?style=for-the-badge)
 ![Curso](https://img.shields.io/badge/Curso-2026%2F2027-d29922?style=for-the-badge)
  
 [![Issues](https://img.shields.io/github/issues/FernandoGL05/ISO26-ISO2-3B1.01?style=flat-square&color=2da44e)](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/issues)
 [![Pull requests](https://img.shields.io/github/issues-pr/FernandoGL05/ISO26-ISO2-3B1.01?style=flat-square&color=8957e5)](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pulls)
-
+ 
 🏠 [[Inicio]]
-
+ 
 ---
-
+ 
 **🗂️ Datos generales**
-
+ 
 | | |
 |---|---|
 | 🎯 **Coordinador** | Fernando Gallego López |
 | 📝 **Secretario** | Diego Calcerrada Romero |
 | 👥 **Integrantes** | 7 |
-| 📆 **Periodo registrado** | 04/10/2026 – 29/10/2026 |
-| 📑 **Actas registradas** | 11 |
-
+| 📆 **Periodo registrado** | 04/10/2026 – 11/12/2026 |
+| 📑 **Actas registradas** | 13 |
+ 
 ---
-
+ 
 **📚 Índice de actas**
  
 | Acta | Fecha | Asunto | Medio | Asistencia |
@@ -55,20 +55,21 @@
 | [**Acta 10**](#acta-10-29112026) | 29/11/2026 | Actualización de la wiki, etiquetas de los CDU y creación de agente.md | 💬 Discord | 7/7 |
 | [**Acta 11**](#acta-11-04122026) | 04/12/2026 | Release, versionado, diagramas de análisis y diseño y corrección de calidad | 💬 Discord | 7/7 |
 | [**Acta 12**](#acta-12-08122026) | 08/12/2026 | Revisión de issues, informes de prueba, tests unitarios y ajuste de la planificación | 💬 Discord | 7/7 |
+| [**Acta 13**](#acta-13-11122026) | 11/12/2026 | Cierre de IT5 e IT6, release v0.2.0 y preparación de la IT9 | 💬 Discord | 7/7 |
  
 ---
  
 **👥 Registro de asistencia**
  
-| Integrante | A1 | A2 | A3 | A4 | A5 | A6 | A7 | A8 | A9 | A10 | A11 | A12 | Total |
-|---|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-| Fernando Gallego López · *Coordinador* | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 12/12 |
-| Diego Calcerrada Romero · *Secretario* | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 11/12 |
-| Ernesto Morales Mora | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 12/12 |
-| Ainhoa Mendoza Ruiz | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 12/12 |
-| Javier Herreros Pinilla | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 10/12 |
-| Miguel Gomez-Carreño Rodriguez-Escalona | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 12/12 |
-| Rubén Humanes de Paz | ✅ | ✅ | ✅ | ❌ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 10/12 |
+| Integrante | A1 | A2 | A3 | A4 | A5 | A6 | A7 | A8 | A9 | A10 | A11 | A12 | A13 | Total |
+|---|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+| Fernando Gallego López · *Coordinador* | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13/13 |
+| Diego Calcerrada Romero · *Secretario* | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 12/13 |
+| Ernesto Morales Mora | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13/13 |
+| Ainhoa Mendoza Ruiz | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13/13 |
+| Javier Herreros Pinilla | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 11/13 |
+| Miguel Gomez-Carreño Rodriguez-Escalona | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13/13 |
+| Rubén Humanes de Paz | ✅ | ✅ | ✅ | ❌ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 11/13 |
  
 **Leyenda:** ✅ Asistió · ❌ No asistió
  
@@ -460,6 +461,45 @@ Se ha ajustado la planificación para ajustarse al resultado real del desarrollo
  
 ---
  
+## Acta 13 (11/12/2026)
+ 
+> *Cierre de las iteraciones 5 y 6, release v0.2.0 y preparación de la iteración 9.*
+ 
+| 📅 Fecha | ⏱️ Duración | 📍 Medio | 👥 Asistencia |
+|:-:|:-:|:-:|:-:|
+| 11/12/2026 | *No registrada* | Discord | 7/7 |
+ 
+**👥 Asistentes**
+ 
+✅ Asistencia completa: los siete integrantes del grupo.
+ 
+**📋 Puntos tratados**
+ 
+1. Cierre de la IT5 y de la IT6
+2. Release v0.2.0
+3. Preparación de `develop` para la IT9
+4. Actualización de la wiki
+ 
+**🗒️ Desarrollo y acuerdos**
+ 
+*** Cierre de iteraciones***
+Se ha cerrado la IT5 en la versión 1.5.0, con los CU10 y CU21, y la IT6 en la versión 1.6.0, con los CU09, CU07 y CU26.
+ 
+*** Release v0.2.0***
+Se ha publicado la release v0.2.0 en `main`, con su etiqueta y su Release en GitHub. El proyecto queda en la versión 0.2.0 y el cliente y el servidor en la 1.6.0. Pasan 1063 tests en el servidor y 160 en el cliente, y se cumple la cobertura exigida con JaCoCo.
+ 
+*** Preparación de `develop`***
+Se ha dejado `develop` listo para la IT9: el proyecto pasa a 1.0.0-SNAPSHOT y los módulos a 1.7.0-SNAPSHOT (PR #130).
+ 
+*** Wiki***
+Se ha actualizado la página de Planificación con la release y la apertura de la IT9.
+ 
+**➡️ Próximos pasos**
+ 
+1. Comenzar el desarrollo de la IT9.
+ 
+---
+ 
 **🧾 Plantilla para nuevas actas**
  
 <details>
@@ -499,6 +539,7 @@ Se ha ajustado la planificación para ajustarse al resultado real del desarrollo
  
 ````text
 ────────────────────────────────────────────────────────────────
-  ISO26-ISO2-3B1.01  ·  Última actualización: 08/12/2026
+  ISO26-ISO2-3B1.01  ·  Última actualización: 11/12/2026
 ────────────────────────────────────────────────────────────────
 ````
+ 
