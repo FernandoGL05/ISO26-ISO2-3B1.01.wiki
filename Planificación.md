@@ -86,6 +86,29 @@ Las filas están ordenadas por fecha real de cierre. IT7 e IT8 se cerraron antes
 
 Se conserva la fecha de cierre de IT4 y no se incrementa la versión, al tratarse de una intervención retrospectiva sin modificaciones del código de producción. Las integraciones pendientes con CU15 y CU20 quedan documentadas.
 ## Responsables
+### Actualización retrospectiva de CU02 — 11/12/2026
+
+- **Caso de uso:** CU02 – Gestionar citas del paciente (RF02).
+- **Iteración:** IT5.
+- **Responsable:** Fernando Gallego López.
+- **Implementación original:** 21/11/2026, PR #11, versión 1.0.0-SNAPSHOT.
+- **Finalización retrospectiva de análisis, diseño y pruebas:** 11/12/2026.
+- **PR de integración:** [#111](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pull/111).
+- **Commit de integración:** `24fd223`.
+- **Versión de cliente y servidor:** 1.4.0.
+- **Trabajo realizado:** ocho diagramas de análisis y diseño, 80 casos de prueba documentados y 62 nuevas ejecuciones de prueba.
+- **Validación:** 846 pruebas superadas, sin fallos ni errores. Cobertura de líneas del 84,54 % en servidor y del 80,29 % en cliente.
+- **Revisión humana y CI:** superadas.
+
+Documentación y trazabilidad:
+
+- [Análisis y diseño de CU02](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/blob/develop/docs/CU02-gestion-citas-paciente.md).
+- [Diseño formal de pruebas](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/blob/develop/docs/pruebas/CU02-diseno-pruebas.md).
+- [Issue servidor #106](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/issues/106).
+- [Issue cliente #107](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/issues/107).
+- [Informes de pruebas](Informes-de-pruebas).
+
+Esta intervención completa las actividades retrospectivas de análisis, diseño y pruebas de CU02, sin modificar el código de producción ni incrementar las versiones de los módulos. No supone por sí misma el cierre de IT5.
 
 | **Integrante**                    | **Casos de uso** |
 | --------------------------------- | ---------------- |
