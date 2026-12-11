@@ -45,57 +45,49 @@ Las iteraciones se solapan cuando sus tareas son independientes. Dentro de cada 
 
 Las fechas representan ventanas de trabajo, no fechas reales de finalización ni autorización para omitir dependencias.
 
-## Replanificación y seguimiento de iteraciones (D-027)
+## Replanificación y seguimiento de iteraciones (D-027 y D-036)
 
-Tabla de seguimiento pedida por la profesora. Fechas reales obtenidas del historial de develop (creación de la rama y fusión del PR).
+Tabla de seguimiento de las iteraciones del proyecto, actualizada a fecha de 11/12/2026.
 
-- **Inicio:** día en que se creó la primera rama de un caso de uso de la iteración.
-- **Fin previsto (original):** fecha del plan inicial. No se modifica.
-- **Fin previsto (replanificado):** nueva fecha acordada en la [D-027](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/blob/develop/DECISIONS.md) para las iteraciones no cerradas.
-- **Fin real:** día en que se fusionó el último PR de la iteración.
-- **Versión del módulo:** versión que tienen cliente y servidor en su pom al cerrar la iteración, sin `-SNAPSHOT`. Antes de la release v0.1.0 la versión no se incrementó y se registra la real, 1.0.0-SNAPSHOT.
-- **Release:** solo en los hitos de entrega, publicada en main.
-
-### Regla de versiones (D-027 y D-036)
-
-Esta regla es la misma que aplican los `pom.xml` de develop:
-
-1. **Dos numeraciones.** El pom raíz (`radiodiagnostico`) sigue las releases de main: 0.1.0, 0.2.0, 1.0.0. Los módulos `servidor` y `cliente` siguen las iteraciones: 1.5.0, 1.6.0, 1.7.0. Cada release indica qué versión de los módulos contiene; por ejemplo, la v0.1.0 contiene cliente y servidor 1.1.0.
-2. **En desarrollo, siempre `-SNAPSHOT`.** Mientras una iteración está abierta, en develop los módulos llevan su versión con `-SNAPSHOT` (`X.Y.0-SNAPSHOT`), y el pom raíz lleva la próxima release con `-SNAPSHOT`.
-3. **El `-SNAPSHOT` solo se quita** en el PR que cierra la iteración (los módulos quedan en `X.Y.0`) o en la rama `release/X.Y.Z` (el pom raíz queda en `X.Y.Z`). Justo después se abre una rama `chore/version-<siguiente>-SNAPSHOT` con su PR.
-4. **Solo cambia la versión el PR que cierra la iteración.** Los PR de cada caso de uso no la tocan.
-5. **Dependencia del cliente.** El cliente depende del servidor a través de la propiedad `servidor.version` del pom raíz (`<version>${servidor.version}</version>`). Esa propiedad se actualiza en el mismo commit en el que cambia la versión del servidor.
-6. **Correcciones** después del cierre de una iteración: suben el último número (`1.5.0` → `1.5.1`).
-
-| Momento | Pom raíz | Servidor y cliente |
-| --- | --- | --- |
-| IT5 abierta | 0.2.0-SNAPSHOT | 1.5.0-SNAPSHOT |
-| Cierre IT5 (PR #60 del CU21, 11/12) | 0.2.0-SNAPSHOT | 1.5.0 |
-| IT6 abierta | 0.2.0-SNAPSHOT | 1.6.0-SNAPSHOT |
-| Cierre IT6 (PR #126 del CU26, 11/12) ← ahora | 0.2.0-SNAPSHOT | 1.6.0 |
-| Release v0.2.0 | 0.2.0 | 1.6.0 |
-| IT9 abierta | 1.0.0-SNAPSHOT | 1.7.0-SNAPSHOT |
-| Cierre IT9 | 1.0.0-SNAPSHOT | 1.7.0 |
-| Release v1.0.0 | 1.0.0 | 1.7.x |
-
-Nota: el PR #105 (CU10) puso los módulos en 1.5.0 antes de que se integrara el CU21. Como esa versión no se publicó, la rama `chore/version-snapshot-modulos` los devuelve a 1.5.0-SNAPSHOT (D-036).
-
-| **Iteración** | **Casos de uso** | **Inicio** | **Fin previsto (original)** | **Fin previsto (replanificado)** | **Fin real** | **Versión del módulo** | **Release** | **Horas previstas** | **Horas reales** |
+| Iteración | Casos de uso | Inicio | Fin previsto (original) | Fin previsto (replanificado) | Fin real | Versión del módulo (cliente y servidor) | Release | Horas previstas | Horas reales |
 | --- | --- | --- | --- | --- | --- | --- | --- | ---: | ---: |
 | IT0 | Estructura Maven y entorno | 22/10 | 27/10 | — | 23/10 | 1.0.0-SNAPSHOT | — | 40 h | Pendiente |
-| IT1 | CU01, CU24 | 19/11 | 03/11 | — | 04/12 (CU01 24/11, CU24 04/12) | 1.0.0-SNAPSHOT | — | 68 h | Pendiente |
+| IT1 | CU01, CU24 | 19/11 | 03/11 | — | 04/12 | 1.0.0-SNAPSHOT | — | 68 h | Pendiente |
+| IT2 | CU15, CU20 | 03/12 | 06/11 | 07/12 | 08/12 | 1.2.0 | — | 70 h | Pendiente |
+| IT3 | CU22, CU23, CU17 | 22/11 | 13/11 | 09/12 | 09/12 | 1.3.0 | — | 118 h | Pendiente |
+| IT4 | CU08, CU16 | 22/11 | 19/11 | 09/12 | 09/12 | 1.4.0 | — | 106 h | Pendiente |
+| IT5 | CU21, CU10, CU11, CU02, CU18 | 21/11 | 30/11 | 10/12 | 11/12 | 1.5.0 | — | 170 h | Pendiente |
+| IT6 | CU09, CU07, CU26 | 22/11 | 04/12 | 10/12 | Pendiente | 1.6.0-SNAPSHOT (en desarrollo) | v0.2.0 (pendiente) | 117 h | Pendiente |
 | IT7 | CU03, CU04, CU12, CU13 | 21/11 | 09/12 | — | 23/11 | 1.0.0-SNAPSHOT | — | 168 h | Pendiente |
-| IT8 | CU05, CU06, CU25 | 21/11 | 09/12 | — | 04/12 (CU05 21/11, CU06 22/11, CU25 04/12) | 1.0.0-SNAPSHOT | — | 81 h | Pendiente |
-| Línea base | Todo lo integrado en develop a 04/12 | 04/12 | — | — | 04/12 | 1.1.0 | v0.1.0 | — | — |
-| IT2 | CU15, CU20 | 03/12 | 06/11 | 07/12 | 08/12 (CU15 07/12, CU20 08/12) | 1.2.0 | — | 70 h | Pendiente |
-| IT3 | CU22, CU23, CU17 | 22/11 | 13/11 | 09/12 | 09/12 (CU22 08/12, CU23 09/12, CU17 09/12) | 1.3.0 | — | 118 h | Pendiente |
-| IT4 | CU08, CU16 | 22/11 | 19/11 | 09/12 | 09/12 (CU08 22/11, CU16 09/12) | 1.4.0 | — | 106 h | Pendiente |
-| IT5 | CU21, CU10, CU11, CU02, CU18 | 21/11 | 30/11 | 10/12 | 11/12 (CU02 21/11, CU11 23/11, CU18 25/11, CU10 11/12, CU21 11/12) | 1.5.0 | — | 170 h | Pendiente |
-| IT6 | CU09, CU07, CU26 | 22/11 | 04/12 | 10/12 | 11/12 (código de CU07 y CU09 el 22/11; pruebas y diseño de CU09 #120 y CU07 #121, y CU26 #126, el 11/12) | 1.6.0 | v0.2.0 (prevista 11/12) | 117 h | Pendiente |
+| IT8 | CU05, CU06, CU25 | 21/11 | 09/12 | — | 04/12 | 1.0.0-SNAPSHOT | — | 81 h | Pendiente |
 | IT9 | CU14, CU19, CU27 | — | 10/12 | 11/12 | Pendiente | 1.7.0 (prevista) | — | 117 h | Pendiente |
-| IT10 | Pruebas, correcciones, documentación y empaquetado | — | 14/12 | 14/12 | Pendiente | 1.7.x | v1.0.0 (prevista 14/12) | 80 h | Pendiente |
+| IT10 | Pruebas, correcciones, documentación y empaquetado | — | 14/12 | 14/12 | Pendiente | 1.7.x (prevista) | v1.0.0 (prevista 14/12) | 80 h | Pendiente |
+| Línea base | Funcionalidades integradas hasta el 04/12 | 04/12 | — | — | 04/12 | 1.1.0 | v0.1.0 | — | — |
+| **Total** | | | | | | | | **1.135 h** | **Pendiente** |
 
-Las filas están ordenadas por fecha real de cierre. IT7 e IT8 se cerraron antes que IT2 a IT6: es la desviación descrita más abajo. Las horas reales las completa cada integrante a partir de sus imputaciones.
+### Notas
+
+- Las fechas previstas originales se mantienen como registro histórico de la planificación inicial.
+- Las fechas reales de cierre corresponden a la integración de los casos de uso y al cierre registrado de cada iteración.
+- Las iteraciones IT7 e IT8 se integraron antes que otras iteraciones anteriores, lo que constituye una desviación respecto a la planificación inicial.
+- Las intervenciones retrospectivas de análisis, diseño y pruebas no modifican las fechas históricas de cierre ni las versiones de los módulos.
+- La IT5 se cerró el 11/12/2026 mediante la PR #60, estableciendo las versiones de cliente y servidor en 1.5.0.
+- Tras el cierre de IT5, la PR #117 estableció las versiones de cliente y servidor en 1.6.0-SNAPSHOT, iniciando el ciclo de desarrollo correspondiente a IT6.
+- Según la decisión D-036, las versiones de los módulos mantienen el sufijo -SNAPSHOT mientras la iteración está abierta. Dicho sufijo se elimina al cerrar la iteración.
+- Las versiones del proyecto y las versiones de los módulos son independientes.
+- La release v0.1.0 fue publicada el 04/12/2026. Las releases v0.2.0 y v1.0.0 permanecen pendientes de publicación.
+- Las horas reales se completarán a partir de las imputaciones de los integrantes del equipo.
+- Las fechas previstas incumplidas deberán revisarse y acordarse en las correspondientes actas de reunión.
+
+### Trazabilidad
+
+- [DECISIONS.md — Decisiones D-027 y D-036](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/blob/develop/DECISIONS.md)
+- [PR #59 — Cierre de IT2](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pull/59)
+- [PR #96 — Cierre de IT3](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pull/96)
+- [PR #99 — Cierre de IT4](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pull/99)
+- [PR #60 — Cierre de IT5](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pull/60)
+- [PR #117 — Apertura de IT6](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pull/117)
+- [Releases del proyecto](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/releases)
 
 ### Regularización retrospectiva de CU08 (IT4)
 
