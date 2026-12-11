@@ -95,33 +95,36 @@ Tabla de seguimiento de las iteraciones del proyecto, actualizada a fecha de 11/
 - [Releases del proyecto](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/releases)
 - [PR #126 — Cierre de IT6](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pull/126)
 
-### Regularización retrospectiva de CU08 (IT4)
+### Regularización retrospectiva de los casos de uso
 
-- Implementación original: 22/11/2026, PR #17, versión 1.0.0-SNAPSHOT.
-- Finalización de la intervención retrospectiva de análisis, diseño y pruebas: 10/12/2026, PR #102.
-- Issues asociadas: #100 (servidor) y #101 (cliente).
-- Versiones de los módulos durante la validación: 1.4.0.
-- Validación: 777 pruebas superadas, sin fallos, errores ni omisiones.
-- Cobertura de líneas: servidor 84,20 % y cliente 80,10 %.
-- Documentación de análisis y diseño: [CU08](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/blob/develop/docs/CU08-prescripciones-diagnosticas.md).
-- Diseño de pruebas: [CU08](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/blob/develop/docs/pruebas/CU08-diseno-pruebas.md).
+Como consecuencia de las desviaciones respecto a la planificación inicial y de las indicaciones de la profesora, se han realizado intervenciones retrospectivas para completar las disciplinas de análisis, diseño y pruebas de los casos de uso previamente integrados.
 
-Se conserva la fecha de cierre de IT4 y no se incrementa la versión, al tratarse de una intervención retrospectiva sin modificaciones del código de producción. Las integraciones pendientes con CU15 y CU20 quedan documentadas.
-## Responsables
-### Actualización retrospectiva de CU02 — 11/12/2026
+| Caso de uso | Iteración | Fecha | Trabajo realizado | Evidencia |
+| --- | --- | --- | --- | --- |
+| CU18 | IT5 | 08/12 | Diseño de pruebas y pruebas parametrizadas | [PR #82](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pull/82) |
+| CU08 | IT4 | 10/12 | Análisis, diseño y pruebas parametrizadas | [PR #102](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pull/102) |
+| CU17 | IT3 | 10/12 | Diagramas de análisis y diseño | [PR #103](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pull/103) |
+| CU08 | IT4 | 10/12 | Ampliación de diagramas de análisis y diseño | [PR #104](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pull/104) |
+| CU16 | IT4 | 10/12 | Corrección e integración con horarios y bloqueos | [PR #108](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pull/108) |
+| CU20, CU22 | IT2, IT3 | 11/12 | Diagramas de análisis y diseño | [PR #110](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pull/110) |
+| CU02 | IT5 | 11/12 | Análisis, diseño y pruebas parametrizadas | [PR #111](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pull/111) |
+| CU11, CU12, CU13 | IT5, IT7 | 11/12 | Documentación de análisis, diseño y pruebas | [PR #112](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pull/112) |
+| CU18 | IT5 | 11/12 | Diagramas de análisis y diseño | [PR #114](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pull/114) |
+| CU09 | IT6 | 11/12 | Análisis, diseño y pruebas parametrizadas | [PR #120](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pull/120) |
+| CU07 | IT6 | 11/12 | Análisis, diseño y pruebas parametrizadas | [PR #121](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pull/121) |
+| CU23, CU24, CU25 | IT3, IT1, IT8 | 11/12 | Documentación y pruebas | [PR #124](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pull/124) |
+| CU16 | IT4 | 11/12 | Ampliación de diagramas de análisis y diseño | [PR #125](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pull/125) |
+| CU11, CU12, CU13 | IT5, IT7 | 11/12 | Incorporación de pruebas parametrizadas | [PR #127](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pull/127) |
 
-- **Caso de uso:** CU02 – Gestionar citas del paciente (RF02).
-- **Iteración:** IT5.
-- **Responsable:** Fernando Gallego López.
-- **Implementación original:** 21/11/2026, PR #11, versión 1.0.0-SNAPSHOT.
-- **Finalización retrospectiva de análisis, diseño y pruebas:** 11/12/2026.
-- **PR de integración:** [#111](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pull/111).
-- **Commit de integración:** `24fd223`.
-- **Versión de cliente y servidor:** 1.4.0.
-- **Trabajo realizado:** ocho diagramas de análisis y diseño, 80 casos de prueba documentados y 62 nuevas ejecuciones de prueba.
-- **Validación:** 846 pruebas superadas, sin fallos ni errores. Cobertura de líneas del 84,54 % en servidor y del 80,29 % en cliente.
-- **Revisión humana y CI:** superadas.
+Las intervenciones retrospectivas se registran de forma independiente de las fechas históricas de integración de las iteraciones.
 
+Los cambios exclusivamente documentales y de pruebas no incrementan las versiones de los módulos. Las correcciones funcionales se gestionan conforme a la política de versionado del proyecto.
+
+Las horas dedicadas a estas actividades se contabilizarán en el Excel de imputaciones, dentro de la iteración, caso de uso, módulo y disciplina correspondientes.
+
+La documentación detallada y los resultados de las pruebas se encuentran en los documentos de cada caso de uso, las issues asociadas, las Pull Requests y la página de Informes de pruebas.
+
+Esta tabla se actualizará conforme se integren nuevas intervenciones retrospectivas.
 Documentación y trazabilidad:
 
 - [Análisis y diseño de CU02](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/blob/develop/docs/CU02-gestion-citas-paciente.md).
