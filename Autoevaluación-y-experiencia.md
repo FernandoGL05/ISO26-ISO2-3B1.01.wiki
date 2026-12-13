@@ -142,7 +142,7 @@ Cada integrante completa su apartado con **(a)** la nota individual que cree mer
 | Rubén Humanes de Paz | 💻 Desarrollo | __ / 10 | 🔴 |
  
 > [!TIP]
-> Cada integrante deberá cambiar su estado a 🟢 Completado una vez haya terminado su autoevaluación individual.
+> Cada integrante deberá completar su propio apartado a continuación (sin modificar las plantillas del resto de compañeros) y cambiar su estado a 🟢 Completado en la tabla superior cuando termine.
  
 ---
  
@@ -304,4 +304,4 @@ Opinión del grupo sobre Ingeniería del Software II (consensuada entre todos lo
  
 ---
  
-**ISO26-ISO2-3B1.01** · Última actualización: 11/12/2026
+**ISO26-ISO2-3B1.01** · Última actualización: 13/12/2026 (plantillas listas para completar por los 7 integrantes)

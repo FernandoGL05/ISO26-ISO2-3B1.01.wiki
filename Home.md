@@ -90,6 +90,32 @@ gitGraph
    commit id: "0.2.0-SNAPSHOT"
    checkout develop
    merge chore/version-0.2.0-SNAPSHOT
+   commit id: "cierre IT2..IT6 (1.2.0..1.6.0)"
+   branch release/0.2.0
+   checkout release/0.2.0
+   commit id: "versión 0.2.0"
+   checkout main
+   merge release/0.2.0 tag: "v0.2.0"
+   checkout develop
+   merge release/0.2.0
+   branch chore/version-1.7.0-SNAPSHOT
+   checkout chore/version-1.7.0-SNAPSHOT
+   commit id: "1.0.0-SNAPSHOT / 1.7.0-SNAPSHOT"
+   checkout develop
+   merge chore/version-1.7.0-SNAPSHOT
+   commit id: "IT9: CU14, CU19, CU27 (1.7.0)"
+   branch docs/cu01-cu03-cu04-cu05
+   checkout docs/cu01-cu03-cu04-cu05
+   commit id: "docs y pruebas CU01,03,04,05"
+   checkout develop
+   merge docs/cu01-cu03-cu04-cu05
+   branch release/1.0.0
+   checkout release/1.0.0
+   commit id: "versión 1.0.0 (módulos 1.7.0)"
+   checkout main
+   merge release/1.0.0 tag: "v1.0.0"
+   checkout develop
+   merge release/1.0.0
    checkout main
    branch hotfix/urgente
    checkout hotfix/urgente
@@ -122,9 +148,9 @@ Las releases usan ramas `release/X.Y.Z` (por ejemplo `release/0.1.0`) y etiqueta
 | Equipo y roles | 🟢 Completado | |
 | Actas de reuniones | 🟡 En curso | Se añade una acta por reunión |
 | Requisitos y casos de uso | 🟢 Completado | |
-| Planificación | 🟡 En curso | |
-| Decisiones | 🟡 En curso | |
-| Autoevaluación y experiencia | 🔴 Pendiente | |
+| Planificación | 🟢 Completado | Actualizada hasta cierre de IT9 (1.7.0) y rama `release/1.0.0` |
+| Decisiones | 🟢 Completado | Hasta D-041 |
+| Autoevaluación y experiencia | 🟡 En curso | Plantillas individuales listas para rellenar por los 7 integrantes |
 
 **Leyenda:** 🟢 Completado · 🟡 En curso · 🔴 Pendiente
 
@@ -132,6 +158,6 @@ Las releases usan ramas `release/X.Y.Z` (por ejemplo `release/0.1.0`) y etiqueta
 
 ```text
 ────────────────────────────────────────────────────────────────
-  ISO26-ISO2-3B1.01  ·  Última actualización: 11/12/2026
+  ISO26-ISO2-3B1.01  ·  Última actualización: 13/12/2026
 ────────────────────────────────────────────────────────────────
 ```

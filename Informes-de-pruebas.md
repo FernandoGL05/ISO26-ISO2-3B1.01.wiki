@@ -235,7 +235,41 @@ La ejecución final no presenta fallos, errores ni pruebas omitidas.
 
 ---
 
-## 4. Seguimiento histórico
+### Ejecución del 13/12/2026 (Estado final IT9 + regularización CU01/CU03/CU04/CU05)
+
+- **Ramas validadas:** `develop` tras cierre de IT9 (`aa88b5d`, PR #146 — CU27) y rama `docs/cu01-cu03-cu04-cu05-documentacion-y-pruebas` (`39a5880`, base para `release/1.0.0`).
+- **Versión del proyecto raíz:** `1.0.0-SNAPSHOT` (y `1.0.0` en `release/1.0.0`).
+- **Versión de cliente y servidor:** `1.7.0`.
+- **Comando ejecutado:** `mvn -B clean verify` (`BUILD SUCCESS` en `41,365 s`).
+
+#### Resultados de Surefire
+
+| Métrica | Servidor | Cliente | Total |
+|---|---:|---:|---:|
+| Tests | 1398 | 206 | 1604 |
+| Superados | 1398 | 206 | 1604 |
+| Fallos | 0 | 0 | 0 |
+| Errores | 0 | 0 | 0 |
+| Omitidos | 0 | 0 | 0 |
+| Porcentaje de éxito | 100 % | 100 % | 100 % |
+
+#### Resultados de JaCoCo
+
+| Métrica | Servidor | Cliente |
+|---|---:|---:|
+| Líneas totales | 9663 | 2685 |
+| Líneas cubiertas | 8337 | 2217 |
+| Líneas no cubiertas | 1326 | 468 |
+| Cobertura de líneas | 86,28 % | 82,57 % |
+| Cobertura de instrucciones | 85,76 % (36.742 / 42.844) | 81,85 % (9.873 / 12.062) |
+| Cobertura de ramas | 69,60 % (3.015 / 4.332) | 61,88 % (1.008 / 1.629) |
+| Cumplimiento del mínimo del 75 % (`haltOnFailure=true`) | Sí (`All coverage checks have been met.`) | Sí (`All coverage checks have been met.`) |
+
+#### Evaluación
+
+- Integrados todos los casos de uso (`CU01` a `CU27`, incluidas las métricas globales de `CU27` en IT9 y las pruebas parametrizadas de `CU01`, `CU03`, `CU04` y `CU05`) con **1.604 pruebas automatizadas** sin fallos, errores ni omisiones y superando holgadamente el umbral del 75 % en ambos módulos (`RNF-CAL-03`).
+
+---
 
 ## 4. Seguimiento histórico
 
@@ -249,6 +283,8 @@ La ejecución final no presenta fallos, errores ni pruebas omitidas.
 | 10/12/2026 | f6ff191 (PR #102, CU08) | Cliente | 1.4.0 | 122 | 0 | 0 | 80,10 % | 79,20 % | 59,71 % |
 | 11/12/2026 | 24fd223 (PR #111, CU02) | Servidor | 1.4.0 | 699 | 0 | 0 | 84,54 % | 83,78 % | 66,36 % |
 | 11/12/2026 | 24fd223 (PR #111, CU02) | Cliente | 1.4.0 | 147 | 0 | 0 | 80,29 % | 79,46 % | 60,40 % |
+| 13/12/2026 | PR #146 (CU27) + CU01/03/04/05 | Servidor | 1.7.0 | 1398 | 0 | 0 | 86,28 % | 85,76 % | 69,60 % |
+| 13/12/2026 | PR #146 (CU27) + CU01/03/04/05 | Cliente | 1.7.0 | 206 | 0 | 0 | 82,57 % | 81,85 % | 61,88 % |
 
 En cada iteración se añadirán nuevas filas sin eliminar
 los resultados anteriores.
