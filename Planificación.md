@@ -125,6 +125,23 @@ Notas:
 - No se incluyen las horas de la parte de testing del Hito II ni las de revisión de PR de otros integrantes.
 - Cuando el equipo complete las imputaciones de todos, la columna «Horas reales» de cada iteración se calculará como la suma de las horas de sus integrantes.
 
+#### Rubén Humanes de Paz (CU14, CU15 y CU16)
+
+| Caso de uso | Iteración | Horas previstas del CU | Requisitos | Análisis | Diseño | Implementación | Pruebas | **Horas imputadas** |
+| --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| CU15 · Gestión de pacientes | IT2 | 35 h (70 h / 2 CU) | 2 | 4 | 5 | 9 | 5 | **25 h** |
+| CU16 · Gestión administrativa de citas | IT4 | 53 h (106 h / 2 CU) | 3 | 6 | 8 | 14 | 7 | **38 h** |
+| CU14 · Consultar estadísticas de solicitudes | IT9 | 39 h (117 h / 3 CU) | 2 | 5 | 6 | 11 | 6 | **30 h** |
+| **Total** | | **127 h** | **7** | **15** | **19** | **34** | **18** | **93 h** |
+
+Notas:
+
+- Las horas son una **estimación**. No hubo registro diario, así que se reconstruyen a partir de la planificación. Primero se calculan las horas previstas de cada caso de uso, repartiendo las de su iteración a partes iguales entre sus casos de uso. Después se ajustan a la baja, unas 93 h frente a las 127 h previstas (un 27 % menos), porque el trabajo se hizo con asistencia de IA y aprovechó servicios y repositorios que ya existían. Por último, cada caso de uso se reparte entre las cinco disciplinas, con un peso aproximado del 8 % en requisitos, 15 % en análisis, 20 % en diseño, 37 % en implementación y 20 % en pruebas.
+- Cada caso de uso incluye su trabajo retrospectivo de análisis, diseño y pruebas: CU15 en las PR #131 (diagramas) y #132 (diseño de pruebas y pruebas parametrizadas), con la implementación en la PR #48; CU16 en las PR #99 (implementación, diseño de pruebas y pruebas parametrizadas), #108 (integración con horarios y bloqueos) y #125 (diagramas). El CU14 se hizo completo en las PR #135 (servidor, cliente y documentación), #136 (diseño formal de pruebas, 23 casos parametrizados y 11 de 12 mutaciones detectadas) y #143 (diagramas).
+- La comprobación con mutaciones solo se realizó en CU14; no se hizo en CU15 ni en CU16.
+- No se incluyen las horas de la parte de testing del Hito II ni las de revisión de PR de otros integrantes.
+- Cuando el equipo complete las imputaciones de todos, la columna «Horas reales» de cada iteración se calculará como la suma de las horas de sus integrantes.
+
 ### Regularización retrospectiva de los casos de uso
 
 Como consecuencia de las desviaciones respecto a la planificación inicial y de las indicaciones de la profesora, se han realizado intervenciones retrospectivas para completar las disciplinas de análisis, diseño y pruebas de los casos de uso previamente integrados.
