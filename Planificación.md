@@ -178,7 +178,22 @@ Notas:
 - Las horas son una **estimación**. No hubo registro diario, así que se reconstruyen a partir de la planificación. Primero se calculan las horas previstas de cada caso de uso, repartiendo las de su iteración a partes iguales entre sus casos de uso. Después se ajustan a la baja, unas 110 h frente a las 152 h previstas (un 28 % menos), porque el trabajo se hizo con asistencia de IA y aprovechó servicios y repositorios que ya existían. Por último, cada caso de uso se reparte entre las cinco disciplinas, con un peso aproximado del 8 % en requisitos, 15 % en análisis, 20 % en diseño, 37 % en implementación y 20 % en pruebas.
 - El CU10 se completó en la PR #105 (servidor, cliente, pruebas parametrizadas, diseño de pruebas y análisis y diseño con diagramas).
 - CU11, CU12 y CU13 se implementaron inicialmente en la PR #23, con la corrección de la numeración en la PR #46. Su trabajo retrospectivo está en las PR #112 (diagramas y diseño de pruebas) y #127 (pruebas parametrizadas).
- 
+
+
+#### Ainhoa Mendoza Ruiz (CU23, CU24 y CU25)
+
+| Caso de uso | Iteración | Horas previstas del CU | Requisitos | Análisis | Diseño | Implementación | Pruebas | **Horas imputadas** |
+| --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| CU24 · Gestión de roles y permisos | IT1 | 34 h (68 h / 2 CU) | 2 | 4 | 5 | 9 | 5 | **25 h** |
+| CU23 · Configurar políticas de citación | IT3 | 39 h (118 h / 3 CU) | 2 | 4 | 6 | 10 | 6 | **28 h** |
+| CU25 · Auditoría de actividades y accesos | IT8 | 27 h (81 h / 3 CU) | 2 | 3 | 4 | 7 | 4 | **20 h** |
+| **Total** | | **100 h** | **6** | **11** | **15** | **26** | **15** | **73 h** |
+
+Notas:
+
+- Las horas son una **estimación**: se repartieron las horas previstas de cada iteración entre sus casos de uso y se redujeron aproximadamente un 27 %. 
+- Se incluye el trabajo retrospectivo de análisis, diseño y pruebas de CU23, CU24 y CU25 documentado en la PR #124.
+- No se incluyen las horas de testing del Hito II ni las de revisión de PR de otros integrantes.
 ---
  
 ### Regularización retrospectiva de los casos de uso
