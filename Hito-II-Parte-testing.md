@@ -40,3 +40,13 @@ Cada pareja hace un paso distinto en cada problema (Tabla 1 del enunciado):
 | **P3** · Riego | Pareja 3: Fernando Gallego, Miguel Gómez-Carreño | Pareja 1: Diego Calcerrada, Javier Herreros, Rubén Humanes | Pareja 2: Ernesto Morales, Ainhoa Mendoza |
 
 Cada PDF `ISO2-2026-GrupoB101-Testing-PM.pdf` se enlazará aquí y en la wiki del repositorio de su problema.
+
+## 5. Documentos de diseño de pruebas (paso 2)
+
+| Problema | PDF | Pareja que lo ha hecho | Estado |
+|---|---|---|---|
+| **P1** · Aparcamiento | [ISO2-2026-GrupoB101-Testing-P1.pdf](https://github.com/diego-cr-code/ISO2-2026-GrupoB101-Testing-P1/blob/docs/diseno-pruebas-p1/docs/ISO2-2026-GrupoB101-Testing-P1.pdf) | Pareja 2: Ernesto Morales, Ainhoa Mendoza | Subido (PR [#3](https://github.com/diego-cr-code/ISO2-2026-GrupoB101-Testing-P1/pull/3) a `develop` del P1) |
+| **P2** · Becas | Pendiente | Pareja 3: Fernando Gallego, Miguel Gómez-Carreño | Pendiente |
+| **P3** · Riego | Pendiente | Pareja 1: Diego Calcerrada, Javier Herreros, Rubén Humanes | Pendiente |
+
+Cada PDF se guarda en la carpeta `docs/` del repositorio de su problema y se incluye también en el ZIP de la entrega del campus.
