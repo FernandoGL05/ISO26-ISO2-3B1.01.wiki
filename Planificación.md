@@ -112,15 +112,15 @@ Hasta que cada integrante vuelque sus imputaciones, la columna «Horas reales» 
 
 | Caso de uso | Iteración | Horas previstas del CU | Requisitos | Análisis | Diseño | Implementación | Pruebas | **Horas imputadas** |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| CU17 · Agendas diarias | IT3 | 39 h (118 h / 3 CU) | 3 | 6 | 8 | 14 | 8 | **39 h** |
-| CU18 · Lista de espera | IT5 | 34 h (170 h / 5 CU) | 3 | 5 | 7 | 12 | 7 | **34 h** |
-| CU09 · Necesidad de citas de seguimiento | IT6 | 39 h (117 h / 3 CU) | 3 | 6 | 8 | 14 | 8 | **39 h** |
-| CU19 · Informes operativos | IT9 | 39 h (117 h / 3 CU) | 3 | 6 | 8 | 14 | 8 | **39 h** |
-| **Total** | | **151 h** | **12** | **23** | **31** | **54** | **31** | **151 h** |
+| CU17 · Agendas diarias | IT3 | 39 h (118 h / 3 CU) | 2 | 4 | 6 | 10 | 6 | **28 h** |
+| CU18 · Lista de espera | IT5 | 34 h (170 h / 5 CU) | 2 | 4 | 5 | 9 | 5 | **25 h** |
+| CU09 · Necesidad de citas de seguimiento | IT6 | 39 h (117 h / 3 CU) | 2 | 4 | 5 | 10 | 6 | **27 h** |
+| CU19 · Informes operativos | IT9 | 39 h (117 h / 3 CU) | 2 | 5 | 6 | 11 | 6 | **30 h** |
+| **Total** | | **151 h** | **8** | **17** | **22** | **40** | **23** | **110 h** |
 
 Notas:
 
-- Las horas son una **estimación**. No hubo registro diario, así que se reconstruyen a partir de la planificación: las horas previstas de cada iteración se reparten a partes iguales entre sus casos de uso, y luego entre las cinco disciplinas, con un peso aproximado del 8 % en requisitos, 15 % en análisis, 20 % en diseño, 37 % en implementación y 20 % en pruebas.
+- Las horas son una **estimación**. No hubo registro diario, así que se reconstruyen a partir de la planificación. Primero se calculan las horas previstas de cada caso de uso, repartiendo las de su iteración a partes iguales entre sus casos de uso. Después se ajustan a la baja, unas 110 h frente a las 151 h previstas (un 27 % menos), porque el trabajo se hizo con asistencia de IA y aprovechó servicios y repositorios que ya existían. Por último, cada caso de uso se reparte entre las cinco disciplinas, con un peso aproximado del 8 % en requisitos, 15 % en análisis, 20 % en diseño, 37 % en implementación y 20 % en pruebas.
 - Cada caso de uso incluye su trabajo retrospectivo de análisis, diseño y pruebas: CU17 en la PR #103; CU18 en las PR #82 y #114; CU09 en la PR #120. El CU19 se hizo completo en la PR #142 (servidor, cliente, documentación con 4 diagramas, diseño formal de pruebas y 20 de 20 mutaciones detectadas).
 - No se incluyen las horas de la parte de testing del Hito II ni las de revisión de PR de otros integrantes.
 - Cuando el equipo complete las imputaciones de todos, la columna «Horas reales» de cada iteración se calculará como la suma de las horas de sus integrantes.
