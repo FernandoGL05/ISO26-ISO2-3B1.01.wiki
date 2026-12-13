@@ -235,6 +235,43 @@ La ejecución final no presenta fallos, errores ni pruebas omitidas.
 
 ---
 
+### Ejecución del 13/12/2026 — CU19
+
+- **Iteración:** IT9.
+- **Fecha:** 13/12/2026, 16:26.
+- **Rama:** `feature/CU19-informes-operativos` (`6473d39`), integrada en `develop` con el merge `69cef39`.
+- **PR:** [#142](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pull/142).
+- **Versiones:** servidor y cliente 1.7.0-SNAPSHOT.
+- **Comando:** `mvn clean verify`.
+- **Resultado:** BUILD SUCCESS en 1:06 min.
+
+| Indicador | Servidor | Cliente |
+|---|---:|---:|
+| Pruebas ejecutadas | 1271 | 203 |
+| Fallos | 0 | 0 |
+| Errores | 0 | 0 |
+| Omitidas | 0 | 0 |
+| Tasa de éxito | 100 % | 100 % |
+| Umbral del 75 % de líneas | Superado | Superado |
+
+**Total: 1.474 pruebas superadas.** JaCoCo indica «All coverage checks have been met.» en los dos módulos.
+
+Pruebas nuevas del CU19:
+- servicio: 34 casos;
+- API: 20 casos;
+- cliente: 11 casos;
+- integración con el servidor real: 1 caso.
+
+La comprobación con mutaciones detectó 20 de 20 mutaciones.
+
+El mensaje `GRAVE … fallo inesperado` del log es intencionado: lo provoca la prueba CP-CU19-50, que comprueba la respuesta 500.
+
+- [Issue #140 — CU19 servidor](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/issues/140).
+- [Issue #141 — CU19 cliente](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/issues/141).
+- [Diseño formal de pruebas](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/blob/develop/docs/pruebas/CU19-diseno-pruebas.md).
+
+---
+
 ### Ejecución del 13/12/2026 (Estado final IT9 + regularización CU01/CU03/CU04/CU05)
 
 - **Ramas validadas:** `develop` tras cierre de IT9 (`aa88b5d`, PR #146 — CU27) y rama `docs/cu01-cu03-cu04-cu05-documentacion-y-pruebas` (`39a5880`, base para `release/1.0.0`).
@@ -283,6 +320,8 @@ La ejecución final no presenta fallos, errores ni pruebas omitidas.
 | 10/12/2026 | f6ff191 (PR #102, CU08) | Cliente | 1.4.0 | 122 | 0 | 0 | 80,10 % | 79,20 % | 59,71 % |
 | 11/12/2026 | 24fd223 (PR #111, CU02) | Servidor | 1.4.0 | 699 | 0 | 0 | 84,54 % | 83,78 % | 66,36 % |
 | 11/12/2026 | 24fd223 (PR #111, CU02) | Cliente | 1.4.0 | 147 | 0 | 0 | 80,29 % | 79,46 % | 60,40 % |
+| 13/12/2026 | 6473d39 (PR #142, CU19) | Servidor | 1.7.0-SNAPSHOT | 1271 | 0 | 0 | ≥ 75 % | — | — |
+| 13/12/2026 | 6473d39 (PR #142, CU19) | Cliente | 1.7.0-SNAPSHOT | 203 | 0 | 0 | ≥ 75 % | — | — |
 | 13/12/2026 | PR #146 (CU27) + CU01/03/04/05 | Servidor | 1.7.0 | 1398 | 0 | 0 | 86,28 % | 85,76 % | 69,60 % |
 | 13/12/2026 | PR #146 (CU27) + CU01/03/04/05 | Cliente | 1.7.0 | 206 | 0 | 0 | 82,57 % | 81,85 % | 61,88 % |
 
