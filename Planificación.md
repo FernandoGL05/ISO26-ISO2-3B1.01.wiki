@@ -119,6 +119,7 @@ Como consecuencia de las desviaciones respecto a la planificación inicial y de 
 | CU23, CU24, CU25 | IT3, IT1, IT8 | 11/12 | Documentación y pruebas | [PR #124](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pull/124) |
 | CU16 | IT4 | 11/12 | Ampliación de diagramas de análisis y diseño | [PR #125](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pull/125) |
 | CU11, CU12, CU13 | IT5, IT7 | 11/12 | Incorporación de pruebas parametrizadas | [PR #127](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pull/127) |
+| CU06 | IT8 | 13/12 | Análisis, diseño, diseño formal de pruebas y pruebas parametrizadas de cliente y servidor | [PR #139](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pull/139) |
 
 Las intervenciones retrospectivas se registran de forma independiente de las fechas históricas de integración de las iteraciones.
 
