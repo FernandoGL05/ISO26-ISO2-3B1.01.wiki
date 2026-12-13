@@ -193,7 +193,6 @@ Notas:
 
 - Las horas son una **estimación**: se repartieron las horas previstas de cada iteración entre sus casos de uso y se redujeron aproximadamente un 27 %. 
 - Se incluye el trabajo retrospectivo de análisis, diseño y pruebas de CU23, CU24 y CU25 documentado en la PR #124.
-- No se incluyen las horas de testing del Hito II ni las de revisión de PR de otros integrantes.
 ---
  
 ### Regularización retrospectiva de los casos de uso
