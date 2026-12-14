@@ -134,7 +134,7 @@ Cada integrante completa su apartado con **(a)** la nota individual que cree mer
 | Integrante | Rol | Nota que creo merecer | Estado |
 |---|---|---|---|
 | Fernando Gallego López | 👑 Coordinador | __ / 10 | 🔴 |
-| Diego Calcerrada Romero | 📝 Secretario | __ / 10 | 🔴 |
+| Diego Calcerrada Romero | 📝 Secretario | 7 / 10 | 🟢 |
 | Ernesto Morales Mora | 💻 Desarrollo | __ / 10 | 🔴 |
 | Ainhoa Mendoza Ruiz | 💻 Desarrollo | __ / 10 | 🔴 |
 | Javier Herreros Pinilla | 💻 Desarrollo | __ / 10 | 🔴 |
@@ -163,17 +163,23 @@ Cada integrante completa su apartado con **(a)** la nota individual que cree mer
  
 ### 📝 Diego Calcerrada Romero — Secretario
  
-**1. Nota individual: __ / 10**
+**1. Nota individual: 7 / 10**
  
 - **Justificación de la nota** (tareas realizadas, implicación, cumplimiento de plazos):
+He realizado los CDU 10, 11, 12 y 13. Aunque al inicio no fui lo más correcto el ir poco a poco trabajando en el proyecto me ha ayudado a entender el funcionamiento de la Gestión de la Configuración, la Gestión de la Calidad y el Testing. La experiencia me ha ayudado a entender el funcionamiento de GitHub, empezando con un manejo torpe, lo que supuso una gran cantidad de fallos al inicio del proyecto.
+He intentado apoyar en todo lo posible al desarrollo del proyecto, aún con las dificultades técnicas y de tiempo que presentábamos en estas últimas semanas del cuatrimestre. Aunque, no he cumplido correctamente con los plazos establecidos, tuve un error a la hora de realizar los CDU 11, 12 y 13; confundiendo el CDU10 con el CDU11, lo que supuso una molestia para mi equipo y una pérdida de tiempo y recursos.
+Aún así, creo que actualmente si empezáramos de nuevo podría desenvolverme de forma más fluida que al inicio.
  
 **2. Qué he aprendido y en qué he mejorado**
  
 - **Aprendizajes técnicos** (Git/GitHub, Maven, pruebas, diseño...):
-- **Competencias organizativas y de equipo:**
-- **Dificultades encontradas y cómo las resolví:**
+He aprendido el funcionamiento de GitHub y cómo trabajar con él; la creación de proyecto con Maven, así como la planificación y ejecución de tests. El diseño de las páginas basándome en el lenguaje markdown. El uso de la IA para la realización de tareas automatizadas, poniendo mayor atención al diseño y  gestión. Además, he aprendido a desarrollar un proyecto basándome en el paradigma cliente/servidor, de forma más acorde a la Ingeniería del Software.
+- **Competencias organizativas y de equipo:** He tenido el rol de secretario, siendo el encargado de llevar la gestión de las actas de las reuniones del equipo.
+- **Dificultades encontradas y cómo las resolví:** Tuve problemas al inicio al intentar crear y subir mis ramas locales, lo cual pude solucionar aprendiendo sobre la importancia de actualizar el contenido de las ramas locales respecto al repositorio. 
+También tuve la confusión con los CDU 10, 11 y 12, que realmente eran los CDU 11, 12 y 13; tuve que realizar un parche en el repositorio para poner correctamente la numeración y posteriormente implementar el CDU10, dado que solo fue una confusión con la numeración de los CDU.
 - **Qué haría de forma diferente en futuros proyectos:**
- 
+Gracias a la experiencia empezaría realizando la implementación de los CDU en base a la planificación de forma correcta, evitando cambios y parches posteriores.
+
 ---
  
 ### 💻 Ernesto Morales Mora — Desarrollo
