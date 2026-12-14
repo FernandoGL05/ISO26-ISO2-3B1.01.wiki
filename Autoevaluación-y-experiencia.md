@@ -136,7 +136,7 @@ Cada integrante completa su apartado con **(a)** la nota individual que cree mer
 | Fernando Gallego López | 👑 Coordinador | __ / 10 | 🔴 |
 | Diego Calcerrada Romero | 📝 Secretario | 7 / 10 | 🟢 |
 | Ernesto Morales Mora | 💻 Desarrollo | __ / 10 | 🔴 |
-| Ainhoa Mendoza Ruiz | 💻 Desarrollo | __ / 10 | 🟢 |
+| Ainhoa Mendoza Ruiz | 💻 Desarrollo | 7,5 / 10 | 🟢 |
 | Javier Herreros Pinilla | 💻 Desarrollo | __ / 10 | 🔴 |
 | Miguel Gómez-Carreño Rodríguez-Escalona | 💻 Desarrollo | __ / 10 | 🔴 |
 | Rubén Humanes de Paz | 💻 Desarrollo | __ / 10 | 🔴 |
@@ -199,7 +199,7 @@ Gracias a la experiencia empezaría realizando la implementación de los CDU en 
  
 ### 💻 Ainhoa Mendoza Ruiz — Desarrollo
  
-**1. Nota individual: 8 / 10**
+**1. Nota individual: 7,5 / 10**
  
 - **Justificación de la nota** (tareas realizadas, implicación, cumplimiento de plazos): He realizado de principio a fin los casos de uso CU23, CU24 y CU25, participando en sus distintas fases: análisis, diseño, implementación, pruebas, documentación y validación. También he contribuido a la elaboración de la wiki del proyecto. Al principio tuve que aprender a trabajar con GitHub, crear ramas, gestionar issues y preparar pull requests; con la práctica fui desenvolviéndome mejor y entendiendo cómo estas herramientas ayudan a organizar el trabajo en equipo. Considero que mi participación en los casos de uso y en la documentación me ha permitido contribuir al proyecto y adquirir experiencia útil para futuros trabajos.
  
