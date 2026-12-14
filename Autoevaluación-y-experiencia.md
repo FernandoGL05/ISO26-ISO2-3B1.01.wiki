@@ -136,7 +136,7 @@ Cada integrante completa su apartado con **(a)** la nota individual que cree mer
 | Fernando Gallego López | 👑 Coordinador | __ / 10 | 🔴 |
 | Diego Calcerrada Romero | 📝 Secretario | 7 / 10 | 🟢 |
 | Ernesto Morales Mora | 💻 Desarrollo | __ / 10 | 🔴 |
-| Ainhoa Mendoza Ruiz | 💻 Desarrollo | __ / 10 | 🔴 |
+| Ainhoa Mendoza Ruiz | 💻 Desarrollo | __ / 10 | 🟢 |
 | Javier Herreros Pinilla | 💻 Desarrollo | __ / 10 | 🔴 |
 | Miguel Gómez-Carreño Rodríguez-Escalona | 💻 Desarrollo | __ / 10 | 🔴 |
 | Rubén Humanes de Paz | 💻 Desarrollo | __ / 10 | 🔴 |
@@ -199,16 +199,16 @@ Gracias a la experiencia empezaría realizando la implementación de los CDU en 
  
 ### 💻 Ainhoa Mendoza Ruiz — Desarrollo
  
-**1. Nota individual: __ / 10**
+**1. Nota individual: 8 / 10**
  
-- **Justificación de la nota** (tareas realizadas, implicación, cumplimiento de plazos):
+- **Justificación de la nota** (tareas realizadas, implicación, cumplimiento de plazos): He realizado de principio a fin los casos de uso CU23, CU24 y CU25, participando en sus distintas fases: análisis, diseño, implementación, pruebas, documentación y validación. También he contribuido a la elaboración de la wiki del proyecto. Al principio tuve que aprender a trabajar con GitHub, crear ramas, gestionar issues y preparar pull requests; con la práctica fui desenvolviéndome mejor y entendiendo cómo estas herramientas ayudan a organizar el trabajo en equipo. Considero que mi participación en los casos de uso y en la documentación me ha permitido contribuir al proyecto y adquirir experiencia útil para futuros trabajos.
  
 **2. Qué he aprendido y en qué he mejorado**
  
-- **Aprendizajes técnicos** (Git/GitHub, Maven, pruebas, diseño...):
-- **Competencias organizativas y de equipo:**
-- **Dificultades encontradas y cómo las resolví:**
-- **Qué haría de forma diferente en futuros proyectos:**
+- **Aprendizajes técnicos** (Git/GitHub, Maven, pruebas, diseño...): He aprendido a desarrollar casos de uso desde el análisis hasta su validación, y a utilizar GitHub para trabajar con ramas, issues y pull requests. También he adquirido experiencia con la documentación del proyecto, las pruebas y Maven.
+- **Competencias organizativas y de equipo:** He mejorado mi capacidad para organizar el trabajo y coordinarme con mis compañeros. La elaboración de la wiki también me ha ayudado a valorar la importancia de mantener la documentación clara y útil para el equipo.
+- **Dificultades encontradas y cómo las resolví:**Al principio me costó entender el funcionamiento del proyecto y familiarizarme con las herramientas. Gracias a la ayuda y colaboración de mis compañeros, y a la experiencia que fui adquiriendo, pude superar esas dificultades y contribuir a sacar adelante el trabajo.
+- **Qué haría de forma diferente en futuros proyectos:** Este proyecto me ha hecho darme cuenta de la importancia de trabajar con cuidado, mantener una buena organización y seguir una metodología adecuada. En futuros proyectos aplicaré desde el principio los conocimientos adquiridos para afrontar el trabajo con más seguridad y planificarlo mejor.
  
 ---
  
