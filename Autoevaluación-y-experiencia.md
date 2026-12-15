@@ -133,7 +133,7 @@ Cada integrante completa su apartado con **(a)** la nota individual que cree mer
  
 | Integrante | Rol | Nota que creo merecer | Estado |
 |---|---|---|---|
-| Fernando Gallego López | 👑 Coordinador | __ / 10 | 🔴 |
+| Fernando Gallego López | 👑 Coordinador | 8,5 / 10 | 🟢 |
 | Diego Calcerrada Romero | 📝 Secretario | 7 / 10 | 🟢 |
 | Ernesto Morales Mora | 💻 Desarrollo | 8 / 10 | 🟢 |
 | Ainhoa Mendoza Ruiz | 💻 Desarrollo | 7,5 / 10 | 🟢 |
@@ -147,20 +147,23 @@ Cada integrante completa su apartado con **(a)** la nota individual que cree mer
 ---
  
 ### 👑 Fernando Gallego López — Coordinador
- 
-**1. Nota individual: __ / 10**
- 
-- **Justificación de la nota** (tareas realizadas, implicación, cumplimiento de plazos):
- 
+
+**1. Nota individual: 8,5 / 10**
+
+- **Justificación de la nota** (tareas realizadas, implicación, cumplimiento de plazos): He sido responsable de los casos de uso CU02, CU03, CU04 y CU05, además de participar en la implementación e integración del CU01, que permitió conectar la autenticación y la gestión de sesiones con el resto del sistema. También completé el análisis, diseño y pruebas retrospectivas del CU02 y activé el control obligatorio del 75 % de cobertura mediante JaCoCo. Como coordinador, he intentado ayudar a organizar el trabajo del equipo y mantener actualizada la documentación y la planificación. Al principio nos centramos demasiado en implementar los casos de uso y dejamos algunas disciplinas para más adelante. Considero que podría haber llevado un seguimiento más estricto de las tareas y los plazos, pero estoy satisfecho con mi implicación y con el resultado del proyecto.
+
 **2. Qué he aprendido y en qué he mejorado**
- 
-- **Aprendizajes técnicos** (Git/GitHub, Maven, pruebas, diseño...):
-- **Competencias organizativas y de equipo:**
-- **Dificultades encontradas y cómo las resolví:**
-- **Qué haría de forma diferente en futuros proyectos:**
- 
+
+- **Aprendizajes técnicos** (Git/GitHub, Maven, pruebas, diseño...): He aprendido a trabajar con ramas, issues, pull requests y releases en GitHub, así como a gestionar un proyecto Maven con módulos de cliente y servidor. La integración del CU01 me ha ayudado a entender mejor la autenticación, las sesiones y los permisos de acceso. También he mejorado en la elaboración de diagramas, el diseño de pruebas con clases de equivalencia, valores límite y caja blanca, las pruebas parametrizadas con JUnit y la comprobación de cobertura mediante JaCoCo. He aprendido a utilizar la IA como apoyo, revisando el código y comprobando los resultados de las pruebas.
+
+- **Competencias organizativas y de equipo:** Como coordinador, he comprendido la importancia de repartir las tareas, mantener una comunicación frecuente y comprobar que el trabajo de cada integrante encaja con el del resto. También he aprendido que no basta con tener el código funcionando, sino que es necesario mantener la planificación, la documentación y la trazabilidad al día.
+
+- **Dificultades encontradas y cómo las resolví:** Una de las principales dificultades fue integrar los distintos casos de uso con el sistema de autenticación común. Además, tuvimos que corregir nuestra forma de trabajar cuando detectamos que no estábamos completando correctamente todas las disciplinas ni cerrando las iteraciones según la planificación. Con la ayuda de mis compañeros, las indicaciones de la profesora y las pruebas de integración, fuimos resolviendo estos problemas y completando la documentación que faltaba.
+
+- **Qué haría de forma diferente en futuros proyectos:** Intentaría definir desde el principio unas reglas de trabajo claras y hacer un seguimiento más frecuente de las tareas como coordinador. Realizaría el análisis, el diseño y las pruebas de cada caso de uso en su iteración, sin acumularlos para el final. También llevaría un registro diario de las horas y revisaría periódicamente el cumplimiento de los plazos para detectar antes las desviaciones.
+
 ---
- 
+
 ### 📝 Diego Calcerrada Romero — Secretario
  
 **1. Nota individual: 7 / 10**
