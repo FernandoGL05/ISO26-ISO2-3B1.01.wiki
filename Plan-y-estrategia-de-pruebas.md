@@ -50,6 +50,8 @@ Se añaden casos basados en posibles defectos: valores nulos, cadenas vacías o 
 | --- | --- | --- | --- | --- | --- |
 | Por completar | Por completar | Por completar | Por completar | CE / VL / CE-error | RF/CU/RNF |
 
+Ejemplo de la plantilla ya rellenada: [diseño formal de pruebas de CU19](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/blob/develop/docs/pruebas/CU19-diseno-pruebas.md). Los 27 casos de uso tienen el suyo en [`docs/pruebas/`](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/tree/develop/docs/pruebas).
+
 CE: clases de equivalencia. VL: valores límite. CE-error: conjetura de errores.
 
 ## 5. Combinación de valores
@@ -189,14 +191,16 @@ La página «Informes de pruebas» recogerá una fila por módulo y ejecución o
 
 | Fecha | Iteración | Commit/versión | Módulo | Ejecutadas (Surefire) | Fallos | Errores | Omitidas | Cobertura líneas | Cobertura ramas | Evidencia/CI | Estado |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Pendiente | IT7 | Pendiente | Cliente | — | — | — | — | — | — | Pendiente | No verificado |
-| Pendiente | IT7 | Pendiente | Servidor | — | — | — | — | — | — | Pendiente | No verificado |
+| 13/12/2026 | IT9 / IT10 | `v1.0.0` (módulos `1.7.0`) | Servidor | 1398 | 0 | 0 | 0 | 86,28 % | 69,60 % | [Informes de pruebas](Informes-de-pruebas) | Verificado |
+| 13/12/2026 | IT9 / IT10 | `v1.0.0` (módulos `1.7.0`) | Cliente | 206 | 0 | 0 | 0 | 82,57 % | 61,88 % | [Informes de pruebas](Informes-de-pruebas) | Verificado |
+
+Las dos filas son el registro final de la release `v1.0.0`, como ejemplo de la plantilla.
 
 En esta página se define el procedimiento; los resultados reales se publicarán en «Informes de pruebas» tras comprobar los informes. No se atribuyen cifras de cobertura ni resultados a una ejecución no inspeccionada.
 
 ## 11. Responsabilidades, planificación y seguimiento
 
-Se propone el siguiente reparto, pendiente de acuerdo del equipo:
+El equipo acordó y aplicó el siguiente reparto:
 
 - Responsable de la estrategia: mantener este procedimiento, su plantilla y un ejemplo de aplicación; comunicar las directrices al equipo.
 - Responsable de cada CU: diseñar y documentar sus pruebas de cliente y servidor, reutilizar los tests existentes, implementar los casos faltantes y corregir los defectos detectados.
@@ -217,4 +221,4 @@ Cada trabajo se vinculará a su issue antes de comenzar. Los defectos nuevos se 
 - [Configuración Maven y JaCoCo](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/blob/develop/pom.xml).
 - [GitHub Actions](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/actions).
 
-**Estado:** propuesta de estrategia documental del 04/12/2026, pendiente de revisión y ratificación del equipo. Las pruebas y verificaciones de los CU se documentarán en sus tareas correspondientes.
+**Estado:** 🟢 Estrategia aprobada (04/12/2026, D-028) y aplicada en todo el proyecto. Los 27 casos de uso (CU01–CU27) tienen su diseño formal de pruebas en `docs/pruebas/` y sus pruebas parametrizadas de JUnit 6. La release `v1.0.0` termina con 1.604 pruebas superadas, sin fallos ni errores, y con el umbral de cobertura cumplido en los dos módulos (ver «Informes de pruebas»).
