@@ -25,9 +25,12 @@ ISO2-2026-GrupoB101-Testing-P1/
 
 ## 3. Indicaciones
 
-- Hay que subir un .zip con los repositorios al campus para la entrega
-- En los pdf de cada problema hay que poner el enlace a su correspondiente repositorio
-- Indicar qué hace cada pareja en cada apartado
+- El coordinador entregará en Campus Virtual un único fichero ZIP que contenga los tres documentos PDF correspondientes al ejercicio teórico.
+- Cada documento PDF incluirá el enlace a su repositorio correspondiente.
+- Los documentos teóricos estarán enlazados desde las wikis.
+- Se identificará qué pareja ha realizado cada paso.
+- Los tres repositorios deberán estar compartidos con todos los integrantes del grupo y con el profesor de prácticas.
+- Los informes de JaCoCo y Surefire estarán disponibles en sus correspondientes repositorios.
 
 ## 4. Reparto de pasos por pareja
 
@@ -43,26 +46,35 @@ Cada PDF `ISO2-2026-GrupoB101-Testing-PM.pdf` se enlazará aquí y en la wiki de
 
 ## 5. Documentos de diseño de pruebas (paso 2)
 
-| Problema | PDF | Pareja que lo ha hecho | Estado |
-|---|---|---|---|
-| **P1** · Aparcamiento | [ISO2-2026-GrupoB101-Testing-P1.pdf](https://github.com/diego-cr-code/ISO2-2026-GrupoB101-Testing-P1/blob/docs/diseno-pruebas-p1/docs/ISO2-2026-GrupoB101-Testing-P1.pdf) | Pareja 2: Ernesto Morales, Ainhoa Mendoza | Fusionado en `develop` del P1 (PR [#3](https://github.com/diego-cr-code/ISO2-2026-GrupoB101-Testing-P1/pull/3)) |
-| **P2** · Becas | Pendiente | Pareja 3: Fernando Gallego, Miguel Gómez-Carreño | Pendiente |
-| **P3** · Riego | [ISO2-2026-GrupoB101-Testing-P3.pdf](https://github.com/diego-cr-code/ISO2-2026-GrupoB101-Testing-P3/blob/docs/et0201-paso2-pareja1/docs/ISO2-2026-GrupoB101-Testing-P3.pdf) | Pareja 1: Diego Calcerrada, Javier Herreros, Rubén Humanes | Subido (PR [#2](https://github.com/diego-cr-code/ISO2-2026-GrupoB101-Testing-P3/pull/2) a `develop` del P3, aprobado por la pareja 2) |
+| Problema | PDF | Pareja responsable | Estado |
+| --- | --- | --- | --- |
+| P1 – Aparcamiento | [Documento PDF](https://github.com/diego-cr-code/ISO2-2026-GrupoB101-Testing-P1/blob/develop/docs/ISO2-2026-GrupoB101-Testing-P1.pdf) | Pareja 2 | Completado. PR [#3](https://github.com/diego-cr-code/ISO2-2026-GrupoB101-Testing-P1/pull/3) fusionada |
+| P2 – Becas | [Documento PDF](https://github.com/diego-cr-code/ISO2-2026-GrupoB101-Testing-P2/blob/develop/docs/ISO2-2026-GrupoB101-Testing-P2.pdf) | Pareja 3 | Completado. PR aceptada |
+| P3 – Riego | [Documento PDF](https://github.com/diego-cr-code/ISO2-2026-GrupoB101-Testing-P3/blob/docs/et0201-paso2-pareja1/docs/ISO2-2026-GrupoB101-Testing-P3.pdf) | Pareja 1 | Completado. PR [#2](https://github.com/diego-cr-code/ISO2-2026-GrupoB101-Testing-P3/pull/2) aprobada |
 
-Cada PDF se guarda en la carpeta `docs/` del repositorio de su problema y se incluye también en el ZIP de la entrega del campus.
+Los tres documentos se incluirán en el ZIP de entrega del Campus Virtual.
 
 ## 6. Pruebas JUnit (paso 3)
 
-| Problema | Rama | Pareja que lo ha hecho | Resultado | Estado |
-|---|---|---|---|---|
-| **P1** · Aparcamiento | Pendiente | Pareja 3: Fernando Gallego, Miguel Gómez-Carreño | Pendiente | Pendiente |
-| **P2** · Becas | Pendiente | Pareja 1: Diego Calcerrada, Javier Herreros, Rubén Humanes | Pendiente | Pendiente del diseño (paso 2) |
-| **P3** · Riego | [`hotfix`](https://github.com/diego-cr-code/ISO2-2026-GrupoB101-Testing-P3/tree/hotfix) | Pareja 2: Ernesto Morales, Ainhoa Mendoza | 164 pruebas, 0 fallos. JaCoCo: líneas 98,3 % y ramas 97,9 % | PR [#3](https://github.com/diego-cr-code/ISO2-2026-GrupoB101-Testing-P3/pull/3) a `develop` y [#4](https://github.com/diego-cr-code/ISO2-2026-GrupoB101-Testing-P3/pull/4) a `main` |
+| Problema | Rama de pruebas | Pareja responsable | Pruebas superadas | Cobertura de líneas | Cobertura de ramas |
+| --- | --- | --- | --- | --- | --- |
+| P1 – Aparcamiento | hotfix/pruebas-p1 | Pareja 3 | 122/122 | 97,83 % | 100 % |
+| P2 – Becas | hotfix | Pareja 1 | 398/398 | 97,6 % global | 100 % |
+| P3 – Riego | hotfix | Pareja 2 | 164/164 | 98,3 % | 97,9 % |
 
-Las pruebas del P3 implementan todos los casos del diseño de la pareja 1:
-- 18 de each use;
-- 77 de pairwise, que cubren 233 de 233 pares;
-- 11 de decisiones;
-- 21 de MC/DC.
+En el P2 se alcanza el 100 % de cobertura de instrucciones, líneas y ramas excluyendo la clase AppP2, que constituye el punto de entrada de la aplicación.
 
-Además hay pruebas de `DatosRiego`, `Recomendacion` y `Main`. Son pruebas parametrizadas con `@CsvSource`, una fila por caso. El `pom.xml` hace fallar el build si la cobertura baja del 80 %.
+Los tres proyectos superan el requisito mínimo del 80 % de cobertura establecido en el enunciado.
+
+### Wikis individuales e informes
+
+- [Wiki del P1 – Aparcamiento](https://github.com/diego-cr-code/ISO2-2026-GrupoB101-Testing-P1/wiki)
+- [Wiki del P2 – Becas universitarias](https://github.com/diego-cr-code/ISO2-2026-GrupoB101-Testing-P2/wiki)
+- [Wiki del P3 – Sistema de riego](https://github.com/diego-cr-code/ISO2-2026-GrupoB101-Testing-P3/wiki)
+
+### Resultados globales
+
+- Pruebas ejecutadas: 684.
+- Pruebas superadas: 684.
+- Fallos declarados: 0.
+- Los tres proyectos superan el 80 % de cobertura.
