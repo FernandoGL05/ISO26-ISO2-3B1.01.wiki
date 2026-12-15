@@ -3,7 +3,7 @@
    ◢■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■◣
   ◢╔═══════════════════════════════════════════════════════════════╗◣
   █║                                                               ║█
-  █║                   ✚  ACTAS DE REUNIONES  ✚                    ║█
+  █║                   ✚  ACTAS DE REUNIONES  ✚                   ║█
   █║                   ════════════════════════                    ║█
   █║                                                               ║█
   █║       ISO26-ISO2-3B1.01  ·  Ingeniería del Software II        ║█
@@ -102,6 +102,12 @@ Elección de los roles del equipo:
 | Fernando Gallego López | 🎯 Coordinador |
 | Diego Calcerrada Romero | 📝 Secretario |
  
+El resto de roles y responsabilidades se detallan en [[Equipo y roles]].
+ 
+**🔗 Compromisos e issues**
+ 
+Sin issue ni PR asociadas: reunión de organización del equipo.
+ 
 **➡️ Próximos pasos**
  
 1. Especificación de los requisitos.
@@ -139,6 +145,13 @@ Se ha creado un fichero `DECISIONS.md` en el que se recogerá cada decisión tom
 **📋 Especificación de los requisitos**
 Se ha llevado a cabo una lectura conjunta del enunciado del proyecto y se han especificado los requisitos funcionales a implementar.
  
+**🔗 Compromisos e issues**
+ 
+| Compromiso | Issue / PR |
+|---|---|
+| Creación de `DECISIONS.md` | [DECISIONS.md](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/blob/develop/DECISIONS.md) |
+| Creación de las ramas `develop` y `features` | Sin issue ni PR asociadas (configuración del repositorio) |
+ 
 **➡️ Próximos pasos**
  
 1. Creación de los diagramas de casos de uso.
@@ -169,6 +182,10 @@ Se han debatido los diferentes casos de uso entre los miembros del equipo para l
  
 > [!IMPORTANT]
 > **Acuerdo:** los CDU se dividen en **cliente-servidor**, indicando las acciones del cliente y del servidor en el mismo caso de uso.
+ 
+**🔗 Compromisos e issues**
+ 
+Sin issue ni PR asociadas: reunión de organización del equipo.
  
 **➡️ Próximos pasos**
  
@@ -207,6 +224,10 @@ Se han debatido los diferentes casos de uso entre los miembros del equipo para l
 **📄 Creación del documento**
 Se creó el escrito del trabajo teórico, definiendo en él los requisitos y la planificación del proyecto a desarrollar.
  
+**🔗 Compromisos e issues**
+ 
+Sin issue ni PR asociadas: reunión de organización del equipo.
+ 
 **➡️ Próximos pasos**
  
 1. Realizar las tablas de planificación.
@@ -239,6 +260,10 @@ Se creó el escrito del trabajo teórico, definiendo en él los requisitos y la 
 - Se realizaron las tablas del cliente.
 - Se realizaron las tablas del servidor.
  
+**🔗 Compromisos e issues**
+ 
+Sin issue ni PR asociadas: reunión de organización del equipo.
+ 
 **➡️ Próximos pasos**
  
 1. Revisión del trabajo realizado hasta el momento.
@@ -248,7 +273,7 @@ Se creó el escrito del trabajo teórico, definiendo en él los requisitos y la 
  
 ## Acta 6 (06/11/2026)
  
-> *Modificación del formato de la wiki para unificar todas las páginas*
+> *Modificación del formato de la wiki para unificar todas las páginas.*
  
 | 📅 Fecha | ⏱️ Duración | 📍 Medio | 👥 Asistencia |
 |:-:|:-:|:-:|:-:|
@@ -272,6 +297,10 @@ Se creó el escrito del trabajo teórico, definiendo en él los requisitos y la 
 **🗒️ Desarrollo y acuerdos**
  
 Se han discutido los diferentes formatos que añadir a la Wiki del trabajo y se ha decidido como organizar cada página, añadiendo elementos visuales como tablas, gráficos o emoticonos que permiten al visitante de la página poder navegar por ella de forma más intuitiva.
+ 
+**🔗 Compromisos e issues**
+ 
+Sin issue ni PR asociadas: reunión de organización del equipo.
  
 **➡️ Próximos pasos**
  
@@ -298,11 +327,15 @@ Se han discutido los diferentes formatos que añadir a la Wiki del trabajo y se 
  
 1. Finalización de la gestión de la configuración.
 2. Finalización de la planificación.
-3. Avance de la gestión de calidad
+3. Avance de la gestión de calidad.
  
 **🗒️ Desarrollo y acuerdos**
  
 Se han acabado los apartados de gestión de la configuración, definiendo todos los puntos del plan de CM, y la planificación del desarrollo del proyecto; queda pendiente de revisar la gestión de calidad para llevar a cabo la entrega final del trabajo teórico.
+ 
+**🔗 Compromisos e issues**
+ 
+Sin issue ni PR asociadas: reunión de organización del equipo.
  
 **➡️ Próximos pasos**
  
@@ -333,9 +366,13 @@ Se han acabado los apartados de gestión de la configuración, definiendo todos 
 Se ha revisado el trabajo teórico para aclarar conceptos y detectar posibles errores.
 Se ha hecho la entrega del hito 1 trabajo teórico a fecha de 12/11/2026.
  
+**🔗 Compromisos e issues**
+ 
+Sin issue ni PR asociadas: reunión de organización del equipo.
+ 
 **➡️ Próximos pasos**
  
-< A esperas del hito 2 del trabajo e implementación >
+Pendiente del hito 2 del trabajo y de la implementación.
  
 ---
  
@@ -358,6 +395,12 @@ Se ha hecho la entrega del hito 1 trabajo teórico a fecha de 12/11/2026.
 **🗒️ Desarrollo y acuerdos**
  
 Se ha creado el código correspondiente para el CDU 1 tanto como para cliente como para servidor.
+ 
+**🔗 Compromisos e issues**
+ 
+| Compromiso | Issue / PR |
+|---|---|
+| Implementación del CDU 1 (cliente y servidor) | [PR #28](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pull/28) |
  
 **➡️ Próximos pasos**
  
@@ -389,6 +432,13 @@ Se ha creado el código correspondiente para el CDU 1 tanto como para cliente co
 Se han actualizado las páginas de planificación y gestión de la planificación con los últimos contenidos y arreglos del trabajo. Se han arreglado las etiquetas de los CDU 11, 12 y 13 que anteriormente aparecían como CDU 10, 11 y 12. 
 Se ha añadido agente.md para aprovechar los prompts que los miembros del equipo vean útiles, esto permite que otros miembros hagan uso de ellos para trabajar de forma más eficiente.
  
+**🔗 Compromisos e issues**
+ 
+| Compromiso | Issue / PR |
+|---|---|
+| Creación de `agente.md` | [PR #44](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pull/44) |
+| Corrección de las etiquetas de los CDU 11, 12 y 13 | [PR #46](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pull/46) y [D-034](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/blob/develop/DECISIONS.md) |
+ 
 **➡️ Próximos pasos**
  
 1. Implementación de los CDU restantes.
@@ -397,7 +447,7 @@ Se ha añadido agente.md para aprovechar los prompts que los miembros del equipo
  
 ## Acta 11 (04/12/2026)
  
-> *Revisión de los cambios necesarios del proyecto.*
+> *Release, versionado, diagramas de análisis y diseño y corrección del apartado de calidad.*
  
 | 📅 Fecha | ⏱️ Duración | 📍 Medio | 👥 Asistencia |
 |:-:|:-:|:-:|:-:|
@@ -419,6 +469,14 @@ Se ha añadido agente.md para aprovechar los prompts que los miembros del equipo
 Se ha llevado a cabo la primera release y se ha corregido el problema del versionado.
 Se han revisado los diagramas de análisis y diseño que se habían realizado.
 Se ha corregido el apartado de calidad, incluyendo y detallando ciertas características de calidad de las que se han tomado en cuenta para el desarrollo del proyecto.
+ 
+**🔗 Compromisos e issues**
+ 
+| Compromiso | Issue / PR |
+|---|---|
+| Primera release (v0.1.0) | [PR #53](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pull/53) y [PR #56](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pull/56) |
+| Corrección del versionado | [D-027](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/blob/develop/DECISIONS.md) |
+| Corrección del apartado de calidad | [D-026](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/blob/develop/DECISIONS.md) |
  
 **➡️ Próximos pasos**
  
@@ -453,6 +511,13 @@ Se ha corregido el apartado de calidad, incluyendo y detallando ciertas caracter
 Se han creado y revisado los issues para que se correspondan con el formato correcto necesario para el proyecto. Se ha creado la página de informes de prueba, en la que se van a recopilar los resultados de los test unitarios aplicados a cada CDU.
 Se ha ajustado la planificación para ajustarse al resultado real del desarrollo del proyecto.
  
+**🔗 Compromisos e issues**
+ 
+| Compromiso | Issue / PR |
+|---|---|
+| Plan y estrategia de pruebas | [PR #55](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pull/55), [PR #57](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pull/57) y [D-028](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/blob/develop/DECISIONS.md) |
+| Cobertura mínima obligatoria con JaCoCo | [Issue #86](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/issues/86) y [PR #90](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pull/90) |
+ 
 **➡️ Próximos pasos**
  
 1. Siguiente release v0.2.0
@@ -482,17 +547,26 @@ Se ha ajustado la planificación para ajustarse al resultado real del desarrollo
  
 **🗒️ Desarrollo y acuerdos**
  
-*** Cierre de iteraciones***
+**Cierre de iteraciones**
 Se ha cerrado la IT5 en la versión 1.5.0, con los CU10 y CU21, y la IT6 en la versión 1.6.0, con los CU09, CU07 y CU26.
  
-*** Release v0.2.0***
+**Release v0.2.0**
 Se ha publicado la release v0.2.0 en `main`, con su etiqueta y su Release en GitHub. El proyecto queda en la versión 0.2.0 y el cliente y el servidor en la 1.6.0. Pasan 1063 tests en el servidor y 160 en el cliente, y se cumple la cobertura exigida con JaCoCo.
  
-*** Preparación de `develop`***
+**Preparación de `develop`**
 Se ha dejado `develop` listo para la IT9: el proyecto pasa a 1.0.0-SNAPSHOT y los módulos a 1.7.0-SNAPSHOT (PR #130).
  
-*** Wiki***
+**Wiki**
 Se ha actualizado la página de Planificación con la release y la apertura de la IT9.
+ 
+**🔗 Compromisos e issues**
+ 
+| Compromiso | Issue / PR |
+|---|---|
+| Cierre de la IT5 | [PR #60](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pull/60) |
+| Cierre de la IT6 | [PR #126](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pull/126) |
+| Release v0.2.0 | [PR #128](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pull/128) y [PR #129](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pull/129) |
+| Preparación de `develop` para la IT9 | [PR #130](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pull/130) |
  
 **➡️ Próximos pasos**
  
@@ -539,7 +613,7 @@ Se ha actualizado la página de Planificación con la release y la apertura de l
  
 ````text
 ────────────────────────────────────────────────────────────────
-  ISO26-ISO2-3B1.01  ·  Última actualización: 11/12/2026
+  ISO26-ISO2-3B1.01  ·  Última actualización: 15/12/2026
 ────────────────────────────────────────────────────────────────
 ````
  
