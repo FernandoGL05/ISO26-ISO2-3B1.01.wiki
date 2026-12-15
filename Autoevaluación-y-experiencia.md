@@ -34,77 +34,110 @@ Esta página recoge la reflexión grupal e individual sobre el proceso de desarr
 ---
  
 ## 📔 1. Diario del proyecto
- 
-Registro cronológico de los aspectos más importantes con los que nos hemos encontrado: **errores que nos obligaron a cambiar la planificación**, incidencias de **GitHub** (ramas, conflictos, *pull requests*, Actions, permisos...) y de **Maven** (dependencias, *build*, plugins, versiones de Java...).
- 
+
+El desarrollo se vio condicionado por incidencias técnicas y por desviaciones en la aplicación del Proceso Unificado de Desarrollo (PUD). Se registran los hechos respaldados por el repositorio y las reflexiones de los integrantes.
+
 ### 🗓️ Resumen por iteración
- 
+
 | Fecha / Iteración | Tipo | Qué ocurrió | Impacto en la planificación | Cómo se resolvió | Lección |
 |---|---|---|---|---|---|
-| | 🐞 Error | | | | |
-| | 🐙 GitHub | | | | |
-| | 📦 Maven | | | | |
-| | 📅 Planificación | | | | |
- 
-> Añade tantas filas como necesites. Tipos sugeridos: 🐞 Error · 🐙 GitHub · 📦 Maven · 📅 Planificación · 🧩 Análisis/requisitos.
- 
+| 21–24/11 · IT1, IT5–IT8 | [📅 Planificación](Planificación) | Se integraron funcionalidades antes de cerrar las iteraciones anteriores. | Se acumularon actividades RADIT y cierres de versión pendientes. | Integración del sistema de autenticación ([PR #28](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pull/28)) y replanificación posterior (D-027). | Respetar dependencias y cerrar cada incremento con sus entregables. |
+| 23/11 · Elaboración/construcción | 📦 Maven | El POM padre contenía un bloque `build` duplicado. | Fue necesaria una corrección de la configuración común antes de continuar con la integración. | Eliminación del bloque duplicado en [PR #25](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pull/25). | Validar la configuración común mediante una compilación limpia. |
+| 01/12 · IT7 | 🐞 Error | Se confundió la numeración de CU10, CU11 y CU12 con CU11, CU12 y CU13. | Hubo que renombrar los casos y recuperar una prueba afectada. | Corrección mediante [PR #46](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pull/46); CU10 se completó después en [PR #105](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pull/105). | Contrastar identificadores y alcance de cada RF antes de implementar. |
+| 03–08/12 · Replanificación | [📅 Planificación](Planificación) | Tras la revisión de la profesora se detectaron carencias de documentación, versionado y seguimiento. | Se reordenaron los CU pendientes y se programó trabajo retrospectivo. | D-027, D-028 y primera línea base [v0.1.0](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/releases/tag/v0.1.0) (04/12). | Documentar y probar durante cada iteración, no al final. |
+| 08/12 · IT7 y siguientes | 🧪 Calidad | El umbral de cobertura necesitaba aplicarse como condición obligatoria del build. | Se incorporó una comprobación común a todos los módulos. | [Issue #86](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/issues/86) y [PR #90](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pull/90): `haltOnFailure=true`, mínimo del 75 % por módulo. | Automatizar los criterios de aceptación medibles. |
+| 10–13/12 · IT5–IT10 | 🧩 Análisis/diseño/pruebas | Parte de los casos ya integrados carecía de documentación y diseño formal de pruebas completo. | Se planificaron intervenciones retrospectivas sin alterar el historial. | Entre otras, [PR #111](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pull/111), [PR #139](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pull/139) y [PR #147](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pull/147). | Completar RADIT antes de cerrar las tareas. |
+| 15/12 · Verificación posterior a la release | 🧪 Calidad | Faltaba acreditar recuperación tras fallos de comunicación en CU03 y CU04. | Se añadió verificación posterior a la entrega v1.0.0. | [PR #151](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pull/151): seis escenarios de fallo y recuperación; CI correcta en `develop`. | Probar la recuperación además del tratamiento del error. |
+
 ### 🔎 Incidencias destacadas
- 
-Desarrolla aquí, con más detalle, las 3-5 incidencias que más afectaron al proyecto. Usa esta plantilla para cada una:
- 
-#### Incidencia 1: *(título breve)*
- 
-- **Fecha e iteración:**
-- **Contexto:** qué estábamos haciendo.
-- **Problema:** qué falló y cómo lo detectamos (mensaje de error, *issue*, PR afectado...).
-- **Cambio en la planificación:** qué tareas se retrasaron, se reasignaron o se replantearon.
-- **Solución:** qué hicimos finalmente.
-- **Enlaces:** *issue* / *pull request* / *commit* relacionados.
- 
+
+#### Incidencia 1: Desviación del orden de las iteraciones
+
+- **Fecha e iteración:** noviembre y revisión del 03/12; decisión D-027 del 08/12.
+- **Contexto:** implementación en paralelo de los módulos cliente y servidor.
+- **Problema:** se integraron CU de construcción antes del cierre de elaboración y quedaron pendientes actividades de análisis, diseño, pruebas y versionado.
+- **Cambio en la planificación:** se conservaron las fechas históricas, se reordenaron los CU pendientes y se añadieron regularizaciones retrospectivas.
+- **Solución:** línea base v0.1.0, replanificación D-027 y criterio común D-028; cierres sucesivos hasta v1.0.0.
+- **Enlaces:** [DECISIONS.md](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/blob/develop/DECISIONS.md), [PR #53](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pull/53), [PR #128](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pull/128), [PR #148](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pull/148).
+
+#### Incidencia 2: Configuración Maven duplicada
+
+- **Fecha e iteración:** 23/11/2026, durante la integración de las primeras funcionalidades.
+- **Contexto:** configuración del proyecto Maven multimódulo.
+- **Problema:** bloque `build` duplicado en el POM padre.
+- **Cambio en la planificación:** fue necesario atender una corrección de la configuración compartida; no consta un retraso cuantificado.
+- **Solución:** eliminar la duplicidad mediante una rama de corrección y fusionar la PR.
+- **Enlaces:** [PR #25](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pull/25).
+
+#### Incidencia 3: Confusión de numeración de casos de uso
+
+- **Fecha e iteración:** 01/12/2026, IT7.
+- **Contexto:** desarrollo de los casos de disponibilidad, informes y realización de pruebas.
+- **Problema:** los CU11, CU12 y CU13 habían quedado identificados como CU10, CU11 y CU12; la corrección afectó a las importaciones de una prueba.
+- **Cambio en la planificación:** se tuvo que realizar una intervención de renombrado y completar posteriormente CU10.
+- **Solución:** corregir la numeración y recuperar la prueba mediante la PR #46.
+- **Enlaces:** [PR #46](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pull/46), [PR #105](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pull/105).
+
+#### Incidencia 4: Documentación, pruebas y cobertura insuficientemente formalizadas
+
+- **Fecha e iteración:** 04–13/12/2026, durante la regularización y transición.
+- **Contexto:** revisión de la calidad y de los entregables RADIT.
+- **Problema:** parte de los casos integrados no tenía todavía documentación y diseño formal de pruebas completos; el umbral de cobertura no era obligatorio.
+- **Cambio en la planificación:** se incorporaron tareas retrospectivas y verificaciones comunes, manteniendo las fechas originales de integración.
+- **Solución:** D-028 para el diseño de pruebas, D-030 para JaCoCo obligatorio y PR retrospectivas. La release v1.0.0 registró 1.604 pruebas superadas y cobertura de líneas del 86,28 % (servidor) y 82,57 % (cliente).
+- **Enlaces:** [Issue #52](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/issues/52), [Issue #86](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/issues/86), [PR #90](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pull/90), [PR #111](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pull/111), [PR #147](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pull/147), [v1.0.0](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/releases/tag/v1.0.0).
+
+#### Incidencia 5: Recuperación tras fallos de comunicación
+
+- **Fecha e iteración:** 15/12/2026, después de la release final.
+- **Contexto:** comprobación de RNF-CAL-02 en CU03 y CU04.
+- **Problema:** faltaba evidencia de recuperación, además del manejo de errores HTTP y de conexión.
+- **Cambio en la planificación:** verificación complementaria en `develop`, sin cambiar la release ya publicada.
+- **Solución:** seis escenarios de conexión rechazada, HTTP 500 y HTTP 503 seguidos de consultas correctas. La PR informa de 1.610 pruebas superadas; la ejecución de GitHub Actions de `develop` finalizó correctamente.
+- **Enlaces:** [PR #151](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pull/151), [GitHub Actions](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/actions/runs/49538931607).
+
 ---
- 
+
 ## 📊 2. Autoevaluación del grupo
- 
+
 ### 🎯 Nota que creemos merecer
- 
-| Nota estimada del grupo | **__ / 10** |
+
+| Nota estimada del grupo | **8 / 10 (propuesta para consenso)** |
 |---|---|
- 
+
 ### ⚖️ Justificación de la nota
- 
-Justificamos la nota por bloques (completar con datos concretos del proyecto):
- 
+
 | Aspecto | Valoración | Justificación |
 |---|---|---|
-| Requisitos funcionales implementados | | |
-| Calidad del código y pruebas | | |
-| Uso de Git/GitHub (ramas, PR, revisiones) | | |
-| Gestión con Maven y *releases* | | |
-| Documentación y trazabilidad | | |
-| Planificación y cumplimiento de plazos | | |
-| Trabajo en equipo | | |
- 
+| Requisitos funcionales implementados | Buena | Los 27 CU disponen de implementación en servidor, documentación y pruebas; quedan limitaciones funcionales documentadas y CU25 se consulta por API HTTP, sin cliente Java específico localizado. |
+| Calidad del código y pruebas | Muy buena | La release v1.0.0 registra 1.604 pruebas sin fallos, errores ni omisiones, con 86,28 % y 82,57 % de cobertura de líneas en servidor y cliente. La PR #151 amplía la verificación en develop a 1.610 pruebas. |
+| Uso de Git/GitHub (ramas, PR, revisiones) | Buena | Se emplearon ramas de trabajo, issues, PR e integración continua; al principio hubo errores de sincronización y de trazabilidad. |
+| Gestión con Maven y *releases* | Buena | Proyecto Maven multimódulo, versiones comunes de cliente y servidor y tres releases publicadas. El calendario de releases se desvió del plan original. |
+| Documentación y trazabilidad | Buena, mejorable | Se completaron los documentos de los 27 CU y sus diseños de pruebas, aunque parte del trabajo se realizó retrospectivamente y las issues de algunos CU se crearon después de su implementación. |
+| Planificación y cumplimiento de plazos | Mejorable | Se alteró el orden de las iteraciones y hubo que replanificar; las horas se reconstruyeron retrospectivamente, con imputaciones pendientes de conciliación. |
+| Trabajo en equipo | Bueno | Se repartieron casos de uso y tareas de integración, calidad y regularización; la colaboración permitió recuperar actividades pendientes. |
+
+La nota propuesta reconoce el resultado técnico y la capacidad del equipo para corregir las desviaciones, sin considerar que el proceso haya sido perfecto.
+
 ### 🔗 Traza de un requisito funcional
- 
-Para respaldar la nota, mostramos la trazabilidad completa de **al menos un requisito funcional**, desde su definición hasta la *release* en la que se entregó.
- 
-#### Requisito: *RF-XX — (nombre del requisito)*
- 
+
+#### Requisito: RF02 — Gestionar las citas del paciente
+
 | Etapa | Elemento | Enlace / Referencia |
 |---|---|---|
-| 1. Requisito | Descripción y criterios de aceptación | |
-| 2. Caso de uso / historia de usuario | | |
-| 3. Diseño | Diagramas o decisiones asociadas | |
-| 4. *Issue* | Tarea(s) en el tablero del proyecto | |
-| 5. Rama `feature` | | |
-| 6. Commits | | |
-| 7. *Pull request* | Revisión y aprobación | |
-| 8. Pruebas | Casos de prueba que lo verifican | |
-| 9. Integración en `develop` | | |
-| 10. *Release* | Versión (`vX.Y.Z`) y fecha | |
- 
-**Resumen de la traza:** *(2-3 líneas explicando cómo el requisito llegó hasta la release y qué problemas hubo por el camino).*
- 
+| 1. Requisito | RF02: gestionar las citas del paciente. | [Requisitos y casos de uso](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/wiki/Requisitos-y-casos-de-uso) |
+| 2. Caso de uso / historia de usuario | CU02: consultar, confirmar, solicitar cambio o solicitar cancelación de citas. | [Ficha y documentación CU02](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/blob/develop/docs/CU02-gestion-citas-paciente.md) |
+| 3. Diseño | Ocho diagramas de análisis y diseño completados retrospectivamente. | [Análisis y diseño CU02](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/blob/develop/docs/CU02-gestion-citas-paciente.md), [PR #111](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pull/111) |
+| 4. *Issue* | Servidor y cliente; creadas a posteriori el 10/12 para regularizar la trazabilidad. | [Issue #106](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/issues/106), [Issue #107](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/issues/107) |
+| 5. Rama `feature` | `feature/CU02-gestionar-citas`; rama retrospectiva `test/CU02-gestion-citas`. | [PR #11](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pull/11), [PR #111](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pull/111) |
+| 6. Commits | Integración inicial `aa8fd0b`; regularización `24fd223`. | [Commit inicial](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/commit/aa8fd0b5e7b5d60ff31328040a7f9f3dd83e9986), [commit retrospectivo](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/commit/24fd223d25e4625661c566e8d0df0c3773cb40fc) |
+| 7. *Pull request* | Implementación inicial y regularización de análisis, diseño y pruebas. | [PR #11](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pull/11), [PR #111](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pull/111) |
+| 8. Pruebas | Diseño formal de 80 casos de prueba y 62 nuevas ejecuciones en la regularización; incluye autenticación, permisos, integración y errores de comunicación. | [Diseño de pruebas CU02](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/blob/develop/docs/pruebas/CU02-diseno-pruebas.md), [PR #111](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pull/111) |
+| 9. Integración en `develop` | 21/11/2026 (implementación), 11/12/2026 (regularización). | [PR #11](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pull/11), [PR #111](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pull/111) |
+| 10. *Release* | Primera entrega del código en v0.1.0 (04/12, módulos 1.1.0); regularización incluida en v0.2.0 (11/12) y v1.0.0 (13/12). | [v0.1.0](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/releases/tag/v0.1.0), [v0.2.0](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/releases/tag/v0.2.0), [v1.0.0](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/releases/tag/v1.0.0) |
+
+**Resumen de la traza:** RF02 se implementó en CU02 y se integró el 21/11, antes del cierre previsto de IT5. El código llegó a la línea base v0.1.0. El 11/12 se completaron las disciplinas pendientes mediante la PR #111; la trazabilidad conserva el orden real de los acontecimientos y no presenta las issues retrospectivas como tareas creadas antes de programar.
+
 ### 💡 Lecciones aprendidas
  
 - 🟢 Organización y asignación de tareas mediante *issues* y tableros de proyecto.
@@ -262,26 +295,26 @@ Gracias a la experiencia empezaría realizando la implementación de los CDU en 
 - **Qué haría de forma diferente en futuros proyectos:** Haría el análisis, el diseño y las pruebas a la vez que la implementación de cada caso de uso, y no de forma retrospectiva al final. También comprobaría siempre la rama y el estado del repositorio antes de empezar, y llevaría un registro de las horas dedicadas a cada tarea.
  
 ## 🏫 4. Evaluación de la asignatura
- 
-Opinión del grupo sobre Ingeniería del Software II (consensuada entre todos los integrantes).
- 
+
+Propuesta de valoración para revisar y consensuar entre todos los integrantes.
+
 | | Comentarios |
 |---|---|
-| 👍 **Lo que nos ha gustado** | |
-| 👎 **Lo que no nos ha gustado** | |
-| 🔄 **Lo que cambiaríamos** | |
-| 🧠 **Utilidad para nuestra formación** | |
-| ⏱️ **Carga de trabajo y planificación de la asignatura** | |
- 
-**Valoración global de la asignatura: __ / 10**
- 
-**Comentarios adicionales:**
- 
+| 👍 **Lo que nos ha gustado** | Aplicar la teoría a un proyecto realista y trabajar en equipo con GitHub, Maven, pruebas y gestión de versiones. |
+| 👎 **Lo que no nos ha gustado** | La acumulación de tareas en la recta final y la dificultad inicial para comprender todos los entregables y su relación con las iteraciones. |
+| 🔄 **Lo que cambiaríamos** | Contar desde el inicio con ejemplos completos de un CU que incluyan las cinco disciplinas RADIT, issues de ambos módulos, versionado y cierre de iteración; realizar revisiones intermedias más frecuentes. |
+| 🧠 **Utilidad para nuestra formación** | Hemos comprendido que desarrollar software no consiste únicamente en programar: también requiere requisitos, análisis, diseño, pruebas, calidad, comunicación y mantenimiento de evidencias. |
+| ⏱️ **Carga de trabajo y planificación de la asignatura** | La carga ha sido elevada, especialmente al final. Una planificación más estricta por parte del equipo, junto con revisiones periódicas, habría permitido repartir mejor el esfuerzo. |
+
+**Valoración global de la asignatura: 7,5 / 10 (propuesta para consenso)**
+
+**Comentarios adicionales:** El proyecto ha sido útil para acercarnos a la forma de trabajar en un equipo de desarrollo. Las correcciones realizadas durante el curso nos han permitido entender mejor los objetivos de la asignatura y reconocer aspectos que debemos mejorar en futuros proyectos.
+
 ---
- 
+
 ## 💡 5. Consejos para los alumnos del próximo curso
  
-> Borrador a revisar y completar por el equipo con la experiencia real del proyecto.
+Estos consejos recogen las principales dificultades y aprendizajes descritos por los integrantes durante el proyecto.
  
 1. **Empezad pronto y planificad con margen.** Los imprevistos técnicos y de análisis siempre aparecen; contad con ellos en cada iteración.
 2. **Usad *issues* y el tablero del proyecto desde el primer día**, y enlazad cada *issue* con su rama y su *pull request*: facilita enormemente la trazabilidad.
@@ -294,7 +327,8 @@ Opinión del grupo sobre Ingeniería del Software II (consensuada entre todos lo
 9. **Repartid la carga de forma equilibrada** y revisad en cada iteración si la distribución sigue funcionando.
 10. **Pedid ayuda pronto** a los profesores cuando algo os bloquee.
  
-*(Añadid aquí vuestros propios consejos.)*
+11. **Registrad diariamente las horas por disciplina RADIT.** Evitaréis tener que reconstruir estimaciones al final.
+12. **Comprobad la versión de integración y la versión de release por separado.** Conservad las fechas reales y justificad cualquier desviación del plan.
  
 ---
  
@@ -302,11 +336,11 @@ Opinión del grupo sobre Ingeniería del Software II (consensuada entre todos lo
  
 | Documento | Relación con la autoevaluación |
 |---|---|
-| 👥 Equipo y roles | Responsabilidades asignadas a cada integrante. |
+| [👥 Equipo y roles](Equipo-y-roles) | Responsabilidades asignadas a cada integrante. |
 | 📝 Actas de reuniones | Seguimiento de la participación y los acuerdos del equipo. |
-| 📅 Planificación | Comparación entre las tareas planificadas y las realizadas. |
-| ⚖️ Decisiones | Reflexión sobre las decisiones adoptadas durante el proyecto. |
-| 🚀 Releases | Versiones entregadas y trazabilidad de los requisitos. |
+| [📅 Planificación](Planificación) | Comparación entre las tareas planificadas y las realizadas. |
+| [⚖️ Decisiones](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/blob/develop/DECISIONS.md) | Reflexión sobre las decisiones adoptadas durante el proyecto. |
+| [🚀 Releases](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/releases) | Versiones entregadas y trazabilidad de los requisitos. |
  
 ---
  
