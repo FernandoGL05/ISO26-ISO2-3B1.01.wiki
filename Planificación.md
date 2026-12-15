@@ -276,7 +276,7 @@ Esta intervención completa las actividades retrospectivas de análisis, diseño
 | Ernesto                           | CU17–CU19        |
 | Javier                            | CU20–CU22        |
 | Rubén                             | CU23–CU26        |
-| Equipo: responsable por concretar | CU01 y CU27      |
+| Javier                            | CU01 y CU27      |
  
 Cada responsable coordina su funcionalidad. Se permite colaborar en implementación, integración y pruebas para equilibrar la carga.
  
