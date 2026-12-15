@@ -27,6 +27,8 @@
     - [Ernesto Morales Mora (CU17, CU18, CU09 y CU19)](#ernesto-morales-mora-cu17-cu18-cu09-y-cu19)
     - [Rubén Humanes de Paz (CU14, CU15 y CU16)](#rubén-humanes-de-paz-cu14-cu15-y-cu16)
     - [Diego Calcerrada (CU10, CU11, CU12 y CU13)](#diego-calcerrada-cu10-cu11-cu12-y-cu13)
+    - [Ainhoa Mendoza Ruiz (CU23, CU24 y CU25)](#ainhoa-mendoza-ruiz-cu23-cu24-y-cu25)
+    - [Miguel Gómez-Carreño Rodríguez-Escalona (CU06, CU07, CU08 y CU09)](#miguel-gómez-carreño-rodríguez-escalona-cu06-cu07-cu08-y-cu09)
   - [Regularización retrospectiva de los casos de uso](#regularización-retrospectiva-de-los-casos-de-uso)
 - [Esfuerzo y condiciones del calendario](#esfuerzo-y-condiciones-del-calendario)
 - [Hitos de entrega](#hitos-de-entrega)
@@ -66,7 +68,7 @@ Las fechas representan ventanas de trabajo, no fechas reales de finalización ni
  
 ## Replanificación y seguimiento de iteraciones (D-027 y D-036)
  
-Tabla de seguimiento de las iteraciones del proyecto, actualizada a fecha de 11/12/2026.
+Tabla de seguimiento de las iteraciones del proyecto, actualizada a fecha de 15/12/2026.
  
 | **Iteración** | **Casos de uso** | **Inicio** | **Fin previsto (original)** | **Fin previsto (replanificado)** | **Fin real** | **Versión del módulo (cliente y servidor)** | **Release** | **Horas previstas** | **Horas reales** |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -244,7 +246,7 @@ Como consecuencia de las desviaciones respecto a la planificación inicial y de 
 | CU16 | IT4 | 11/12 | Ampliación de diagramas de análisis y diseño | [PR #125](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pull/125) |
 | CU11, CU12, CU13 | IT5, IT7 | 11/12 | Incorporación de pruebas parametrizadas | [PR #127](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pull/127) |
 | CU06 | IT8 | 13/12 | Análisis, diseño, diseño formal de pruebas y pruebas parametrizadas de cliente y servidor | [PR #139](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pull/139) |
-| CU01, CU03, CU04, CU05 | IT1, IT7, IT8 | 13/12 | Diagramas de CU01; análisis, diseño, diseño formal de pruebas y pruebas parametrizadas de CU01, CU03, CU04 y CU05 | [Rama `docs/cu01-cu03-cu04-cu05-documentacion-y-pruebas`](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/tree/docs/cu01-cu03-cu04-cu05-documentacion-y-pruebas) |
+| CU01, CU03, CU04, CU05 | IT1, IT7, IT8 | 13/12 | Diagramas de CU01; análisis, diseño, diseño formal de pruebas y pruebas parametrizadas de CU01, CU03, CU04 y CU05 | CU01, CU03, CU04, CU05 | IT1, IT7, IT8 | 13/12 | Diagramas de CU01; análisis, diseño, diseño formal de pruebas y pruebas parametrizadas de CU01, CU03, CU04 y CU05 | [PR #147](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pull/147) | 
  
 Las intervenciones retrospectivas se registran de forma independiente de las fechas históricas de integración de las iteraciones.
  
@@ -314,7 +316,7 @@ El plazo deberá revisarse si la disponibilidad o el avance real no permiten cum
 | 10/12/2026         | Funcionalidades previstas integradas y comienzo de estabilización final. |
 | **14/12/2026**     | **Producto validado, documentado y empaquetado para entregar.**          |
  
-Las versiones y etiquetas se asignan solo a incrementos integrados y comprobados, según la regla de versiones de esta página. La versión final prevista del proyecto es la 1.0.0 (cliente y servidor 1.7.x), y no se considera publicada hasta completar la aceptación.
+Las versiones y etiquetas se asignan únicamente a incrementos integrados y comprobados. La versión final del proyecto, [v1.0.0](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/releases/tag/v1.0.0), fue publicada el 13/12/2026, con las versiones de cliente y servidor en `1.7.0`.
  
 ## Issues, integración y seguimiento
  
