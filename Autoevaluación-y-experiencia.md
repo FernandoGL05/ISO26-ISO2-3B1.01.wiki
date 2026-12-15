@@ -139,7 +139,7 @@ Cada integrante completa su apartado con **(a)** la nota individual que cree mer
 | Ainhoa Mendoza Ruiz | 💻 Desarrollo | 7,5 / 10 | 🟢 |
 | Javier Herreros Pinilla | 💻 Desarrollo | __ / 10 | 🔴 |
 | Miguel Gómez-Carreño Rodríguez-Escalona | 💻 Desarrollo | 7,5 / 10 | 🔴 |
-| Rubén Humanes de Paz | 💻 Desarrollo | __ / 10 | 🔴 |
+| Rubén Humanes de Paz | 💻 Desarrollo | 7 / 10 | 🟢 |
  
 > [!TIP]
 > Cada integrante deberá completar su propio apartado a continuación (sin modificar las plantillas del resto de compañeros) y cambiar su estado a 🟢 Completado en la tabla superior cuando termine.
