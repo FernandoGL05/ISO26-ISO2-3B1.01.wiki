@@ -499,10 +499,43 @@ Se ha actualizado la página de Planificación con la release y la apertura de l
 1. Comenzar el desarrollo de la IT9.
  
 ---
-
+ 
+**🧾 Plantilla para nuevas actas**
+ 
+<details>
+<summary>Desplegar plantilla</summary>
+ 
+````markdown
+## Acta N (DD/MM/AAAA)
+ 
+> *Asunto de la reunión.*
+ 
+| 📅 Fecha | ⏱️ Duración | 📍 Medio | 👥 Asistencia |
+|:-:|:-:|:-:|:-:|
+| DD/MM/AAAA | X h | Discord / Presencial | N/7 |
+ 
+**👥 Asistentes**
+ 
+- ✅ **Presentes (N):** ...
+- ❌ **Ausentes (N):** ...
+ 
+**📋 Puntos tratados**
+ 
+1. ...
+ 
+**🗒️ Desarrollo y acuerdos**
+ 
+...
+ 
+**➡️ Próximos pasos**
+ 
+1. ...
+````
+ 
+</details>
  
 > [!NOTE]
-> Los compromisos de cada acta se vinculan a sus [issues](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/issues) correspondientes. El registro de actas se cerró con el Acta 13 (11/12/2026), última reunión antes de la entrega.
+> Los compromisos de cada acta se vinculan a sus [issues](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/issues) correspondientes. Cada nueva acta debe añadirse también al índice, al registro de asistencia y al contador de actas.
  
 ````text
 ────────────────────────────────────────────────────────────────

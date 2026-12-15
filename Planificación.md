@@ -72,27 +72,24 @@ Las fechas representan ventanas de trabajo, no fechas reales de finalización ni
  
 Tabla de seguimiento de las iteraciones del proyecto, actualizada a fecha de 15/12/2026.
  
-| **Iteración** | **Casos de uso** | **Inicio real** | **Fin previsto (original)** | **Fin previsto (replanificado)** | **Fin real** | **Versión del módulo (cliente y servidor)** | **Release** | **Horas previstas** | **Horas reales** |
+| **Iteración** | **Casos de uso** | **Inicio** | **Fin previsto (original)** | **Fin previsto (replanificado)** | **Fin real** | **Versión del módulo (cliente y servidor)** | **Release** | **Horas previstas** | **Horas reales** |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| IT0 | Estructura Maven y entorno | 22/10 | 27/10 | — | 23/10 | 1.0.0-SNAPSHOT | — | 40 h | No imputadas |
-| IT1 | CU01, CU24 | 19/11 | 03/11 | — | 04/12 | 1.0.0-SNAPSHOT | — | 68 h | 57 h |
-| IT2 | CU15, CU20 | 03/12 | 06/11 | 07/12 | 08/12 | [1.2.0](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pull/59) | — | 70 h | 51 h |
-| IT3 | CU22, CU23, CU17 | 22/11 | 13/11 | 09/12 | 09/12 | [1.3.0](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pull/96) | — | 118 h | 84 h |
-| IT4 | CU08, CU16 | 22/11 | 19/11 | 09/12 | 09/12 | [1.4.0](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pull/99) | — | 106 h | 76 h |
-| IT5 | CU21, CU10, CU11, CU02, CU18 | 21/11 | 30/11 | 10/12 | 11/12 | [1.5.0](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pull/60) | — | 170 h | 130 h |
-| IT6 | CU09, CU07, CU26 | 22/11 | 04/12 | 10/12 | 11/12 | [1.6.0](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pull/126) | [v0.2.0 (11/12)](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/releases/tag/v0.2.0) | 117 h | 63 h |
-| IT7 | CU03, CU04, CU12, CU13 | 21/11 | 09/12 | — | 23/11 | 1.0.0-SNAPSHOT | — | 168 h | 112 h |
-| IT8 | CU05, CU06, CU25 | 21/11 | 09/12 | — | 04/12 | 1.0.0-SNAPSHOT | — | 81 h | 61 h |
-| IT9 | CU14, CU19, CU27 | — | 10/12 | 11/12 | 13/12 | [1.7.0](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pull/146) | — | 117 h | 89 h |
-| IT10 | Pruebas, correcciones, documentación y empaquetado | — | 14/12 | 14/12 | Release publicada (13/12) | [1.7.0](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pull/148) | [v1.0.0 (13/12)](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/releases/tag/v1.0.0) | 80 h | No imputadas |
+| IT0 | Estructura Maven y entorno | 22/10 | 27/10 | — | 23/10 | 1.0.0-SNAPSHOT | — | 40 h | Pendiente |
+| IT1 | CU01, CU24 | 19/11 | 03/11 | — | 04/12 | 1.0.0-SNAPSHOT | — | 68 h | Pendiente |
+| IT2 | CU15, CU20 | 03/12 | 06/11 | 07/12 | 08/12 | [1.2.0](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pull/59) | — | 70 h | Pendiente |
+| IT3 | CU22, CU23, CU17 | 22/11 | 13/11 | 09/12 | 09/12 | [1.3.0](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pull/96) | — | 118 h | Pendiente |
+| IT4 | CU08, CU16 | 22/11 | 19/11 | 09/12 | 09/12 | [1.4.0](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pull/99) | — | 106 h | Pendiente |
+| IT5 | CU21, CU10, CU11, CU02, CU18 | 21/11 | 30/11 | 10/12 | 11/12 | [1.5.0](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pull/60) | — | 170 h | Pendiente |
+| IT6 | CU09, CU07, CU26 | 22/11 | 04/12 | 10/12 | 11/12 | [1.6.0](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pull/126) | [v0.2.0 (11/12)](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/releases/tag/v0.2.0) | 117 h | Pendiente |
+| IT7 | CU03, CU04, CU12, CU13 | 21/11 | 09/12 | — | 23/11 | 1.0.0-SNAPSHOT | — | 168 h | Pendiente |
+| IT8 | CU05, CU06, CU25 | 21/11 | 09/12 | — | 04/12 | 1.0.0-SNAPSHOT | — | 81 h | Pendiente |
+| IT9 | CU14, CU19, CU27 | — | 10/12 | 11/12 | 13/12 | [1.7.0](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pull/146) | — | 117 h | Pendiente |
+| IT10 | Pruebas, correcciones, documentación y empaquetado | — | 14/12 | 14/12 | Release publicada (13/12) | [1.7.0](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pull/148) | [v1.0.0 (13/12)](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/releases/tag/v1.0.0) | 80 h | Pendiente |
 | Línea base | Funcionalidades integradas hasta el 04/12 | 04/12 | — | — | 04/12 | [1.1.0](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/releases/tag/v0.1.0) | [v0.1.0 (04/12)](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/releases/tag/v0.1.0) | — | — |
-| **Total** | | | | | | | | **1.135 h** | **723 h** |
+| **Total** | | | | | | | | **1.135 h** | **Pendiente** |
  
 ### Notas
 
-- Las horas reales de cada iteración son la suma de las imputaciones individuales del apartado «Imputación de horas reales por integrante». Las 18 h de regularización de CU03, CU04 y CU05 se reparten en 12 h para IT7 (CU03 y CU04) y 6 h para IT8 (CU05).
-- IT0, IT10 y la línea base no tienen horas imputadas, porque las imputaciones se hicieron por caso de uso. El CU26 tampoco tiene horas imputadas. Por eso el total real (723 h) no es comparable directamente con las 1.135 h previstas.
-- En IT1 e IT2 el inicio real es posterior al fin previsto original porque los casos de uso de IT5 a IT8 se integraron antes que los de IT1 a IT4. Tras la indicación de la profesora, el orden se corrigió en la decisión D-027 (replanificación del 08/12).
 - Las fechas previstas originales se mantienen como registro histórico de la planificación inicial.
 - Las fechas reales de cierre corresponden a la integración de los casos de uso y al cierre registrado de cada iteración.
 - Las iteraciones IT7 e IT8 se integraron antes que otras iteraciones anteriores, lo que constituye una desviación respecto a la planificación inicial.

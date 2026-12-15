@@ -46,13 +46,9 @@ Se añaden casos basados en posibles defectos: valores nulos, cadenas vacías o 
 
 ### 4.4. Plantilla de valores de prueba
 
-*Ejemplo real, tomado del diseño de pruebas del CU19. Cada caso de uso tiene su tabla completa en [`docs/pruebas/`](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/tree/develop/docs/pruebas).*
-
 | Entrada o condición | Clase o restricción | Válida/inválida | Valores seleccionados | Técnica | Requisito/flujo |
 | --- | --- | --- | --- | --- | --- |
-| Longitud del periodo (`desde`–`hasta`) | De 1 a 92 días | Válida | 1 · 92 | VL | RF19 / CU19 |
-| Longitud del periodo (`desde`–`hasta`) | Más de 92 días | Inválida | 93 | VL | RF19 / CU19 |
-| `desde` y `hasta` | Nulo, ausente o vacío | Inválida | `null` · parámetro que falta · vacío | CE / conjetura de errores | RF19 / CU19 |
+| Por completar | Por completar | Por completar | Por completar | CE / VL / CE-error | RF/CU/RNF |
 
 Ejemplo de la plantilla ya rellenada: [diseño formal de pruebas de CU19](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/blob/develop/docs/pruebas/CU19-diseno-pruebas.md). Los 27 casos de uso tienen el suyo en [`docs/pruebas/`](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/tree/develop/docs/pruebas).
 
@@ -106,11 +102,9 @@ Cada responsable mantendrá el diseño de pruebas asociado a la ficha de su caso
 
 **Estrategia de combinación y justificación:** Each Use, Pairwise o todas las combinaciones según proceda.
 
-*Ejemplo real de una fila, tomado del diseño de pruebas del CU19. La tabla completa de cada caso de uso está en [`docs/pruebas/`](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/tree/develop/docs/pruebas).*
-
 | ID del caso | RF/CU/RNF y flujo | Módulo/nivel | Entradas y precondiciones | Técnica | Resultado esperado | Clase#método o fila JUnit | Resultado real/estado |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| CP-CU19-01 | RF19 / CU19 · validación del periodo | servidor · unitaria | `desde` = 2026-12-14 y `hasta` = 2026-12-14 (periodo de 1 día) | Valores límite | Se genera el informe de 1 día | `CU19InformesOperativosParametrizadaTest`, fila CP-CU19-01 del `@CsvSource` | Superado (build de la v1.0.0) |
+| CP-CUxx-01 | Por completar | Por completar | Por completar | Por completar | Por completar | Pendiente | No ejecutado |
 
 **Caja blanca:** indicar la decisión analizada, sus condiciones, los casos de prueba asociados y el criterio de cobertura alcanzado o pendiente.
 
