@@ -21,10 +21,10 @@
 * **Grupo:** 3B1.01 — Ingeniería del Software II, curso 2026/2027.
 * **Fuente:** Enunciado de la práctica `v1.15.3`.
 
-> [!WARNING]
-> **Estado:** 🟡 Propuesta inicial pendiente de revisión y aprobación por el equipo. Los identificadores y el desglose siguiente son una propuesta de análisis (los casos de uso listados no son una cifra impuesta por el enunciado).
+> [!NOTE]
+> **Estado:** 🟢 Aprobado e implementado. El equipo validó este desglose de 27 requisitos funcionales y 27 casos de uso. Los 27 casos de uso están implementados, documentados y probados en la versión final `v1.0.0` (módulos `1.7.0`).
 
-Un **requisito funcional** describe una capacidad del sistema, mientras que un **caso de uso** describe cómo un actor consigue un objetivo. Como simplificación inicial, el enunciado recomienda relacionar un requisito funcional con un caso de uso y un caso de uso con una iteración. El equipo debe validar esta división antes de planificarla.
+Un **requisito funcional** describe una capacidad del sistema, mientras que un **caso de uso** describe cómo un actor consigue un objetivo. Como simplificación inicial, el enunciado recomienda relacionar un requisito funcional con un caso de uso y un caso de uso con una iteración. El equipo validó esta división y asignó cada caso de uso a una iteración (ver «Trazabilidad y planificación» y la página Planificación).
 
 > [!NOTE]
 > Cada caso de uso mantiene el mismo número que su requisito funcional correspondiente: `RF01` → `CU01`, `RF02` → `CU02`, etc.
@@ -54,7 +54,7 @@ Un **requisito funcional** describe una capacidad del sistema, mientras que un *
 
 ## 📋 Requisitos funcionales y casos de uso
 
-| **RF** | **Actor** | **Requisito funcional** | **Caso de uso propuesto** | **Enlace al caso de uso** |
+| **RF** | **Actor** | **Requisito funcional** | **Caso de uso** | **Enlace al caso de uso** |
 | --- | --- | --- | --- | --- |
 | **`RF01`** | Todos los actores | Iniciar sesión en el sistema. | **`CU01`** — Iniciar sesión | [Ver CU01](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/blob/develop/docs/CU01-iniciar-sesion.md) |
 | **`RF02`** | 🧑🦱 Paciente | Gestionar las citas del paciente. | **`CU02`** — Consultar, confirmar, solicitar cambio o solicitar cancelación de citas | [Ver CU02](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/blob/develop/docs/CU02-gestion-citas-paciente.md) |
@@ -112,58 +112,94 @@ Un **requisito funcional** describe una capacidad del sistema, mientras que un *
 | **`RT06`** | Interoperabilidad mediante DICOM, HL7 y FHIR, según corresponda a cada integración. |
 
 > [!NOTE]
-> Estos requisitos afectan transversalmente a los casos de uso y no se convierten automáticamente en una iteración independiente cada uno. El equipo debe concretar y justificar el alcance de los clientes a implementar y cómo se permitirá incorporar los demás.
+> Estos requisitos afectan transversalmente a los casos de uso y no se convierten automáticamente en una iteración independiente cada uno. Alcance acordado: arquitectura cliente-servidor sobre HTTP/REST con JSON (RT01). Se implementa un cliente de consola en Java y un cliente HTTP por caso de uso en el módulo `cliente`. Como el contrato es HTTP/JSON, se pueden añadir clientes de escritorio, web y móviles sin cambiar el servidor (RT02–RT04). Las integraciones externas (RT05–RT06) se configuran en CU26, y el SSO se conecta mediante un puerto desacoplado (`ProveedorSSO`), con un proveedor simulado solo para la demostración ([D-012](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/blob/develop/DECISIONS.md), [D-038](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/blob/develop/DECISIONS.md)).
 
-### Aspectos de calidad pendientes de concretar
-Se derivarán y justificarán requisitos verificables de **seguridad, rendimiento, disponibilidad y usabilidad**, conforme al plan de calidad de la práctica. No se fijan aquí valores que el enunciado no establece, como tiempos máximos de respuesta.
+### Requisitos de calidad
+Los aspectos de calidad se concretaron en tres requisitos medibles según la ISO/IEC 25010, definidos y verificados en la página [Gestión de la calidad](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/wiki/Gesti%C3%B3n-de-la-calidad):
+
+| ID | Característica | Requisito |
+| :--- | :--- | :--- |
+| **`RNF-CAL-01`** | Seguridad — Confidencialidad | Toda operación protegida valida la sesión, el rol y, cuando corresponde, la propiedad del recurso. |
+| **`RNF-CAL-02`** | Fiabilidad — Tolerancia a fallos | Ante un fallo de comunicación, el cliente no presenta la consulta como exitosa y se recupera al restablecerse el servicio. |
+| **`RNF-CAL-03`** | Mantenibilidad — Capacidad de ser probado | Cobertura de líneas JaCoCo igual o superior al 75 % por módulo, con cero fallos y cero errores. |
+
+No se fijan valores que el enunciado no establece, como tiempos máximos de respuesta.
 
 ---
 
-## ❓ Interpretaciones y dudas pendientes de revisión
+## ✅ Interpretaciones y dudas resueltas
 
-| Referencia | Punto que debe resolver el equipo |
+Las dudas de alcance detectadas en el análisis se resolvieron así durante el desarrollo:
+
+| Referencia | Resolución adoptada |
 | :--- | :--- |
-| 🔑 **Inicio de sesión** (`RF01` / `CU01`) | Definir el requisito y el caso de uso de acceso al sistema, los actores implicados y su relación con el SSO corporativo. |
-| 📅 **Cancelación de citas** (`RF02` / `CU02`) | La cancelación del paciente se ha interpretado como una solicitud, dado que el administrativo gestiona finalmente las citas. Acordar si se aprueba o se ejecuta automáticamente. |
-| 🔔 **Avisos y notificaciones** (`RF03` / `CU03`) | El paciente es destinatario. Concretar los eventos o temporizadores que disparan los avisos, sus canales y su contenido. |
-| 📄 **Acceso del paciente a informes** | El texto menciona avisos de disponibilidad de informes, pero no define claramente la consulta de su contenido por el paciente. Aclarar el alcance. |
-| 🔄 **Seguimiento prescrito** (`RF09` / `CU09`) | Se genera necesidad de cita de seguimiento; no se presupone asignación automática de una cita. La asignación corresponde al administrativo. |
-| 📌 **Estados de solicitudes** (`RF10` / `CU10`) | Concretar los estados de las solicitudes y qué operaciones permite realizar al médico. |
-| 🖼️ **Imágenes de informes** (`RF12` / `CU12`) | La creación de imágenes se interpreta como incorporación o registro desde la prueba o RIS/PACS. Validar esta interpretación. |
-| 🩺 **Médico como paciente** | Aclarar qué funciones le aplican y cuándo actúa como paciente. Reutilizar los casos de uso correspondientes sin duplicarlos. |
-| 🗂️ **Baja de pacientes** (`RF15` / `CU15`) | Definir si la baja desactiva al paciente conservando su historial u otro comportamiento. |
-| 📆 **Citas vs. Agendas** (`RF16`/`CU16` y `RF17`/`CU17`) | Diferenciar la asignación de una cita concreta de la organización de la agenda diaria. |
-| 🛡️ **Auditoría** (`RF25` / `CU25`) | Distinguir el registro automático de auditoría de su consulta por el administrador y concretar el alcance. |
-| 🔌 **Integraciones** (`RF26` / `CU26`) | Separar la configuración administrativa de integraciones del intercambio de datos, que se describirá en los contratos, interfaces y casos de uso afectados. |
-| 💻 **Plataformas cliente** | Acordar las aplicaciones a implementar y justificar la capacidad de extensión a las plataformas mencionadas. |
+| 🔑 **Inicio de sesión** (`RF01` / `CU01`) | Los cuatro actores (paciente, médico, admisión y administrador) inician sesión con usuario y contraseña. Hay bloqueo temporal tras varios intentos fallidos y las sesiones caducan. El SSO corporativo se conecta mediante el puerto desacoplado `ProveedorSSO`, con un proveedor simulado que solo se habilita en modo demostración ([D-006](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/blob/develop/DECISIONS.md), [D-012](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/blob/develop/DECISIONS.md)). |
+| 📅 **Cancelación de citas** (`RF02` / `CU02`) | El paciente consulta y confirma sus citas, y *solicita* el cambio o la cancelación. No se ejecuta automáticamente: Admisión gestiona las citas con CU16 ([D-034](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/blob/develop/DECISIONS.md)). |
+| 🔔 **Avisos y notificaciones** (`RF03` / `CU03`) | Hay tres tipos de aviso: recordatorio de cita próxima (dentro de una ventana de anticipación configurable y sin duplicados), preparación previa de la prueba e informe disponible. El paciente los consulta en la aplicación y los marca como leídos. |
+| 📄 **Acceso del paciente a informes** | El paciente propietario consulta el contenido de sus informes y descarga su imagen. El médico autor consulta los informes que ha creado ([D-010](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/blob/develop/DECISIONS.md)). |
+| 🔄 **Seguimiento prescrito** (`RF09` / `CU09`) | Se confirma la interpretación: CU09 genera la *necesidad* de cita sin asignar fecha, sala ni profesional, y la asignación corresponde a Admisión ([D-007](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/blob/develop/DECISIONS.md)). |
+| 📌 **Estados de solicitudes** (`RF10` / `CU10`) | Los estados son `PENDIENTE`, `CITADA`, `REALIZADA` y `CANCELADA`. Las transiciones son PENDIENTE → CITADA o CANCELADA y CITADA → REALIZADA o CANCELADA, y cancelar exige un motivo ([D-035](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/blob/develop/DECISIONS.md)). |
+| 🖼️ **Imágenes de informes** (`RF12` / `CU12`) | Se confirma: el médico asignado adjunta al informe, una sola vez, una imagen PNG o JPEG procedente de la prueba. La conexión con RIS/PACS se configura en CU26 ([D-010](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/blob/develop/DECISIONS.md), [D-038](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/blob/develop/DECISIONS.md)). |
+| 🩺 **Médico como paciente** | Cada cuenta tiene un único rol en la sesión. Cuando un médico es atendido como paciente, actúa con el rol de paciente y utiliza los mismos casos de uso CU02–CU07, sin duplicarlos ([D-006](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/blob/develop/DECISIONS.md)). |
+| 🗂️ **Baja de pacientes** (`RF15` / `CU15`) | La baja es lógica: el paciente queda marcado como dado de baja y se conserva su historial. |
+| 📆 **Citas vs. Agendas** (`RF16`/`CU16` y `RF17`/`CU17`) | CU16 asigna, reprograma y cancela citas concretas. CU17 organiza la agenda diaria del médico mediante bloqueos. CU16 no permite citas que solapen un bloqueo activo y exige que la cita quede dentro de un horario operativo de CU22 ([D-033](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/blob/develop/DECISIONS.md), [D-034](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/blob/develop/DECISIONS.md)). |
+| 🛡️ **Auditoría** (`RF25` / `CU25`) | El sistema registra automáticamente las actividades y los accesos a datos clínicos, sin guardar contenido clínico, contraseñas ni tokens. El administrador los consulta con el permiso `CONSULTAR_AUDITORIA` ([D-025](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/blob/develop/DECISIONS.md)). |
+| 🔌 **Integraciones** (`RF26` / `CU26`) | CU26 solo gestiona la *configuración* de cada integración: sistema, protocolo, punto de conexión y estado. El intercambio de datos queda fuera de su alcance ([D-038](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/blob/develop/DECISIONS.md)). |
+| 💻 **Plataformas cliente** | Se implementa un cliente de consola en Java y clientes HTTP por caso de uso. El contrato HTTP/JSON permite añadir otras plataformas (ver la nota de requisitos técnicos). |
 
 > [!IMPORTANT]
-> Los acuerdos alcanzados sobre estos puntos se documentarán en el acta de reunión correspondiente y en **`DECISIONS.md`** cuando proceda.
+> Los acuerdos sobre estos puntos están documentados en las actas de reunión y en **`DECISIONS.md`**.
 
 ---
 
 ## 📐 Diagramas de casos de uso
-* **Estado:** 🔴 Pendientes de elaboración y revisión por el equipo.
-* Se enlazarán en este apartado los diagramas generados y los archivos editables de **Visual Paradigm**, indicando expresamente qué sistema o aplicación representa cada diagrama.
+* **Estado:** 🟢 Completado.
+* **Diagrama del sistema completo:** está en el apartado «Diagrama de casos de uso del SISTEMA» de esta página, con los usuarios humanos como actores.
+* **Diagramas de cada caso de uso:** el documento de cada caso de uso, enlazado en la tabla de requisitos funcionales, incluye sus diagramas en Mermaid: actividades, clases de análisis y diseño, y secuencia. El diseño formal de pruebas de cada caso de uso está en [`docs/pruebas/`](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/tree/develop/docs/pruebas).
 
 ---
 
 ## 🔗 Trazabilidad y planificación
-Las tablas anteriores establecen el mapeo inicial entre requisitos funcionales y casos de uso. Tras su aprobación, se relacionará cada caso de uso con su iteración, módulo o aplicación, versión e issue.
+Cada caso de uso se relaciona con su iteración planificada, los módulos implementados, la PR que lo integró en `develop`, la versión de los módulos con la que se integró, la primera release que lo incluye y sus issues. Todos están incluidos en la versión final `v1.0.0`.
 
-| Caso de uso | Iteración | Módulo / aplicación | Versión prevista | Issue |
-| :--- | :--- | :--- | :--- | :--- |
-| 🔴 Pendiente de asignar tras la revisión | 🔴 Pendiente | 🔴 Pendiente | 🔴 Pendiente | 🔴 Pendiente |
+| Caso de uso | Iteración | Módulo / aplicación | PR de integración | Versión de los módulos | Primera release | Issues |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **`CU01`** | IT1 | Servidor y cliente | [#28](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pull/28) | `1.1.0` | [v0.1.0](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/releases/tag/v0.1.0) | — (anteriores a la creación de issues; regularizados en [#147](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pull/147)) |
+| **`CU02`** | IT5 | Servidor y cliente | [#11](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pull/11) | `1.1.0` | [v0.1.0](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/releases/tag/v0.1.0) | [#106](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/issues/106), [#107](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/issues/107) |
+| **`CU03`** | IT7 | Servidor y cliente | [#12](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pull/12) | `1.1.0` | [v0.1.0](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/releases/tag/v0.1.0) | — (anteriores a la creación de issues; regularizados en [#147](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pull/147)) |
+| **`CU04`** | IT7 | Servidor y cliente | [#13](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pull/13) | `1.1.0` | [v0.1.0](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/releases/tag/v0.1.0) | — (anteriores a la creación de issues; regularizados en [#147](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pull/147)) |
+| **`CU05`** | IT8 | Servidor y cliente | [#14](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pull/14) | `1.1.0` | [v0.1.0](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/releases/tag/v0.1.0) | — (anteriores a la creación de issues; regularizados en [#147](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pull/147)) |
+| **`CU06`** | IT8 | Servidor y cliente | [#15](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pull/15) | `1.1.0` | [v0.1.0](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/releases/tag/v0.1.0) | [#137](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/issues/137), [#138](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/issues/138) |
+| **`CU07`** | IT6 | Servidor y cliente | [#16](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pull/16) | `1.1.0` | [v0.1.0](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/releases/tag/v0.1.0) | [#115](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/issues/115), [#116](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/issues/116) |
+| **`CU08`** | IT4 | Servidor y cliente | [#17](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pull/17) | `1.1.0` | [v0.1.0](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/releases/tag/v0.1.0) | [#100](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/issues/100), [#101](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/issues/101) |
+| **`CU09`** | IT6 | Servidor y cliente | [#19](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pull/19) | `1.1.0` | [v0.1.0](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/releases/tag/v0.1.0) | [#118](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/issues/118), [#119](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/issues/119) |
+| **`CU10`** | IT5 | Servidor y cliente | [#105](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pull/105) | `1.5.0` | [v0.2.0](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/releases/tag/v0.2.0) | [#51](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/issues/51), [#62](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/issues/62), [#63](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/issues/63) |
+| **`CU11`** | IT5 | Servidor y cliente | [#21](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pull/21) | `1.1.0` | [v0.1.0](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/releases/tag/v0.1.0) | [#69](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/issues/69), [#70](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/issues/70), [#71](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/issues/71) |
+| **`CU12`** | IT7 | Servidor y cliente | [#22](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pull/22) | `1.1.0` | [v0.1.0](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/releases/tag/v0.1.0) | [#73](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/issues/73), [#74](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/issues/74), [#77](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/issues/77) |
+| **`CU13`** | IT7 | Servidor y cliente | [#23](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pull/23) | `1.1.0` | [v0.1.0](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/releases/tag/v0.1.0) | [#79](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/issues/79), [#80](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/issues/80), [#81](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/issues/81) |
+| **`CU14`** | IT9 | Servidor y cliente | [#135](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pull/135) | `1.7.0` | [v1.0.0](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/releases/tag/v1.0.0) | [#133](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/issues/133), [#134](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/issues/134) |
+| **`CU15`** | IT2 | Servidor y cliente | [#48](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pull/48) | `1.2.0` | [v0.2.0](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/releases/tag/v0.2.0) | [#58](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/issues/58), [#83](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/issues/83) |
+| **`CU16`** | IT4 | Servidor y cliente | [#99](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pull/99) | `1.4.0` | [v0.2.0](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/releases/tag/v0.2.0) | [#97](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/issues/97), [#98](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/issues/98), [#109](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/issues/109) |
+| **`CU17`** | IT3 | Servidor y cliente | [#96](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pull/96) | `1.3.0` | [v0.2.0](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/releases/tag/v0.2.0) | [#94](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/issues/94), [#95](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/issues/95) |
+| **`CU18`** | IT5 | Servidor y cliente | [#29](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pull/29) | `1.1.0` | [v0.1.0](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/releases/tag/v0.1.0) | [#67](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/issues/67), [#68](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/issues/68) |
+| **`CU19`** | IT9 | Servidor y cliente | [#142](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pull/142) | `1.7.0` | [v1.0.0](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/releases/tag/v1.0.0) | [#140](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/issues/140), [#141](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/issues/141) |
+| **`CU20`** | IT2 | Servidor y cliente | [#59](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pull/59) | `1.2.0` | [v0.2.0](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/releases/tag/v0.2.0) | [#64](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/issues/64), [#65](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/issues/65) |
+| **`CU21`** | IT5 | Servidor y cliente | [#60](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pull/60) | `1.5.0` | [v0.2.0](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/releases/tag/v0.2.0) | [#66](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/issues/66), [#72](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/issues/72) |
+| **`CU22`** | IT3 | Servidor y cliente | [#61](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pull/61) | `1.3.0` | [v0.2.0](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/releases/tag/v0.2.0) | [#75](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/issues/75), [#78](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/issues/78) |
+| **`CU23`** | IT3 | Servidor y cliente | [#93](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pull/93) | `1.3.0` | [v0.2.0](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/releases/tag/v0.2.0) | [#91](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/issues/91), [#92](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/issues/92) |
+| **`CU24`** | IT1 | Servidor y cliente | [#47](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pull/47) | `1.1.0` | [v0.1.0](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/releases/tag/v0.1.0) | [#84](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/issues/84), [#85](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/issues/85) |
+| **`CU25`** | IT8 | Servidor | [#47](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pull/47) | `1.1.0` | [v0.1.0](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/releases/tag/v0.1.0) | [#88](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/issues/88) |
+| **`CU26`** | IT6 | Servidor y cliente | [#126](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pull/126) | `1.6.0` | [v0.2.0](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/releases/tag/v0.2.0) | [#122](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/issues/122), [#123](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/issues/123) |
+| **`CU27`** | IT9 | Servidor y cliente | [#146](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pull/146) | `1.7.0` | [v1.0.0](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/releases/tag/v1.0.0) | [#144](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/issues/144), [#145](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/issues/145) |
 
-### Pasos previos antes de asignar iteraciones
-1. Resolver las dudas de alcance expuestas en la tabla de revisión.
-2. Revisar y aprobar formalmente los requisitos y casos de uso.
-3. Identificar prioridades y dependencias técnicas/funcionales.
-4. Acordar responsables, fechas, esfuerzo estimado y coste.
-5. Reflejar los acuerdos en la página de **Planificación** y en los **Issues** del repositorio.
+Los casos de uso integrados antes de la línea base del 04/12 forman parte de los módulos `1.1.0` (release `v0.1.0`). Desde entonces, cada iteración cierra con su versión de los módulos (D-027 y D-036). Las fechas reales y las desviaciones están en la página Planificación.
 
-> [!TIP]
-> No se presupone que `CU01` corresponda a `It1`: el orden depende de las prioridades, dependencias y riesgos acordados. `It0` es la preparación inicial y la última iteración aborda el cierre e integración. El análisis y diseño detallados se realizarán cuando corresponda a la iteración planificada.
+### Cómo se asignaron las iteraciones
+1. Se resolvieron las dudas de alcance de la tabla anterior.
+2. Se revisaron y aprobaron los requisitos y casos de uso.
+3. Se identificaron prioridades y dependencias (por ejemplo, horarios antes que agendas, y realización antes que informes).
+4. Se acordaron responsables, fechas, esfuerzo estimado y coste.
+5. Se reflejó todo en la página **Planificación** y en las **Issues** del repositorio.
 
 ---
 
