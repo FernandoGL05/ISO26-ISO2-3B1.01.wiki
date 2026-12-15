@@ -379,10 +379,10 @@ La siguiente tabla recoge las actividades de gestión de la calidad incorporadas
 | **Iteración** | **Requisito** | **Actividad** | **Casos de uso afectados** | **Estado** |
 | --- | --- | --- | --- | --- |
 | IT7 | RNF-CAL-01 | Verificar la autenticación y autorización | CU03, CU04, CU12 y CU13 | 🟢 Verificado mediante pruebas de autenticación, roles, sesiones y permisos de acceso. |
-| IT7 | RNF-CAL-02 | Verificar los escenarios de fallo de comunicación y recuperación | CU03 y CU04 | 🟡 Verificación parcial: tratamiento de errores HTTP y fallos de conexión comprobado. Pendiente de acreditar la recuperación completa. |
+| IT7 | RNF-CAL-02 | Verificar los escenarios de fallo de comunicación y recuperación | CU03 y CU04 | 🟢 Verificado: conexión rechazada y HTTP 500/503 con recuperación posterior, 6 de 6 escenarios superados ([PR #151](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pull/151)). |
 | IT7 y siguientes | RNF-CAL-03 | Comprobar la cobertura mínima del 75 % por módulo y los resultados de las pruebas | Módulos modificados | 🟢 Verificado. Cobertura final del 86,28 % en servidor y del 82,57 % en cliente. |
 | IT8 | RNF-CAL-01 | Verificar los permisos de acceso | CU05 y CU06 | 🟢 Verificado mediante pruebas de autenticación, autorización y aislamiento de datos entre pacientes. |
-| IT10 | RNF-CAL-01, RNF-CAL-02 y RNF-CAL-03 | Verificación global, regresión y publicación de informes definitivos | Sistema completo | 🟡 Validación global realizada: 1.604 pruebas superadas sin fallos, errores ni omisiones. Pendiente de confirmar el cierre completo de las actividades de calidad. |
+| IT10 | RNF-CAL-01, RNF-CAL-02 y RNF-CAL-03 | Verificación global, regresión y publicación de informes definitivos | Sistema completo | 🟢 Completado: 1.604 pruebas en la `v1.0.0` y 1.610 con el [PR #151](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pull/151), sin fallos ni errores. Los tres requisitos de calidad quedan verificados. |
  
 Las actividades de gestión de la calidad se han incorporado progresivamente al desarrollo del proyecto, mediante pruebas unitarias, parametrizadas, de integración y regresión.
 
