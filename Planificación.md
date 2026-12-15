@@ -144,7 +144,7 @@ Tabla de seguimiento de las iteraciones del proyecto, actualizada a fecha de 15/
  
 Las imputaciones individuales se recogen por caso de uso y disciplina RADIT. Se trata de estimaciones retrospectivas, no de registros diarios de dedicación. La tabla anterior recoge los subtotales disponibles y distingue las horas compartidas y las actividades sin imputación separada.
  
-#### Ernesto Morales Mora (CU17, CU18, CU09 y CU19)
+#### Ernesto Morales Mora (CU17, CU18, CU09, CU19 y CU26)
  
 | Caso de uso | Iteración | Horas previstas del CU | Requisitos | Análisis | Diseño | Implementación | Pruebas | **Horas imputadas** |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -152,7 +152,8 @@ Las imputaciones individuales se recogen por caso de uso y disciplina RADIT. Se 
 | CU18 · Lista de espera | IT5 | 34 h (170 h / 5 CU) | 2 | 4 | 5 | 9 | 5 | **25 h** |
 | CU09 · Necesidad de citas de seguimiento | IT6 | 39 h (117 h / 3 CU) | 2 | 4 | 5 | 10 | 6 | **27 h** |
 | CU19 · Informes operativos | IT9 | 39 h (117 h / 3 CU) | 2 | 5 | 6 | 11 | 6 | **30 h** |
-| **Total** | | **151 h** | **8** | **17** | **22** | **40** | **23** | **110 h** |
+| CU26 · Configurar integraciones hospitalarias (compartido con Ainhoa; [PR #126](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pull/126), publicada por Ernesto) | IT6 | 19,5 h (mitad de las 39 h previstas para el CU) | 1 | 2 | 3 | 5 | 3 | **14 h** |
+| **Total** | | **170,5 h** | **9** | **19** | **25** | **45** | **26** | **124 h** |
  
 Notas:
  
@@ -202,7 +203,8 @@ Notas:
 | CU24 · Gestión de roles y permisos | IT1 | 34 h (68 h / 2 CU) | 2 | 4 | 5 | 9 | 5 | **25 h** |
 | CU23 · Configurar políticas de citación | IT3 | 39 h (118 h / 3 CU) | 2 | 4 | 6 | 10 | 6 | **28 h** |
 | CU25 · Auditoría de actividades y accesos | IT8 | 27 h (81 h / 3 CU) | 2 | 3 | 4 | 7 | 4 | **20 h** |
-| **Total** | | **100 h** | **6** | **11** | **15** | **26** | **15** | **73 h** |
+| CU26 · Configurar integraciones hospitalarias (compartido con Ernesto; [PR #126](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pull/126), publicada por él) | IT6 | 19,5 h (mitad de las 39 h previstas para el CU) | 1 | 2 | 3 | 5 | 3 | **14 h** |
+| **Total** | | **119,5 h** | **7** | **13** | **18** | **31** | **18** | **87 h** |
 
 Notas:
 
