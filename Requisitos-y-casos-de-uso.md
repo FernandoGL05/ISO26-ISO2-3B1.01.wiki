@@ -54,36 +54,35 @@ Un **requisito funcional** describe una capacidad del sistema, mientras que un *
 
 ## 📋 Requisitos funcionales y casos de uso
 
-| RF | Actor | Requisito funcional | Caso de uso propuesto |
-| :--- | :--- | :--- | :--- |
-| **`RF01`** | Todos los actores | Iniciar sesión en el sistema. | **`CU01`** — Iniciar sesión |
-| **`RF02`** | 🧑🦱 Paciente | Gestionar las citas del paciente. | **`CU02`** — Consultar, confirmar, solicitar cambio o solicitar cancelación de citas |
-| **`RF03`** | 🧑🦱 Paciente | Recibir notificaciones y recordatorios de citas, preparación previa y disponibilidad de informes. | **`CU03`** — Notificar al paciente |
-| **`RF04`** | 🧑🦱 Paciente | Consultar el historial de pruebas realizadas. | **`CU04`** — Consultar historial de pruebas |
-| **`RF05`** | 🧑🦱 Paciente | Comunicar incidencias. | **`CU05`** — Comunicar incidencia |
-| **`RF06`** | 🧑🦱 Paciente | Responder encuestas de satisfacción. | **`CU06`** — Responder encuesta de satisfacción |
-| **`RF07`** | 🧑🦱 Paciente | Consultar información sobre pruebas de seguimiento y revisiones periódicas. | **`CU07`** — Consultar seguimiento y revisiones |
-| **`RF08`** | 🩺 Médico | Prescribir pruebas médicas. | **`CU08`** — Prescribir prueba diagnóstica o prescribir seguimiento periódico |
-| **`RF09`** | 🩺 Médico | Generar automáticamente la necesidad de nuevas citas a partir del seguimiento prescrito. | **`CU09`** — Generar necesidad de cita de seguimiento |
-| **`RF10`** | 🩺 Médico | Consultar y gestionar el estado de las solicitudes del médico. | **`CU10`** — Consultar y gestionar solicitudes |
-| **`RF11`** | 🩺 Médico | Consultar las agendas de realización disponibles. | **`CU11`** — Consultar disponibilidad de agendas |
-| **`RF12`** | 🩺 Médico | Gestionar informes de pruebas de pacientes. | **`CU12`** — Crear informe de prueba, consultar informe o incorporar imagen de informe |
-| **`RF13`** | 🩺 Médico | Registrar la realización de una prueba e incidencias. | **`CU13`** — Registrar realización de prueba o incidencia de realización |
-| **`RF14`** | 🩺 Médico | Consultar estadísticas de sus solicitudes: tiempos de espera, uso de recursos y adherencia al seguimiento. | **`CU14`** — Consultar estadísticas de solicitudes |
-| **`RF15`** | 🗂️ Admisión | Gestionar pacientes en el sistema. | **`CU15`** — Dar de alta paciente, modificar datos del paciente o dar de baja al paciente |
-| **`RF16`** | 🗂️ Admisión | Gestionar citas. | **`CU16`** — Asignar, reprogramar o cancelar citas |
-| **`RF17`** | 🗂️ Admisión | Gestionar las agendas diarias de los médicos. | **`CU17`** — Gestionar agendas diarias |
-| **`RF18`** | 🗂️ Admisión | Gestionar listas de espera teniendo en cuenta las prioridades y los huecos de agenda. | **`CU18`** — Gestionar lista de espera |
-| **`RF19`** | 🗂️ Admisión | Generar informes operativos sobre ocupación de agendas, tiempos de espera y cancelaciones. | **`CU19`** — Generar informes operativos |
-| **`RF20`** | ⚙️ Administrador | Configurar el catálogo de tipos de prueba y sus atributos. | **`CU20`** — Configurar tipos de prueba |
-| **`RF21`** | ⚙️ Administrador | Configurar protocolos. | **`CU21`** — Configurar protocolos |
-| **`RF22`** | ⚙️ Administrador | Configurar horarios. | **`CU22`** — Configurar horarios |
-| **`RF23`** | ⚙️ Administrador | Configurar políticas de citación y prioridades. | **`CU23`** — Configurar políticas de citación |
-| **`RF24`** | ⚙️ Administrador | Gestionar roles y permisos. | **`CU24`** — Gestionar roles y permisos |
-| **`RF25`** | ⚙️ Administrador | Registrar y permitir auditar actividades y accesos a datos clínicos. | **`CU25`** — Auditar actividades y accesos |
-| **`RF26`** | ⚙️ Administrador | Configurar la integración con los sistemas hospitalarios externos. | **`CU26`** — Configurar integraciones hospitalarias |
-| **`RF27`** | ⚙️ Administrador | Generar estadísticas globales y reportes de uso. | **`CU27`** — Generar estadísticas globales |
-
+| **RF** | **Actor** | **Requisito funcional** | **Caso de uso propuesto** | **Enlace al caso de uso** |
+| --- | --- | --- | --- | --- |
+| **`RF01`** | Todos los actores | Iniciar sesión en el sistema. | **`CU01`** — Iniciar sesión | [Ver CU01](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/blob/develop/docs/CU01-iniciar-sesion.md) |
+| **`RF02`** | 🧑🦱 Paciente | Gestionar las citas del paciente. | **`CU02`** — Consultar, confirmar, solicitar cambio o solicitar cancelación de citas | [Ver CU02](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/blob/develop/docs/CU02-gestion-citas-paciente.md) |
+| **`RF03`** | 🧑🦱 Paciente | Recibir notificaciones y recordatorios de citas, preparación previa y disponibilidad de informes. | **`CU03`** — Notificar al paciente | [Ver CU03](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/blob/develop/docs/CU03-notificaciones.md) |
+| **`RF04`** | 🧑🦱 Paciente | Consultar el historial de pruebas realizadas. | **`CU04`** — Consultar historial de pruebas | [Ver CU04](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/blob/develop/docs/CU04-historial-pruebas.md) |
+| **`RF05`** | 🧑🦱 Paciente | Comunicar incidencias. | **`CU05`** — Comunicar incidencia | [Ver CU05](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/blob/develop/docs/CU05-incidencias.md) |
+| **`RF06`** | 🧑🦱 Paciente | Responder encuestas de satisfacción. | **`CU06`** — Responder encuesta de satisfacción | [Ver CU06](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/blob/develop/docs/CU06-encuestas-satisfaccion.md) |
+| **`RF07`** | 🧑🦱 Paciente | Consultar información sobre pruebas de seguimiento y revisiones periódicas. | **`CU07`** — Consultar seguimiento y revisiones | [Ver CU07](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/blob/develop/docs/CU07-consultar-seguimientos.md) |
+| **`RF08`** | 🩺 Médico | Prescribir pruebas médicas. | **`CU08`** — Prescribir prueba diagnóstica o prescribir seguimiento periódico | [Ver CU08](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/blob/develop/docs/CU08-prescripciones-diagnosticas.md) |
+| **`RF09`** | 🩺 Médico | Generar automáticamente la necesidad de nuevas citas a partir del seguimiento prescrito. | **`CU09`** — Generar necesidad de cita de seguimiento | [Ver CU09](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/blob/develop/docs/CU09-seguimientos-periodicos.md) |
+| **`RF10`** | 🩺 Médico | Consultar y gestionar el estado de las solicitudes del médico. | **`CU10`** — Consultar y gestionar solicitudes | [Ver CU10](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/blob/develop/docs/CU10-gestionar-solicitudes.md) |
+| **`RF11`** | 🩺 Médico | Consultar las agendas de realización disponibles. | **`CU11`** — Consultar disponibilidad de agendas | [Ver CU11](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/blob/develop/docs/CU11-disponibilidad-agendas.md) |
+| **`RF12`** | 🩺 Médico | Gestionar informes de pruebas de pacientes. | **`CU12`** — Crear informe de prueba, consultar informe o incorporar imagen de informe | [Ver CU12](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/blob/develop/docs/CU12-informes-prueba.md) |
+| **`RF13`** | 🩺 Médico | Registrar la realización de una prueba e incidencias. | **`CU13`** — Registrar realización de prueba o incidencia de realización | [Ver CU13](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/blob/develop/docs/CU13-realizacion-prueba.md) |
+| **`RF14`** | 🩺 Médico | Consultar estadísticas de sus solicitudes: tiempos de espera, uso de recursos y adherencia al seguimiento. | **`CU14`** — Consultar estadísticas de solicitudes | [Ver CU14](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/blob/develop/docs/CU14-estadisticas-solicitudes.md) |
+| **`RF15`** | 🗂️ Admisión | Gestionar pacientes en el sistema. | **`CU15`** — Dar de alta paciente, modificar datos del paciente o dar de baja al paciente | [Ver CU15](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/blob/develop/docs/CU15-gestion-pacientes.md) |
+| **`RF16`** | 🗂️ Admisión | Gestionar citas. | **`CU16`** — Asignar, reprogramar o cancelar citas | [Ver CU16](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/blob/develop/docs/CU16-gestion-citas.md) |
+| **`RF17`** | 🗂️ Admisión | Gestionar las agendas diarias de los médicos. | **`CU17`** — Gestionar agendas diarias | [Ver CU17](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/blob/develop/docs/CU17-agendas-diarias.md) |
+| **`RF18`** | 🗂️ Admisión | Gestionar listas de espera teniendo en cuenta las prioridades y los huecos de agenda. | **`CU18`** — Gestionar lista de espera | [Ver CU18](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/blob/develop/docs/CU18-lista-espera.md) |
+| **`RF19`** | 🗂️ Admisión | Generar informes operativos sobre ocupación de agendas, tiempos de espera y cancelaciones. | **`CU19`** — Generar informes operativos | [Ver CU19](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/blob/develop/docs/CU19-informes-operativos.md) |
+| **`RF20`** | ⚙️ Administrador | Configurar el catálogo de tipos de prueba y sus atributos. | **`CU20`** — Configurar tipos de prueba | [Ver CU20](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/blob/develop/docs/CU20-tipos-prueba.md) |
+| **`RF21`** | ⚙️ Administrador | Configurar protocolos. | **`CU21`** — Configurar protocolos | [Ver CU21](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/blob/develop/docs/CU21-protocolos.md) |
+| **`RF22`** | ⚙️ Administrador | Configurar horarios. | **`CU22`** — Configurar horarios | [Ver CU22](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/blob/develop/docs/CU22-horarios.md) |
+| **`RF23`** | ⚙️ Administrador | Configurar políticas de citación y prioridades. | **`CU23`** — Configurar políticas de citación | [Ver CU23](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/blob/develop/docs/CU23-politicas-citacion.md) |
+| **`RF24`** | ⚙️ Administrador | Gestionar roles y permisos. | **`CU24`** — Gestionar roles y permisos | [Ver CU24](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/blob/develop/docs/CU24-gestion-roles-permisos.md) |
+| **`RF25`** | ⚙️ Administrador | Registrar y permitir auditar actividades y accesos a datos clínicos. | **`CU25`** — Auditar actividades y accesos | [Ver CU25](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/blob/develop/docs/CU25-auditoria-accesos.md) |
+| **`RF26`** | ⚙️ Administrador | Configurar la integración con los sistemas hospitalarios externos. | **`CU26`** — Configurar integraciones hospitalarias | [Ver CU26](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/blob/develop/docs/CU26-integraciones-hospitalarias.md) |
+| **`RF27`** | ⚙️ Administrador | Generar estadísticas globales y reportes de uso. | **`CU27`** — Generar estadísticas globales | [Ver CU27](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/blob/develop/docs/CU27-estadisticas-globales.md) |
 ---
 ## Diagrama de casos de uso del SISTEMA
 <img width="872" height="621" alt="CDU-ISO-II" src="https://github.com/user-attachments/assets/71f80c32-c10a-42d3-b60d-605c88b8b90c" />
