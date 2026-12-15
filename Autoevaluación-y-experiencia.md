@@ -247,18 +247,16 @@ Gracias a la experiencia empezaría realizando la implementación de los CDU en 
  
 ### 💻 Rubén Humanes de Paz — Desarrollo
  
-**1. Nota individual: __ / 10**
- 
-- **Justificación de la nota** (tareas realizadas, implicación, cumplimiento de plazos):
- 
+**1. Nota individual: 7 / 10**
+
+- **Justificación de la nota** (tareas realizadas, implicación, cumplimiento de plazos): He realizado los casos de uso CU14 (estadísticas de solicitudes), CU15 (gestión de pacientes) y CU16 (gestión administrativa de citas), tanto en servidor como en cliente. En los tres he hecho también la documentación con diagramas de análisis y diseño, el diseño de pruebas y las pruebas parametrizadas, y en CU14 comprobé además las pruebas con mutaciones. El CU14 lo hice completo y en orden, pero parte del análisis, el diseño y las pruebas de CU15 y CU16 los completé de forma retrospectiva en los últimos días, y eso afecta al cumplimiento de plazos. También cometí algunos errores con GitHub, como una rama creada desde el sitio equivocado o un merge local que acabó dentro de un pull request. Creo que un 7 refleja un trabajo completo en mis casos de uso, con margen de mejora en la organización.
+
 **2. Qué he aprendido y en qué he mejorado**
- 
-- **Aprendizajes técnicos** (Git/GitHub, Maven, pruebas, diseño...):
-- **Competencias organizativas y de equipo:**
-- **Dificultades encontradas y cómo las resolví:**
-- **Qué haría de forma diferente en futuros proyectos:**
- 
----
+
+- **Aprendizajes técnicos** (Git/GitHub, Maven, pruebas, diseño...): En GitHub he aprendido a trabajar con ramas por tipo de trabajo (`feature`, `docs` y `test`), issues, pull requests y la forma de fusionar acordada por el equipo, además de las reglas de versionado con `-SNAPSHOT`. En Maven he trabajado con un proyecto multimódulo, con la versión de los módulos y `servidor.version`, y con `mvn -B clean verify` y la cobertura de JaCoCo. En pruebas he aprendido a diseñar casos con clases de equivalencia, valores límite y caja blanca, a escribir pruebas parametrizadas con JUnit (`@CsvSource`) y a comprobarlas con mutaciones manuales. En diseño he aprendido a hacer los diagramas en Mermaid (actividades, clases y secuencia) y a contrastarlos con el código real. También he trabajado con la arquitectura cliente/servidor sobre HTTP y JSON, con autenticación por sesión, roles y auditoría. Además, he usado Copilot en modo agente con prompts por pasos, revisando siempre lo que generaba frente al código y a los tests.
+- **Competencias organizativas y de equipo:** He aprendido a respetar las reglas comunes del grupo, como no tocar las versiones de los `pom.xml` ni el código de otros casos de uso, y a dejar constancia de las decisiones en `DECISIONS.md`.
+- **Dificultades encontradas y cómo las resolví:** En GitHub me confundí con las ramas: un merge hecho en mi `develop` local se coló en un PR y creé el diseño de pruebas en una rama que no era la suya. Lo resolví comprobando la rama y el historial antes de cada commit y recreando las ramas desde `develop` actualizado. En el diseño de pruebas, algunos casos que parecían inválidos no lo eran, porque el servicio recorta los espacios antes de validar, y tuve que contrastar cada caso con el código. En CU14, las estadísticas dependían de datos que CU09 y CU13 todavía no generan; no pude tocar esos casos de uso, así que lo dejé documentado como limitación.
+- **Qué haría de forma diferente en futuros proyectos:** Haría el análisis, el diseño y las pruebas a la vez que la implementación de cada caso de uso, y no de forma retrospectiva al final. También comprobaría siempre la rama y el estado del repositorio antes de empezar, y llevaría un registro de las horas dedicadas a cada tarea.
  
 ## 🏫 4. Evaluación de la asignatura
  
