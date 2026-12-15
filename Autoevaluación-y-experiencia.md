@@ -171,7 +171,7 @@ Cada integrante completa su apartado con **(a)** la nota individual que cree mer
 | Ernesto Morales Mora | 💻 Desarrollo | 8 / 10 | 🟢 |
 | Ainhoa Mendoza Ruiz | 💻 Desarrollo | 7,5 / 10 | 🟢 |
 | Javier Herreros Pinilla | 💻 Desarrollo | 8 / 10 | 🟢 |
-| Miguel Gómez-Carreño Rodríguez-Escalona | 💻 Desarrollo | 7,5 / 10 | 🟢 |
+| Miguel Gómez-Carreño Rodríguez-Escalona | 💻 Desarrollo | 8 / 10 | 🟢 |
 | Rubén Humanes de Paz | 💻 Desarrollo | 7 / 10 | 🟢 |
  
 > [!TIP]
@@ -265,7 +265,7 @@ Gracias a la experiencia empezaría realizando la implementación de los CDU en 
  
 ### 💻 Miguel Gómez-Carreño Rodríguez-Escalona — Desarrollo
  
-**1. Nota individual: 7,5 / 10**
+**1. Nota individual: 8 / 10**
 
 - **Justificación de la nota** (tareas realizadas, implicación, cumplimiento de plazos): He sido responsable de los casos de uso CU06, CU07, CU08 y CU09, trabajando en su implementación, análisis, diseño y pruebas. También he participado en la actualización de la wiki y en la replanificación del proyecto. Al principio me costó bastante entender cómo teníamos que trabajar, ya que estaba más acostumbrado a programar directamente que a seguir todas las fases de un proyecto de Ingeniería del Software. Esto hizo que tuviera que completar parte de la documentación y las pruebas más adelante. Durante las últimas semanas he intentado dedicarle todo el tiempo posible al proyecto para terminar mis tareas y corregir los errores que teníamos. Creo que podría haberme organizado mejor desde el principio, pero estoy contento con el trabajo realizado y con todo lo que he aprendido.
 
