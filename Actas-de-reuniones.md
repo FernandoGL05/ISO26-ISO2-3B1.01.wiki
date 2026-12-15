@@ -137,7 +137,7 @@ Sin issue ni PR asociadas: reunión de organización del equipo.
 **🗒️ Desarrollo y acuerdos**
  
 **🌿 Creación de las ramas**
-Se han creado las ramas `develop` y `features`, y se ha probado a hacer un *pull request* para comprobar que la protección de las ramas es la correcta.
+Se han creado las ramas `develop` y `feature`, y se ha probado a hacer un *pull request* para comprobar que la protección de las ramas es la correcta.
  
 **⚖️ Creación del `DECISIONS.md`**
 Se ha creado un fichero `DECISIONS.md` en el que se recogerá cada decisión tomada para la implementación de las funciones y el *prompt* introducido en Copilot, así como su justificación.
@@ -150,7 +150,7 @@ Se ha llevado a cabo una lectura conjunta del enunciado del proyecto y se han es
 | Compromiso | Issue / PR |
 |---|---|
 | Creación de `DECISIONS.md` | [DECISIONS.md](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/blob/develop/DECISIONS.md) |
-| Creación de las ramas `develop` y `features` | Sin issue ni PR asociadas (configuración del repositorio) |
+| Creación de las ramas `develop` y `feature` | Sin issue ni PR asociadas (configuración del repositorio) |
  
 **➡️ Próximos pasos**
  
