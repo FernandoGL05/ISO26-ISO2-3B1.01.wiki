@@ -24,7 +24,7 @@ La cobertura de código es un indicador de testabilidad y no demuestra, por sí 
 
 ## 4. Impacto en la planificación
 
-Las siguientes actividades deberán incorporarse a las issues y a la tabla de iteraciones de la página Planificación. Las asignaciones son una propuesta de regularización que debe aprobar el equipo y registrarse antes de iniciar las nuevas tareas.
+Las siguientes actividades deberán incorporarse a las issues y a la tabla de iteraciones de la página Planificación. El equipo aprobó estas asignaciones como parte de la regularización (D-026, D-027) y las ha completado.
 
 | Iteración de referencia | CU / alcance | Requisito de calidad | Tarea adicional y evidencia de finalización |
 |---|---|---|---|
@@ -70,11 +70,11 @@ Los informes y sus enlaces se incorporarán a la página Informes de pruebas de 
 
 | Requisito | Estado | Evidencia disponible o pendiente |
 |---|---|---|
-| RNF-CAL-01 | Verificación parcial | Existen pruebas de autenticación y autorización. Pendiente completar el inventario y verificar la matriz de todas las operaciones protegidas. |
-| RNF-CAL-02 | Pendiente de verificación | Pendiente diseñar, ejecutar y documentar los cuatro escenarios de fallo y recuperación de CU03 y CU04. |
-| RNF-CAL-03 | Evidencia histórica disponible; pendiente de actualizar | En la integración CU01–CU12 del 24/11/2026 se ejecutaron 298 pruebas (249 servidor y 49 cliente), sin fallos ni errores, y se superaron las comprobaciones JaCoCo de ambos módulos. Pendiente generar y registrar los informes de la revisión actual. |
+| RNF-CAL-01 | 🟢 Verificado | Todas las operaciones protegidas de CU02–CU27 validan la sesión, el rol y, cuando corresponde, la propiedad del recurso. Lo cubren las pruebas de integración de autenticación y autorización (`Autenticacion*IntegracionTest`, `SeguridadBasicaServidorIntegracionTest`, `RolesHttpHandlerIntegracionTest`) y los casos de acceso sin sesión, con rol incorrecto o a recursos ajenos de las pruebas parametrizadas de cada CU. |
+| RNF-CAL-02 | 🟢 Verificado | `RnfCal02FalloYRecuperacionTest` ([PR #151](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pull/151)). Para CU03 y CU04 se prueban la conexión rechazada y las respuestas HTTP 500 y 503: el cliente no presenta la consulta como exitosa ni devuelve datos y, al restablecerse el servicio, una nueva consulta funciona. Se superan 6 de 6 escenarios (mínimo exigido: 4). |
+| RNF-CAL-03 | 🟢 Verificado | Release `v1.0.0` (13/12/2026): 1.604 pruebas sin fallos, errores ni omisiones. Cobertura de líneas: 86,28 % en servidor y 82,57 % en cliente (mínimo: 75 %). JaCoCo con `haltOnFailure=true`: «All coverage checks have been met» en los dos módulos. El 15/12/2026, con el [PR #151](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pull/151), se ejecutaron 1.610 pruebas (1398 + 212), también con BUILD SUCCESS. Detalle en [Informes de pruebas](Informes-de-pruebas). |
 
-Estos resultados históricos no acreditan el cumplimiento de la totalidad del proyecto actual. Los estados se actualizarán al verificar cada requisito en su iteración.
+Los tres requisitos de calidad quedan verificados con evidencias objetivas en la versión final del proyecto.
 
 Referencias y evidencias:
 
