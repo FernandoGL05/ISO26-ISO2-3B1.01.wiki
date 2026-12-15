@@ -364,7 +364,9 @@ Las decisiones y modificaciones de la planificación se registrarán en las acta
  
 ## Incorporación de las actividades de gestión de la calidad
  
-**Fecha:** 04/12/2026.
+**Fecha de incorporación:** 04/12/2026.
+
+**Última actualización:** 15/12/2026.
  
 **Decisión relacionada:** D-026.
  
@@ -372,25 +374,45 @@ Las decisiones y modificaciones de la planificación se registrarán en las acta
  
 Tras las observaciones de la profesora, se ha actualizado el plan de gestión de la calidad, concretando tres características prioritarias de la ISO/IEC 25010 y sus correspondientes requisitos medibles.
  
-Se propone incorporar las siguientes actividades a la planificación del proyecto:
+La siguiente tabla recoge las actividades de gestión de la calidad incorporadas a la planificación del proyecto y su estado de verificación tras la publicación de la release final v1.0.0:
  
-| **Iteración**    | **Requisito**                       | **Actividad**                                                                     | **Casos de uso afectados** | **Estado** |
-| ---------------- | ----------------------------------- | --------------------------------------------------------------------------------- | -------------------------- | ---------- |
-| IT7              | RNF-CAL-01                          | Verificar la autenticación y autorización                                         | CU03, CU04, CU12 y CU13    | Pendiente  |
-| IT7              | RNF-CAL-02                          | Verificar los escenarios de fallo de comunicación y recuperación                  | CU03 y CU04                | Pendiente  |
-| IT7 y siguientes | RNF-CAL-03                          | Comprobar la cobertura mínima del 75 % por módulo y los resultados de las pruebas | Módulos modificados        | Pendiente  |
-| IT8              | RNF-CAL-01                          | Verificar los permisos de acceso                                                  | CU05 y CU06                | Pendiente  |
-| IT10             | RNF-CAL-01, RNF-CAL-02 y RNF-CAL-03 | Verificación global, regresión y publicación de informes definitivos              | Sistema completo           | Pendiente  |
+| **Iteración** | **Requisito** | **Actividad** | **Casos de uso afectados** | **Estado** |
+| --- | --- | --- | --- | --- |
+| IT7 | RNF-CAL-01 | Verificar la autenticación y autorización | CU03, CU04, CU12 y CU13 | 🟢 Verificado mediante pruebas de autenticación, roles, sesiones y permisos de acceso. |
+| IT7 | RNF-CAL-02 | Verificar los escenarios de fallo de comunicación y recuperación | CU03 y CU04 | 🟡 Verificación parcial: tratamiento de errores HTTP y fallos de conexión comprobado. Pendiente de acreditar la recuperación completa. |
+| IT7 y siguientes | RNF-CAL-03 | Comprobar la cobertura mínima del 75 % por módulo y los resultados de las pruebas | Módulos modificados | 🟢 Verificado. Cobertura final del 86,28 % en servidor y del 82,57 % en cliente. |
+| IT8 | RNF-CAL-01 | Verificar los permisos de acceso | CU05 y CU06 | 🟢 Verificado mediante pruebas de autenticación, autorización y aislamiento de datos entre pacientes. |
+| IT10 | RNF-CAL-01, RNF-CAL-02 y RNF-CAL-03 | Verificación global, regresión y publicación de informes definitivos | Sistema completo | 🟡 Validación global realizada: 1.604 pruebas superadas sin fallos, errores ni omisiones. Pendiente de confirmar el cierre completo de las actividades de calidad. |
  
-Los responsables y esfuerzos de estas actividades deberán acordarse por el equipo e incorporarse a la replanificación y al Excel de imputaciones.
- 
-Esta actualización no modifica las fechas previstas originales de las iteraciones.
+Las actividades de gestión de la calidad se han incorporado progresivamente al desarrollo del proyecto, mediante pruebas unitarias, parametrizadas, de integración y regresión.
+
+La decisión D-030 estableció como obligatorio el cumplimiento de una cobertura mínima de líneas del 75 % en cada módulo mediante JaCoCo, impidiendo la integración de cambios que no superasen dicho umbral.
+
+La validación de la release final v1.0.0, publicada el 13/12/2026, obtuvo los siguientes resultados:
+
+- **Pruebas del servidor:** 1.398 superadas.
+- **Pruebas del cliente:** 206 superadas.
+- **Total:** 1.604 pruebas superadas.
+- **Fallos, errores y omisiones:** 0.
+- **Cobertura del servidor:** 86,28 %.
+- **Cobertura del cliente:** 82,57 %.
+- **Resultado de Maven:** BUILD SUCCESS.
+
+Las actividades verificadas cuentan con evidencias en el repositorio. Los aspectos cuya validación no está completamente acreditada se mantienen como parcialmente verificados.
+
+Estas actuaciones no modifican las fechas previstas originales de las iteraciones.
  
 ### Trazabilidad
- 
+
 - [Issue #49 — Actualización del plan de gestión de la calidad](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/issues/49).
-- [Decisión D-026 en DECISIONS.md](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/blob/develop/DECISIONS.md).
+- [Issue #86 — Control obligatorio de cobertura](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/issues/86).
+- [PR #90 — Activación del control obligatorio de JaCoCo](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pull/90).
+- [Decisiones D-026 y D-030 en DECISIONS.md](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/blob/develop/DECISIONS.md).
 - [Página de Gestión de la calidad](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/wiki/Gesti%C3%B3n-de-la-calidad).
+- [Informes de pruebas](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/wiki/Informes-de-pruebas).
+- [Diseños formales de pruebas](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/tree/v1.0.0/docs/pruebas).
+- [PR #148 — Integración de la release final](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pull/148).
+- [Release v1.0.0 — Resultados finales de las pruebas y cobertura](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/releases/tag/v1.0.0).
  
 *Replanificación propuesta: 29/11/2026.*\
 *Objetivo de finalización: 14/12/2026.*
