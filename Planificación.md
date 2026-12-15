@@ -26,7 +26,7 @@
   - [Imputación de horas reales por integrante](#imputación-de-horas-reales-por-integrante)
     - [Ernesto Morales Mora (CU17, CU18, CU09 y CU19)](#ernesto-morales-mora-cu17-cu18-cu09-y-cu19)
     - [Rubén Humanes de Paz (CU14, CU15 y CU16)](#rubén-humanes-de-paz-cu14-cu15-y-cu16)
-    - [Diego Calcerrada (CU10, CU11, CU12 y CU13)](#diego-calcerrada-cu10-cu11-cu12-y-cu13)
+    - [Diego Calcerrada Romero (CU10, CU11, CU12 y CU13)](#diego-calcerrada-romero-cu10-cu11-cu12-y-cu13)
     - [Ainhoa Mendoza Ruiz (CU23, CU24 y CU25)](#ainhoa-mendoza-ruiz-cu23-cu24-y-cu25)
     - [Miguel Gómez-Carreño Rodríguez-Escalona (CU06, CU07, CU08 y CU09)](#miguel-gómez-carreño-rodríguez-escalona-cu06-cu07-cu08-y-cu09)
     - [Javier Herreros Pinilla (CU20, CU21, CU22, CU27 y regularización de CU01, CU03–CU05)](#javier-herreros-pinilla-cu20-cu21-cu22-cu27-y-regularización-de-cu01-cu03cu05)
@@ -72,21 +72,21 @@ Las fechas representan ventanas de trabajo, no fechas reales de finalización ni
  
 Tabla de seguimiento de las iteraciones del proyecto, actualizada a fecha de 15/12/2026.
  
-| **Iteración** | **Casos de uso** | **Inicio** | **Fin previsto (original)** | **Fin previsto (replanificado)** | **Fin real** | **Versión del módulo (cliente y servidor)** | **Release** | **Horas previstas** | **Horas reales** |
+| **Iteración** | **Casos de uso** | **Inicio** | **Fin previsto (original)** | **Fin previsto (replanificado)** | **Fin real** | **Versión del módulo (cliente y servidor)** | **Release** | **Horas previstas** | **Horas imputadas (estimación retrospectiva)** |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| IT0 | Estructura Maven y entorno | 22/10 | 27/10 | — | 23/10 | 1.0.0-SNAPSHOT | — | 40 h | Pendiente |
-| IT1 | CU01, CU24 | 19/11 | 03/11 | — | 04/12 | 1.0.0-SNAPSHOT | — | 68 h | Pendiente |
-| IT2 | CU15, CU20 | 03/12 | 06/11 | 07/12 | 08/12 | [1.2.0](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pull/59) | — | 70 h | Pendiente |
-| IT3 | CU22, CU23, CU17 | 22/11 | 13/11 | 09/12 | 09/12 | [1.3.0](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pull/96) | — | 118 h | Pendiente |
-| IT4 | CU08, CU16 | 22/11 | 19/11 | 09/12 | 09/12 | [1.4.0](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pull/99) | — | 106 h | Pendiente |
-| IT5 | CU21, CU10, CU11, CU02, CU18 | 21/11 | 30/11 | 10/12 | 11/12 | [1.5.0](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pull/60) | — | 170 h | Pendiente |
-| IT6 | CU09, CU07, CU26 | 22/11 | 04/12 | 10/12 | 11/12 | [1.6.0](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pull/126) | [v0.2.0 (11/12)](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/releases/tag/v0.2.0) | 117 h | Pendiente |
-| IT7 | CU03, CU04, CU12, CU13 | 21/11 | 09/12 | — | 23/11 | 1.0.0-SNAPSHOT | — | 168 h | Pendiente |
-| IT8 | CU05, CU06, CU25 | 21/11 | 09/12 | — | 04/12 | 1.0.0-SNAPSHOT | — | 81 h | Pendiente |
-| IT9 | CU14, CU19, CU27 | — | 10/12 | 11/12 | 13/12 | [1.7.0](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pull/146) | — | 117 h | Pendiente |
-| IT10 | Pruebas, correcciones, documentación y empaquetado | — | 14/12 | 14/12 | Release publicada (13/12) | [1.7.0](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pull/148) | [v1.0.0 (13/12)](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/releases/tag/v1.0.0) | 80 h | Pendiente |
+| IT0 | Estructura Maven y entorno | 22/10 | 27/10 | — | 23/10 | 1.0.0-SNAPSHOT | — | 40 h | Sin imputación separada |
+| IT1 | CU01, CU24 | 19/11 | 03/11 | — | 04/12 | 1.0.0-SNAPSHOT (integración inicial) → [1.1.0 (línea base)](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/releases/tag/v0.1.0) | [v0.1.0](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/releases/tag/v0.1.0) (04/12) | 68 h | 57 h |
+| IT2 | CU15, CU20 | 03/12 | 06/11 | 07/12 | 08/12 | [1.2.0](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pull/59) | — | 70 h | 51 h |
+| IT3 | CU22, CU23, CU17 | 22/11 | 13/11 | 09/12 | 09/12 | [1.3.0](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pull/96) | — | 118 h | 84 h |
+| IT4 | CU08, CU16 | 22/11 | 19/11 | 09/12 | 09/12 | [1.4.0](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pull/99) | — | 106 h | 76 h |
+| IT5 | CU21, CU10, CU11, CU02, CU18 | 21/11 | 30/11 | 10/12 | 11/12 | [1.5.0](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pull/60) | — | 170 h | 130 h |
+| IT6 | CU09, CU07, CU26 | 22/11 | 04/12 | 10/12 | 11/12 | [1.6.0](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pull/126) | [v0.2.0 (11/12)](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/releases/tag/v0.2.0) | 117 h | 63 h (sin CU26; CU09 por conciliar) |
+| IT7 | CU03, CU04, CU12, CU13 | 21/11 | 09/12 | — | 23/11 | 1.0.0-SNAPSHOT (integración inicial) → [1.1.0 (línea base)](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/releases/tag/v0.1.0) | [v0.1.0](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/releases/tag/v0.1.0) (04/12) | 168 h | 100 h + parte de 18 h compartidas |
+| IT8 | CU05, CU06, CU25 | 21/11 | 09/12 | — | 04/12 | 1.0.0-SNAPSHOT (integración inicial) → [1.1.0 (línea base)](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/releases/tag/v0.1.0) | [v0.1.0](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/releases/tag/v0.1.0) (04/12) | 81 h | 55 h + parte de 18 h compartidas |
+| IT9 | CU14, CU19, CU27 | — | 10/12 | 11/12 | 13/12 | [1.7.0](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pull/146) | — | 117 h | 89 h |
+| IT10 | Pruebas, correcciones, documentación y empaquetado | — | 14/12 | 14/12 | Release publicada (13/12) | [1.7.0](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pull/148) | [v1.0.0 (13/12)](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/releases/tag/v1.0.0) | 80 h | Sin imputación separada |
 | Línea base | Funcionalidades integradas hasta el 04/12 | 04/12 | — | — | 04/12 | [1.1.0](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/releases/tag/v0.1.0) | [v0.1.0 (04/12)](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/releases/tag/v0.1.0) | — | — |
-| **Total** | | | | | | | | **1.135 h** | **Pendiente** |
+| **Total** | | | | | | | | **1.135 h** | **723 h estimadas (705 h asignadas + 18 h compartidas IT7/IT8)** |
  
 ### Notas
 
@@ -99,7 +99,9 @@ Tabla de seguimiento de las iteraciones del proyecto, actualizada a fecha de 15/
 - Según la decisión D-036, las versiones de los módulos mantienen el sufijo `-SNAPSHOT` mientras la iteración está abierta. Dicho sufijo se elimina al cerrar la iteración.
 - Las versiones del proyecto y las versiones de los módulos son independientes.
 - La release [v0.1.0](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/releases/tag/v0.1.0) fue publicada el 04/12/2026, la release [v0.2.0](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/releases/tag/v0.2.0) el 11/12/2026 y la release final [v1.0.0](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/releases/tag/v1.0.0) el 13/12/2026.
-- Las horas reales se completarán a partir de las imputaciones de los integrantes del equipo.
+- Las horas imputadas son estimaciones retrospectivas. Se presentan las sumas por iteración del caso de uso, no por fecha efectiva de ejecución. Las actividades retrospectivas se incluyen en el CU de origen; las tareas generales de IT0 e IT10 no tienen imputación separada. No equivale a afirmar que costaron cero horas.
+- De las 723 h presentadas, 705 h tienen iteración identificada y 18 h de Javier abarcan conjuntamente CU03/CU04 (IT7) y CU05 (IT8). Estas 18 h se contabilizan una sola vez en el total y quedan por distribuir.
+- Las horas de CU26 no figuran en las imputaciones; CU09 requiere conciliación de las aportaciones de Miguel y Ernesto. No se asignan horas nuevas sin confirmación de los responsables.
 - Las fechas previstas incumplidas deberán revisarse y acordarse en las correspondientes actas de reunión.
 - La IT6 se cerró el 11/12/2026 mediante la [PR #126](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pull/126), correspondiente al CU26, estableciendo las versiones de cliente y servidor en `1.6.0`, conforme a las decisiones D-036 y D-038.
 - La release v0.2.0 se publicó el 11/12/2026 tras el cierre de IT6 mediante la [PR #128](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pull/128) de `release/0.2.0` a `main`, con la etiqueta `v0.2.0` y su correspondiente Release en GitHub. El proyecto quedó en `0.2.0` y los módulos en `1.6.0`. La [PR #129](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pull/129) integró la release de vuelta en `develop`.
@@ -109,7 +111,9 @@ Tabla de seguimiento de las iteraciones del proyecto, actualizada a fecha de 15/
 - El 13/12/2026 se integró la rama `release/1.0.0` en `main` mediante la [PR #148](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pull/148), estableciendo el proyecto raíz en `1.0.0` y los módulos cliente y servidor en `1.7.0`. Se publicó la etiqueta `v1.0.0` y su correspondiente [Release final en GitHub](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/releases/tag/v1.0.0). Posteriormente, la [PR #149](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pull/149) integró la release de vuelta en `develop`.
 - La validación de la release final mediante `mvn -B clean verify` obtuvo 1.604 pruebas superadas: 1.398 en servidor y 206 en cliente, sin fallos, errores ni omisiones. La cobertura de líneas fue del 86,28 % en servidor y del 82,57 % en cliente, superando ambos módulos el umbral obligatorio del 75 %.
 - Las fechas de cierre de las iteraciones reflejan el cierre histórico de integración y versionado. Las actividades retrospectivas se registran por separado y no implican que todas las disciplinas estuvieran completas en la fecha original.
-- La columna «Inicio» representa la fecha real registrada de comienzo de los trabajos de la iteración, no la fecha prevista del plan original.
+- La columna «Inicio» representa la fecha real registrada de comienzo de los trabajos de la iteración, no la fecha prevista del plan original. IT1 comenzó el 19/11 frente a su fin previsto del 03/11, e IT2 el 03/12 frente al 06/11. Son desviaciones del plan, no errores de fecha: el desarrollo no respetó el orden inicial del PUD, según D-027.
+- En IT1, IT7 e IT8 se distingue la versión existente al integrar inicialmente los CU (`1.0.0-SNAPSHOT`) de la versión con la que se publicaron por primera vez (`1.1.0`, release v0.1.0), de acuerdo con D-027.
+- Las releases v0.1.0 (04/12) y v0.2.0 (11/12) no coincidieron con los cierres completos de Elaboración y Construcción: la primera precedió al cierre de IT4 (09/12) y la segunda se publicó tras IT6, antes del cierre de IT9 (13/12). La v1.0.0 se publicó el 13/12 durante Transición. Se conserva este historial como desviación de la planificación de entregas por fases; véanse D-027 y las PR #53, #128 y #148.
 - Los enlaces de la columna «Versión del módulo» permiten consultar las evidencias del establecimiento de las versiones correspondientes.
 - Los enlaces de la columna «Release» permiten acceder directamente a las entregas publicadas en GitHub.
 - Las desviaciones respecto a las fechas replanificadas se documentarán en las actas de reunión y en [DECISIONS.md](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/blob/develop/DECISIONS.md).
@@ -138,7 +142,7 @@ Tabla de seguimiento de las iteraciones del proyecto, actualizada a fecha de 15/
  
 ### Imputación de horas reales por integrante
  
-Las imputaciones individuales se recogen por caso de uso y disciplina RADIT. Se trata de estimaciones retrospectivas, no de registros diarios de dedicación. La columna «Horas reales» de la tabla anterior se mantiene como «Pendiente» hasta confirmar las estimaciones, conciliar las aportaciones compartidas y distribuir las actividades que abarcan varias iteraciones.
+Las imputaciones individuales se recogen por caso de uso y disciplina RADIT. Se trata de estimaciones retrospectivas, no de registros diarios de dedicación. La tabla anterior recoge los subtotales disponibles y distingue las horas compartidas y las actividades sin imputación separada.
  
 #### Ernesto Morales Mora (CU17, CU18, CU09 y CU19)
  
@@ -155,7 +159,7 @@ Notas:
 - Las horas son una **estimación**. No hubo registro diario, así que se reconstruyen a partir de la planificación. Primero se calculan las horas previstas de cada caso de uso, repartiendo las de su iteración a partes iguales entre sus casos de uso. Después se ajustan a la baja, unas 110 h frente a las 151 h previstas (un 27 % menos), porque el trabajo se hizo con asistencia de IA y aprovechó servicios y repositorios que ya existían. Por último, cada caso de uso se reparte entre las cinco disciplinas, con un peso aproximado del 8 % en requisitos, 15 % en análisis, 20 % en diseño, 37 % en implementación y 20 % en pruebas.
 - Cada caso de uso incluye su trabajo retrospectivo de análisis, diseño y pruebas: CU17 en la PR #103; CU18 en las PR #82 y #114; CU09 en la PR #120. El CU19 se hizo completo en la PR #142 (servidor, cliente, documentación con 4 diagramas, diseño formal de pruebas y 20 de 20 mutaciones detectadas).
 - No se incluyen las horas de la parte de testing del Hito II ni las de revisión de PR de otros integrantes.
-- Cuando el equipo complete las imputaciones de todos, la columna «Horas reales» de cada iteración se calculará como la suma de las horas de sus integrantes.
+- Las sumas de las imputaciones presentadas figuran en la tabla de seguimiento; las aportaciones compartidas se conciliarán antes de considerarlas definitivas.
  
 #### Rubén Humanes de Paz (CU14, CU15 y CU16)
  
@@ -172,9 +176,9 @@ Notas:
 - Cada caso de uso incluye su trabajo retrospectivo de análisis, diseño y pruebas: CU15 en las PR #131 (diagramas) y #132 (diseño de pruebas y pruebas parametrizadas), con la implementación en la PR #48; CU16 en las PR #99 (implementación, diseño de pruebas y pruebas parametrizadas), #108 (integración con horarios y bloqueos) y #125 (diagramas). El CU14 se hizo completo en las PR #135 (servidor, cliente y documentación), #136 (diseño formal de pruebas, 23 casos parametrizados y 11 de 12 mutaciones detectadas) y #143 (diagramas).
 - La comprobación con mutaciones solo se realizó en CU14; no se hizo en CU15 ni en CU16.
 - No se incluyen las horas de la parte de testing del Hito II ni las de revisión de PR de otros integrantes.
-- Cuando el equipo complete las imputaciones de todos, la columna «Horas reales» de cada iteración se calculará como la suma de las horas de sus integrantes.
+- Las sumas de las imputaciones presentadas figuran en la tabla de seguimiento; las aportaciones compartidas se conciliarán antes de considerarlas definitivas.
  
-#### Diego Calcerrada (CU10, CU11, CU12 y CU13)
+#### Diego Calcerrada Romero (CU10, CU11, CU12 y CU13)
  
 | Caso de uso | Iteración | Horas previstas del CU | Requisitos | Análisis | Diseño | Implementación | Pruebas | **Horas imputadas** |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -245,7 +249,7 @@ Notas:
 - Incluye los desarrollos, cierres de iteración y regularización en las PR #59 (CU20, cierre de IT2 en 1.2.0), #61 (CU22), #110 (diagramas de CU20 y CU22), #60 (CU21, cierre de IT5 en 1.5.0), #146 (CU27, cierre de IT9 en 1.7.0) y la rama `docs/cu01-cu03-cu04-cu05-documentacion-y-pruebas`.
 - Las horas imputadas a CU01, CU03, CU04 y CU05 corresponden únicamente a las tareas de regularización retrospectiva (diagramas Mermaid, diseño formal de pruebas y pruebas parametrizadas) realizadas en IT10, sin solaparse con la implementación original de sus responsables.
 - No se incluyen las horas dedicadas a la parte de testing del Hito II, revisión de PR de otros compañeros, publicación de la release `v1.0.0` ni actualizaciones generales de la wiki.
-- Cuando el equipo complete todas las imputaciones individuales, la columna «Horas reales» de cada iteración se calculará sumando las aportaciones de los integrantes.
+- Las sumas de las imputaciones presentadas figuran en la tabla de seguimiento; las aportaciones compartidas se conciliarán antes de considerarlas definitivas.
  
 #### Fernando Gallego López (CU01, CU02, CU03, CU04 y CU05)
 
@@ -270,7 +274,18 @@ Notas:
 - Las horas previstas corresponden al esfuerzo completo de cada CU y no deben contabilizarse dos veces cuando existe colaboración entre integrantes.
 - No se incluyen las horas de la parte de testing del Hito II, las revisiones de PR de otros integrantes ni las actividades generales de gestión, calidad y preparación de la entrega.
 
-**Total provisional de las siete imputaciones individuales: 723 h.** Este total es la suma de las estimaciones presentadas y no constituye todavía el total definitivo de horas reales del proyecto. Queda pendiente su confirmación, la conciliación de aportaciones y el desglose por iteración de las actividades compartidas.
+### Consolidación de las imputaciones del equipo
+
+**Total provisional de las siete imputaciones individuales: 723 h**, frente a las 1.135 h previstas. Se trata de las horas estimadas presentadas, no de un registro completo de todas las actividades del proyecto. Las 705 h asignadas a una iteración y las 18 h compartidas de IT7/IT8 suman 723 h; no se duplican estas últimas al calcular el total.
+
+| Actividad compartida o sin imputación | Estado de conciliación |
+| --- | --- |
+| CU09 (IT6) | Miguel declara 18 h y Ernesto 27 h. La implementación inicial se integró por Miguel ([PR #19](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pull/19)) y Ernesto realizó la regularización retrospectiva ([PR #120](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pull/120)). Las 45 h conjuntas solo serán válidas si corresponden a dedicaciones personales distintas; debe confirmarse especialmente el alcance de las horas de implementación declaradas por Ernesto. No se elimina ninguna aportación sin confirmación. |
+| CU26 (IT6) | Implementación integrada en [PR #126](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pull/126), con issues #122 y #123; Ernesto menciona colaboración con Ainhoa. No consta un desglose de horas de CU26 en las imputaciones presentadas. Deben declarar sus respectivas horas o justificar si estaban incluidas en otra actividad, sin duplicarlas. |
+| CU03, CU04 y CU05 (IT7/IT8) | Javier declara 18 h conjuntas de regularización. Falta distribuirlas entre IT7 e IT8; se incluyen una sola vez en las 723 h. |
+| Actividades generales IT0/IT10 | No se han imputado por separado las horas de entorno, coordinación, revisión, publicación de releases o empaquetado. Las regularizaciones se han asignado al CU de origen. |
+
+Las cifras se actualizarán únicamente con las estimaciones confirmadas por los responsables.
 
 ### Regularización retrospectiva de los casos de uso
  
@@ -299,7 +314,7 @@ Las intervenciones retrospectivas se registran de forma independiente de las fec
  
 Los cambios exclusivamente documentales y de pruebas no incrementan las versiones de los módulos. Las correcciones funcionales se gestionan conforme a la política de versionado del proyecto.
  
-Las horas dedicadas a estas actividades se contabilizarán en el Excel de imputaciones, dentro de la iteración, caso de uso, módulo y disciplina correspondientes.
+Las horas estimadas de estas actividades se recogen en las imputaciones individuales por caso de uso y disciplina RADIT; se conserva la fecha efectiva de cada intervención en la tabla anterior.
  
 La documentación detallada y los resultados de las pruebas se encuentran en los documentos de cada caso de uso, las issues asociadas, las Pull Requests y la página de Informes de pruebas.
  
