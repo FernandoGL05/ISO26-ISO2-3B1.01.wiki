@@ -229,17 +229,20 @@ Gracias a la experiencia empezaría realizando la implementación de los CDU en 
  
 ### 💻 Miguel Gómez-Carreño Rodríguez-Escalona — Desarrollo
  
-**1. Nota individual: __ / 10**
- 
-- **Justificación de la nota** (tareas realizadas, implicación, cumplimiento de plazos):
- 
+**1. Nota individual: 7,5 / 10**
+
+- **Justificación de la nota** (tareas realizadas, implicación, cumplimiento de plazos): He sido responsable de los casos de uso CU06, CU07, CU08 y CU09, trabajando en su implementación, análisis, diseño y pruebas. También he participado en la actualización de la wiki y en la replanificación del proyecto. Al principio me costó bastante entender cómo teníamos que trabajar, ya que estaba más acostumbrado a programar directamente que a seguir todas las fases de un proyecto de Ingeniería del Software. Esto hizo que tuviera que completar parte de la documentación y las pruebas más adelante. Durante las últimas semanas he intentado dedicarle todo el tiempo posible al proyecto para terminar mis tareas y corregir los errores que teníamos. Creo que podría haberme organizado mejor desde el principio, pero estoy contento con el trabajo realizado y con todo lo que he aprendido.
+
 **2. Qué he aprendido y en qué he mejorado**
- 
-- **Aprendizajes técnicos** (Git/GitHub, Maven, pruebas, diseño...):
-- **Competencias organizativas y de equipo:**
-- **Dificultades encontradas y cómo las resolví:**
-- **Qué haría de forma diferente en futuros proyectos:**
- 
+
+- **Aprendizajes técnicos** (Git/GitHub, Maven, pruebas, diseño...): Antes de empezar este proyecto apenas tenía experiencia trabajando con GitHub de esta manera. He aprendido a crear y gestionar ramas, issues y pull requests, además de entender cómo funciona el versionado de un proyecto. También he aprendido a utilizar Maven, realizar pruebas parametrizadas con JUnit y comprobar la cobertura con JaCoCo. En cuanto al análisis y diseño, he aprendido a realizar los distintos diagramas y a diseñar pruebas utilizando clases de equivalencia, valores límite y caja blanca. Además, he mejorado mi forma de utilizar la IA, entendiendo que no basta con generar código, sino que también hay que revisarlo, comprenderlo y comprobar que funciona correctamente.
+
+- **Competencias organizativas y de equipo:** He aprendido a trabajar en un proyecto en el que mis cambios podían afectar al trabajo de otros compañeros. Esto me ha hecho entender la importancia de mantener el repositorio actualizado, comunicarnos entre nosotros y llevar un seguimiento de las tareas. También he colaborado en la actualización de la wiki y de la planificación del proyecto.
+
+- **Dificultades encontradas y cómo las resolví:** Una de las cosas que más me costó al principio fue manejar GitHub, sobre todo por el miedo a equivocarme al subir cambios y afectar al trabajo de mis compañeros. También tuve dificultades con el diseño de las pruebas, ya que al principio no tenía demasiado claro cómo plantearlas correctamente. Poco a poco, con la práctica, la ayuda de mis compañeros y revisando los contenidos de la asignatura, he conseguido desenvolverme mejor y tener más autonomía a la hora de realizar mis tareas.
+
+- **Qué haría de forma diferente en futuros proyectos:** Si tuviera que empezar este proyecto de nuevo, intentaría llevar el trabajo más al día y no dejar tantas cosas para el final. Realizaría el análisis, el diseño y las pruebas en el momento correspondiente, en lugar de tener que volver posteriormente sobre los casos de uso ya implementados. También llevaría un mejor control de las horas dedicadas a cada tarea. Creo que ahora, con la experiencia adquirida, sería capaz de afrontar un proyecto similar de una manera mucho más organizada y con mayor seguridad.
+
 ---
  
 ### 💻 Rubén Humanes de Paz — Desarrollo
