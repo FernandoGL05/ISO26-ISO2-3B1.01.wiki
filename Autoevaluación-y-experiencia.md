@@ -102,7 +102,7 @@ El desarrollo se vio condicionado por incidencias técnicas y por desviaciones e
 
 ### 🎯 Nota que creemos merecer
 
-| Nota estimada del grupo | **8 / 10 (propuesta para consenso)** |
+| Nota estimada del grupo | **8 / 10** |
 |---|---|
 
 ### ⚖️ Justificación de la nota
