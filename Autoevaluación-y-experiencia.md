@@ -337,7 +337,7 @@ Estos consejos recogen las principales dificultades y aprendizajes descritos por
 | Documento | Relación con la autoevaluación |
 |---|---|
 | [👥 Equipo y roles](Equipo-y-roles) | Responsabilidades asignadas a cada integrante. |
-| 📝 Actas de reuniones | Seguimiento de la participación y los acuerdos del equipo. |
+| [📝 Actas de reuniones](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/wiki/Actas-de-reuniones) | Seguimiento de la participación y los acuerdos del equipo. |
 | [📅 Planificación](Planificación) | Comparación entre las tareas planificadas y las realizadas. |
 | [⚖️ Decisiones](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/blob/develop/DECISIONS.md) | Reflexión sobre las decisiones adoptadas durante el proyecto. |
 | [🚀 Releases](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/releases) | Versiones entregadas y trazabilidad de los requisitos. |
