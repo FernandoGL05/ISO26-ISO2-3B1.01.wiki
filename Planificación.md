@@ -68,44 +68,47 @@ Las fechas representan ventanas de trabajo, no fechas reales de finalización ni
  
 Tabla de seguimiento de las iteraciones del proyecto, actualizada a fecha de 11/12/2026.
  
-| Iteración | Casos de uso | Inicio | Fin previsto (original) | Fin previsto (replanificado) | Fin real | Versión del módulo (cliente y servidor) | Release | Horas previstas | Horas reales |
-| --- | --- | --- | --- | --- | --- | --- | --- | ---: | ---: |
+| **Iteración** | **Casos de uso** | **Inicio** | **Fin previsto (original)** | **Fin previsto (replanificado)** | **Fin real** | **Versión del módulo (cliente y servidor)** | **Release** | **Horas previstas** | **Horas reales** |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | IT0 | Estructura Maven y entorno | 22/10 | 27/10 | — | 23/10 | 1.0.0-SNAPSHOT | — | 40 h | Pendiente |
 | IT1 | CU01, CU24 | 19/11 | 03/11 | — | 04/12 | 1.0.0-SNAPSHOT | — | 68 h | Pendiente |
-| IT2 | CU15, CU20 | 03/12 | 06/11 | 07/12 | 08/12 | 1.2.0 | — | 70 h | Pendiente |
-| IT3 | CU22, CU23, CU17 | 22/11 | 13/11 | 09/12 | 09/12 | 1.3.0 | — | 118 h | Pendiente |
-| IT4 | CU08, CU16 | 22/11 | 19/11 | 09/12 | 09/12 | 1.4.0 | — | 106 h | Pendiente |
-| IT5 | CU21, CU10, CU11, CU02, CU18 | 21/11 | 30/11 | 10/12 | 11/12 | 1.5.0 | — | 170 h | Pendiente |
-| IT6 | CU09, CU07, CU26 | 22/11 | 04/12 | 10/12 | 11/12 | 1.6.0 | v0.2.0 (11/12) | 117 h | Pendiente |
+| IT2 | CU15, CU20 | 03/12 | 06/11 | 07/12 | 08/12 | [1.2.0](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pull/59) | — | 70 h | Pendiente |
+| IT3 | CU22, CU23, CU17 | 22/11 | 13/11 | 09/12 | 09/12 | [1.3.0](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pull/96) | — | 118 h | Pendiente |
+| IT4 | CU08, CU16 | 22/11 | 19/11 | 09/12 | 09/12 | [1.4.0](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pull/99) | — | 106 h | Pendiente |
+| IT5 | CU21, CU10, CU11, CU02, CU18 | 21/11 | 30/11 | 10/12 | 11/12 | [1.5.0](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pull/60) | — | 170 h | Pendiente |
+| IT6 | CU09, CU07, CU26 | 22/11 | 04/12 | 10/12 | 11/12 | [1.6.0](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pull/126) | [v0.2.0 (11/12)](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/releases/tag/v0.2.0) | 117 h | Pendiente |
 | IT7 | CU03, CU04, CU12, CU13 | 21/11 | 09/12 | — | 23/11 | 1.0.0-SNAPSHOT | — | 168 h | Pendiente |
 | IT8 | CU05, CU06, CU25 | 21/11 | 09/12 | — | 04/12 | 1.0.0-SNAPSHOT | — | 81 h | Pendiente |
-| IT9 | CU14, CU19, CU27 | — | 10/12 | 11/12 | 13/12 | 1.7.0 | — | 117 h | Pendiente |
-| IT10 | Pruebas, correcciones, documentación y empaquetado | — | 14/12 | 14/12 | En curso (13/12) | 1.7.0 | v1.0.0 (rama `release/1.0.0` preparada 13/12) | 80 h | Pendiente |
-| Línea base | Funcionalidades integradas hasta el 04/12 | 04/12 | — | — | 04/12 | 1.1.0 | v0.1.0 | — | — |
+| IT9 | CU14, CU19, CU27 | — | 10/12 | 11/12 | 13/12 | [1.7.0](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pull/146) | — | 117 h | Pendiente |
+| IT10 | Pruebas, correcciones, documentación y empaquetado | — | 14/12 | 14/12 | Release publicada (13/12) | [1.7.0](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pull/148) | [v1.0.0 (13/12)](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/releases/tag/v1.0.0) | 80 h | Pendiente |
+| Línea base | Funcionalidades integradas hasta el 04/12 | 04/12 | — | — | 04/12 | [1.1.0](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/releases/tag/v0.1.0) | [v0.1.0 (04/12)](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/releases/tag/v0.1.0) | — | — |
 | **Total** | | | | | | | | **1.135 h** | **Pendiente** |
  
 ### Notas
- 
+
 - Las fechas previstas originales se mantienen como registro histórico de la planificación inicial.
 - Las fechas reales de cierre corresponden a la integración de los casos de uso y al cierre registrado de cada iteración.
 - Las iteraciones IT7 e IT8 se integraron antes que otras iteraciones anteriores, lo que constituye una desviación respecto a la planificación inicial.
 - Las intervenciones retrospectivas de análisis, diseño y pruebas no modifican las fechas históricas de cierre ni las versiones de los módulos.
-- La IT5 se cerró el 11/12/2026 mediante la PR #60, estableciendo las versiones de cliente y servidor en 1.5.0.
-- Tras el cierre de IT5, la PR #117 estableció las versiones de cliente y servidor en 1.6.0-SNAPSHOT, iniciando el ciclo de desarrollo correspondiente a IT6.
-- Según la decisión D-036, las versiones de los módulos mantienen el sufijo -SNAPSHOT mientras la iteración está abierta. Dicho sufijo se elimina al cerrar la iteración.
+- La IT5 se cerró el 11/12/2026 mediante la [PR #60](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pull/60), estableciendo las versiones de cliente y servidor en `1.5.0`.
+- Tras el cierre de IT5, la [PR #117](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pull/117) estableció las versiones de cliente y servidor en `1.6.0-SNAPSHOT`, iniciando el ciclo de desarrollo correspondiente a IT6.
+- Según la decisión D-036, las versiones de los módulos mantienen el sufijo `-SNAPSHOT` mientras la iteración está abierta. Dicho sufijo se elimina al cerrar la iteración.
 - Las versiones del proyecto y las versiones de los módulos son independientes.
-- La release v0.1.0 fue publicada el 04/12/2026 y la release v0.2.0 el 11/12/2026. La release v1.0.0 permanece pendiente de publicación.
+- La release [v0.1.0](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/releases/tag/v0.1.0) fue publicada el 04/12/2026, la release [v0.2.0](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/releases/tag/v0.2.0) el 11/12/2026 y la release final [v1.0.0](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/releases/tag/v1.0.0) el 13/12/2026.
 - Las horas reales se completarán a partir de las imputaciones de los integrantes del equipo.
 - Las fechas previstas incumplidas deberán revisarse y acordarse en las correspondientes actas de reunión.
-- La IT6 se cerró el 11/12/2026 mediante la PR #126, correspondiente al CU26, estableciendo las versiones de cliente y servidor en 1.6.0, conforme a las decisiones D-036 y D-038.
-- La release v0.2.0 se publicó el 11/12/2026 tras el cierre de IT6: PR #128 de `release/0.2.0` a `main`, etiqueta `v0.2.0` y Release en GitHub. El proyecto quedó en 0.2.0 y los módulos en 1.6.0. El PR #129 devuelve la release a develop.
-- Tras la release, el PR #130 estableció el proyecto en 1.0.0-SNAPSHOT y los módulos en 1.7.0-SNAPSHOT, iniciando el ciclo de desarrollo correspondiente a IT9, conforme a la decisión D-036.
-- La IT9 se cerró el 13/12/2026 mediante la PR #146, correspondiente al CU27 (`D-041`), estableciendo las versiones de cliente y servidor en `1.7.0`.
-- El 13/12/2026 se completaron en la rama `docs/cu01-cu03-cu04-cu05-documentacion-y-pruebas` la documentación con diagramas, los diseños formales de pruebas y las pruebas parametrizadas retrospectivas de CU01, CU03, CU04 y CU05 (`1.604` pruebas totales sin fallos).
-- El 13/12/2026 se preparó la rama `release/1.0.0` con el proyecto raíz en `1.0.0` y los módulos cliente y servidor en `1.7.0`, pendiente de PR a `main`, etiqueta `v1.0.0`, publicación de Release en GitHub y PR de vuelta a `develop`.
-- Las fechas de cierre de las iteraciones reflejan el cierre histórico de integración y versionado. Las actividades retrospectivas pendientes se registran por separado y no implican que todas las disciplinas estuvieran completas en la fecha original.
-- La columna Inicio representa la fecha real registrada de comienzo de los trabajos de la iteración, no la fecha prevista del plan original.
-- Las desviaciones respecto a las fechas replanificadas se documentarán en las actas de reunión y en DECISIONS.md.
+- La IT6 se cerró el 11/12/2026 mediante la [PR #126](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pull/126), correspondiente al CU26, estableciendo las versiones de cliente y servidor en `1.6.0`, conforme a las decisiones D-036 y D-038.
+- La release v0.2.0 se publicó el 11/12/2026 tras el cierre de IT6 mediante la [PR #128](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pull/128) de `release/0.2.0` a `main`, con la etiqueta `v0.2.0` y su correspondiente Release en GitHub. El proyecto quedó en `0.2.0` y los módulos en `1.6.0`. La [PR #129](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pull/129) integró la release de vuelta en `develop`.
+- Tras la release, la [PR #130](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pull/130) estableció el proyecto en `1.0.0-SNAPSHOT` y los módulos en `1.7.0-SNAPSHOT`, iniciando el ciclo de desarrollo correspondiente a IT9, conforme a la decisión D-036.
+- La IT9 se cerró el 13/12/2026 mediante la [PR #146](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pull/146), correspondiente al CU27 (D-041), estableciendo las versiones de cliente y servidor en `1.7.0`.
+- El 13/12/2026 se completaron en la rama `docs/cu01-cu03-cu04-cu05-documentacion-y-pruebas` la documentación con diagramas, los diseños formales de pruebas y las pruebas parametrizadas retrospectivas de CU01, CU03, CU04 y CU05.
+- El 13/12/2026 se integró la rama `release/1.0.0` en `main` mediante la [PR #148](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pull/148), estableciendo el proyecto raíz en `1.0.0` y los módulos cliente y servidor en `1.7.0`. Se publicó la etiqueta `v1.0.0` y su correspondiente [Release final en GitHub](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/releases/tag/v1.0.0). Posteriormente, la [PR #149](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pull/149) integró la release de vuelta en `develop`.
+- La validación de la release final mediante `mvn -B clean verify` obtuvo 1.604 pruebas superadas: 1.398 en servidor y 206 en cliente, sin fallos, errores ni omisiones. La cobertura de líneas fue del 86,28 % en servidor y del 82,57 % en cliente, superando ambos módulos el umbral obligatorio del 75 %.
+- Las fechas de cierre de las iteraciones reflejan el cierre histórico de integración y versionado. Las actividades retrospectivas se registran por separado y no implican que todas las disciplinas estuvieran completas en la fecha original.
+- La columna «Inicio» representa la fecha real registrada de comienzo de los trabajos de la iteración, no la fecha prevista del plan original.
+- Los enlaces de la columna «Versión del módulo» permiten consultar las evidencias del establecimiento de las versiones correspondientes.
+- Los enlaces de la columna «Release» permiten acceder directamente a las entregas publicadas en GitHub.
+- Las desviaciones respecto a las fechas replanificadas se documentarán en las actas de reunión y en [DECISIONS.md](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/blob/develop/DECISIONS.md).
  
 ### Trazabilidad
  
@@ -122,6 +125,10 @@ Tabla de seguimiento de las iteraciones del proyecto, actualizada a fecha de 11/
 - [PR #130 — Apertura de IT9](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pull/130)
 - [PR #146 — CU27 y cierre de IT9 (1.7.0)](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pull/146)
 - [Rama release/1.0.0](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/tree/release/1.0.0)
+- [Release v0.1.0 — Primera entrega y línea base](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/releases/tag/v0.1.0)
+- [PR #148 — Integración de la release final v1.0.0 en main](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pull/148)
+- [PR #149 — Integración de la release final en develop](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pull/149)
+- [Release v1.0.0 — Entrega final del proyecto](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/releases/tag/v1.0.0)
  
 ---
  
@@ -194,6 +201,27 @@ Notas:
 - Las horas son una **estimación**: se repartieron las horas previstas de cada iteración entre sus casos de uso y se redujeron aproximadamente un 27 %. 
 - Se incluye el trabajo retrospectivo de análisis, diseño y pruebas de CU23, CU24 y CU25 documentado en la PR #124.
 ---
+
+#### Miguel Gómez-Carreño Rodríguez-Escalona (CU06, CU07, CU08 y CU09)
+
+| **Caso de uso** | **Iteración** | **Horas previstas del CU** | **Requisitos** | **Análisis** | **Diseño** | **Implementación** | **Pruebas** | **Horas imputadas** |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| CU06 · Encuestas de satisfacción | IT8 | 27 h (81 h / 3 CU) | 2 | 3 | 4 | 7 | 4 | **20 h** |
+| CU07 · Consultar seguimientos y revisiones | IT6 | 39 h (117 h / 3 CU) | 1 | 2 | 2 | 10 | 3 | **18 h** |
+| CU08 · Prescripciones diagnósticas | IT4 | 53 h (106 h / 2 CU) | 3 | 6 | 8 | 14 | 7 | **38 h** |
+| CU09 · Necesidad de citas de seguimiento | IT6 | 39 h (117 h / 3 CU) | 1 | 2 | 2 | 10 | 3 | **18 h** |
+| **Total** | | **158 h** | **7** | **13** | **16** | **41** | **17** | **94 h** |
+
+Notas:
+
+- Las horas son una **estimación retrospectiva**, ya que no se realizó un registro diario de todas las actividades. Las horas previstas se han calculado repartiendo las horas de cada iteración entre sus casos de uso.
+- La estimación tiene en cuenta el uso de herramientas de inteligencia artificial, como GitHub Copilot y ChatGPT, el aprovechamiento de componentes existentes y la colaboración entre los integrantes del equipo.
+- El CU06 se implementó inicialmente en la PR #15. Posteriormente, en la PR #139, se completaron los diagramas de análisis y diseño, el diseño formal de 90 casos de prueba y 74 nuevas ejecuciones de pruebas de cliente y servidor.
+- El CU07 se implementó inicialmente en la PR #16. Su regularización retrospectiva de análisis, diseño y pruebas fue realizada por Ernesto en la PR #121.
+- El CU08 incluye las actividades retrospectivas de análisis, diseño y pruebas parametrizadas realizadas en la PR #102, así como la ampliación de los diagramas en la PR #104.
+- El CU09 se implementó inicialmente en la PR #19. Su regularización retrospectiva fue realizada por Ernesto en la PR #120.
+- Las horas imputadas a CU07 y CU09 corresponden exclusivamente a mi aportación personal. Deberán conciliarse con las imputaciones de los demás integrantes para evitar duplicidades.
+- No se incluyen las horas correspondientes a la parte de testing del Hito II, la revisión de PR de otros integrantes ni las actividades generales de actualización de la wiki y planificación.
  
 ### Regularización retrospectiva de los casos de uso
  
