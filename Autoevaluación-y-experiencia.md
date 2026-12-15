@@ -88,22 +88,22 @@ Justificamos la nota por bloques (completar con datos concretos del proyecto):
  
 Para respaldar la nota, mostramos la trazabilidad completa de **al menos un requisito funcional**, desde su definición hasta la *release* en la que se entregó.
  
-#### Requisito: *RF-XX — (nombre del requisito)*
- 
+#### Requisito: *RF19 — Generar informes operativos*
+
 | Etapa | Elemento | Enlace / Referencia |
 |---|---|---|
-| 1. Requisito | Descripción y criterios de aceptación | |
-| 2. Caso de uso / historia de usuario | | |
-| 3. Diseño | Diagramas o decisiones asociadas | |
-| 4. *Issue* | Tarea(s) en el tablero del proyecto | |
-| 5. Rama `feature` | | |
-| 6. Commits | | |
-| 7. *Pull request* | Revisión y aprobación | |
-| 8. Pruebas | Casos de prueba que lo verifican | |
-| 9. Integración en `develop` | | |
-| 10. *Release* | Versión (`vX.Y.Z`) y fecha | |
- 
-**Resumen de la traza:** *(2-3 líneas explicando cómo el requisito llegó hasta la release y qué problemas hubo por el camino).*
+| 1. Requisito | **RF19:** Admisión genera informes operativos sobre ocupación de agendas, tiempos de espera y cancelaciones | [Requisitos y casos de uso](Requisitos-y-casos-de-uso) |
+| 2. Caso de uso | **CU19** — Generar informes operativos (actor: Admisión), en la iteración IT9 | [`docs/CU19-informes-operativos.md`](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/blob/develop/docs/CU19-informes-operativos.md) |
+| 3. Diseño | Diagramas de análisis, secuencia y clases de diseño del CU19 y decisión **D-040** | [`docs/CU19-informes-operativos.md`](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/blob/develop/docs/CU19-informes-operativos.md) · [`DECISIONS.md`](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/blob/develop/DECISIONS.md) |
+| 4. *Issue* | [#140](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/issues/140) (servidor v1.7.0) y [#141](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/issues/141) (cliente v1.7.0) | Cerradas por el PR #142 |
+| 5. Rama `feature` | `feature/CU19-informes-operativos`, creada desde `develop` | [Rama](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/tree/feature/CU19-informes-operativos) |
+| 6. Commits | `604864f` feat(CU19): informes operativos de Admisión · `963f233` test(CU19): pruebas parametrizadas, API, cliente e integración · `6473d39` docs(CU19): análisis, diseño, diseño de pruebas y decisión D-040 | [Commits del PR](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pull/142/commits) |
+| 7. *Pull request* | [#142](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pull/142) a `develop`, con `Closes #140` y `Closes #141`, aprobado por Ainhoa Mendoza Ruiz y con la CI en verde | [PR #142](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pull/142) |
+| 8. Pruebas | Diseño de pruebas con clases de equivalencia, valores límite y conjetura de errores (*each use*); `CU19InformesOperativosParametrizadaTest`, `InformesOperativosHttpHandlerTest`, `ClienteInformesOperativosHttpTest` e `InformesOperativosIntegracionTest` | [`docs/pruebas/CU19-diseno-pruebas.md`](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/blob/develop/docs/pruebas/CU19-diseno-pruebas.md) |
+| 9. Integración en `develop` | Fusión del PR #142 el 13/12/2026; cliente y servidor pasan a la versión 1.7.0 | [PR #142](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pull/142) |
+| 10. *Release* | **v1.0.0**, publicada el 13/12/2026 a través de `release/1.0.0` (PR #148 a `main`) | [Release v1.0.0](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/releases/tag/v1.0.0) |
+
+**Resumen de la traza:** RF19 se convirtió en el CU19 de la IT9. Se abrió una issue para el servidor y otra para el cliente, se trabajó en su rama `feature`, y el PR #142 las cerró tras la revisión de otra integrante y con la CI en verde. Llegó a `main` en la release v1.0.0. El principal problema fue el retraso de la IT9, que se cerró el 13/12 en lugar del 10/12 previsto.
  
 ### 💡 Lecciones aprendidas
  
