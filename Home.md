@@ -147,10 +147,14 @@ Las releases usan ramas `release/X.Y.Z` (por ejemplo `release/0.1.0`) y etiqueta
 |---|:-:|---|
 | Equipo y roles | 🟢 Completado | |
 | Actas de reuniones | 🟡 En curso | Se añade una acta por reunión |
-| Requisitos y casos de uso | 🟢 Completado | |
-| Planificación | 🟢 Completado | Actualizada hasta cierre de IT9 (1.7.0) y rama `release/1.0.0` |
+| Requisitos y casos de uso | 🟢 Completado | 27 RF y 27 CU aprobados, dudas resueltas y trazabilidad CU → iteración → versión → issue |
+| Planificación | 🟢 Completado | Actualizada hasta la release final `v1.0.0` (módulos `1.7.0`) e imputación de horas por integrante |
 | Decisiones | 🟢 Completado | Hasta D-041 |
-| Autoevaluación y experiencia | 🟡 En curso | Plantillas individuales listas para rellenar por los 7 integrantes |
+| Gestión de la calidad | 🟢 Completado | RNF-CAL-01, RNF-CAL-02 y RNF-CAL-03 con su verificación |
+| Plan y estrategia de pruebas | 🟢 Completado | Estrategia aplicada a CU01–CU27 |
+| Informes de pruebas | 🟢 Completado | Registro final de la `v1.0.0`: 1.604 pruebas sin fallos |
+| Hito II Parte testing | 🟢 Completado | P1, P2 y P3: implementación, diseño de casos y pruebas JUnit |
+| Autoevaluación y experiencia | 🟡 En curso | Completadas 5 de 7 autoevaluaciones individuales; faltan las de Fernando y Javier, la nota del grupo y la valoración global |
 
 **Leyenda:** 🟢 Completado · 🟡 En curso · 🔴 Pendiente
 
