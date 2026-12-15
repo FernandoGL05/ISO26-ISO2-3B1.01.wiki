@@ -308,6 +308,23 @@ El mensaje `GRAVE … fallo inesperado` del log es intencionado: lo provoca la p
 
 ---
 
+### Ejecución del 15/12/2026 — Verificación de RNF-CAL-02 ([PR #151](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pull/151))
+
+- **Rama:** `fix/rnf-cal-02`, sobre `develop` tras la release `v1.0.0` (proyecto `1.0.0`, módulos `1.7.0`).
+- **Comando:** `mvn clean verify`, con BUILD SUCCESS en 42 s.
+
+| Indicador | Servidor | Cliente |
+|---|---:|---:|
+| Pruebas ejecutadas | 1398 | 212 |
+| Fallos | 0 | 0 |
+| Errores | 0 | 0 |
+| Omitidas | 0 | 0 |
+| Umbral de JaCoCo | «All coverage checks have been met» | «All coverage checks have been met» |
+
+**Total: 1.610 pruebas superadas.** Las 6 nuevas son `RnfCal02FalloYRecuperacionTest`: conexión rechazada y HTTP 500/503 en CU03 y CU04, cada una con su recuperación posterior. Con ellas, el requisito RNF-CAL-02 queda verificado.
+
+---
+
 ## 4. Seguimiento histórico
 
 | Fecha | Commit | Módulo | Versión | Tests | Fallos | Errores | Líneas | Instrucciones | Ramas |
@@ -324,6 +341,8 @@ El mensaje `GRAVE … fallo inesperado` del log es intencionado: lo provoca la p
 | 13/12/2026 | 6473d39 (PR #142, CU19) | Cliente | 1.7.0-SNAPSHOT | 203 | 0 | 0 | ≥ 75 % | — | — |
 | 13/12/2026 | PR #146 (CU27) + CU01/03/04/05 | Servidor | 1.7.0 | 1398 | 0 | 0 | 86,28 % | 85,76 % | 69,60 % |
 | 13/12/2026 | PR #146 (CU27) + CU01/03/04/05 | Cliente | 1.7.0 | 206 | 0 | 0 | 82,57 % | 81,85 % | 61,88 % |
+| 15/12/2026 | PR #151 (RNF-CAL-02) | Servidor | 1.7.0 | 1398 | 0 | 0 | ≥ 75 % | — | — |
+| 15/12/2026 | PR #151 (RNF-CAL-02) | Cliente | 1.7.0 | 212 | 0 | 0 | ≥ 75 % | — | — |
 
 En cada iteración se añadirán nuevas filas sin eliminar
 los resultados anteriores.
