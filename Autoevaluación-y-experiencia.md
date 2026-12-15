@@ -135,7 +135,7 @@ Cada integrante completa su apartado con **(a)** la nota individual que cree mer
 |---|---|---|---|
 | Fernando Gallego López | 👑 Coordinador | __ / 10 | 🔴 |
 | Diego Calcerrada Romero | 📝 Secretario | 7 / 10 | 🟢 |
-| Ernesto Morales Mora | 💻 Desarrollo | __ / 10 | 🔴 |
+| Ernesto Morales Mora | 💻 Desarrollo | 8 / 10 | 🟢 |
 | Ainhoa Mendoza Ruiz | 💻 Desarrollo | 7,5 / 10 | 🟢 |
 | Javier Herreros Pinilla | 💻 Desarrollo | __ / 10 | 🔴 |
 | Miguel Gómez-Carreño Rodríguez-Escalona | 💻 Desarrollo | 7,5 / 10 | 🔴 |
@@ -184,16 +184,16 @@ Gracias a la experiencia empezaría realizando la implementación de los CDU en 
  
 ### 💻 Ernesto Morales Mora — Desarrollo
  
-**1. Nota individual: __ / 10**
+**1. Nota individual: 8 / 10**
  
-- **Justificación de la nota** (tareas realizadas, implicación, cumplimiento de plazos):
+- **Justificación de la nota** (tareas realizadas, implicación, cumplimiento de plazos): Fui responsable del CU17 (agendas diarias) y del CU18 (lista de espera), asumí también el CU09 (necesidad de citas de seguimiento) y desarrollé completo el CU19 (informes operativos): servidor, cliente, documentación con diagramas, diseño de pruebas y pruebas parametrizadas. Cuando la profesora nos lo pidió, completé el análisis, el diseño y las pruebas de mis casos de uso. Además participé en la publicación de la release v0.2.0 y en la revisión de los PR finales de la v1.0.0. También ayudé a crear plantillas para el análisis, el diseño y las pruebas de los casos de uso, para que mis compañeros pudieran fijarse en ellas y hacer los suyos de la misma forma. Al principio fui retrasado respecto a las fechas de la planificación, pero en la recta final, junto a mi equipo, ayudé todo lo que pude y dediqué el máximo de horas posible cada día para sacar el proyecto adelante.
  
 **2. Qué he aprendido y en qué he mejorado**
  
-- **Aprendizajes técnicos** (Git/GitHub, Maven, pruebas, diseño...):
-- **Competencias organizativas y de equipo:**
-- **Dificultades encontradas y cómo las resolví:**
-- **Qué haría de forma diferente en futuros proyectos:**
+- **Aprendizajes técnicos** (Git/GitHub, Maven, pruebas, diseño...): He aprendido a trabajar con el flujo de ramas de Git (feature, release y hotfix) y a gestionar PR e issues, a versionar los módulos con SNAPSHOT y a usar Maven con varios módulos, Surefire y JaCoCo. En cuanto a las pruebas, he aprendido a diseñarlas con clases de equivalencia, valores límite, each use, pairwise y MC/DC, y a implementarlas con pruebas parametrizadas de JUnit.
+- **Competencias organizativas y de equipo:** He aprendido a coordinarme con otras parejas cuando mi trabajo dependía del suyo, a revisar el trabajo de mis compañeros y a mantener la wiki actualizada para que todo el equipo supiera cómo íbamos.
+- **Dificultades encontradas y cómo las resolví:** La principal fue no llegar a comprender del todo el alcance completo del proyecto ni qué había que hacer en cada caso de uso. Por eso al principio nos centramos sobre todo en el código y dejamos atrás el análisis, el diseño y el cierre de las iteraciones. Después, hablando con la profesora, nos ayudó a entenderlo todo mejor, y pudimos resolver y completar todo lo que se nos pedía.
+- **Qué haría de forma diferente en futuros proyectos:** Tener una organización más fija y seguirla de forma más estricta, entender bien desde el principio el alcance completo del problema y cómo hacer cada cosa, y tener más claro el tema de las versiones y la organización de las iteraciones. También haría alguna reunión más entre semana, aunque sea corta, para darnos feedback sobre cómo estamos trabajando y cómo vamos, en vez de dejarlo todo para el fin de semana y hacer una reunión muy larga.
  
 ---
  
