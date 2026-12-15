@@ -224,6 +224,26 @@ Notas:
 - El CU09 se implementó inicialmente en la PR #19. Su regularización retrospectiva fue realizada por Ernesto en la PR #120.
 - Las horas imputadas a CU07 y CU09 corresponden exclusivamente a mi aportación personal. Deberán conciliarse con las imputaciones de los demás integrantes para evitar duplicidades.
 - No se incluyen las horas correspondientes a la parte de testing del Hito II, la revisión de PR de otros integrantes ni las actividades generales de actualización de la wiki y planificación.
+
+#### Javier Herreros Pinilla (CU20, CU21, CU22, CU27 y regularización de CU01, CU03–CU05)
+
+| Caso de uso | Iteración | Horas previstas del CU | Requisitos | Análisis | Diseño | Implementación | Pruebas | **Horas imputadas** |
+| --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| CU20 · Configurar tipos de prueba | IT2 | 35 h (70 h / 2 CU) | 2 | 4 | 5 | 10 | 5 | **26 h** |
+| CU22 · Configurar horarios | IT3 | 39 h (118 h / 3 CU) | 2 | 4 | 6 | 10 | 6 | **28 h** |
+| CU21 · Configurar protocolos | IT5 | 34 h (170 h / 5 CU) | 2 | 4 | 5 | 9 | 5 | **25 h** |
+| CU27 · Generar estadísticas globales y reportes de uso | IT9 | 39 h (117 h / 3 CU) | 2 | 5 | 6 | 10 | 6 | **29 h** |
+| CU01 · Iniciar sesión (solo regularización: diagramas y pruebas) | IT1 | — | 0 | 2 | 2 | 0 | 4 | **8 h** |
+| CU03, CU04 y CU05 (solo regularización: docs, diagramas y pruebas) | IT7 / IT8 | — | 0 | 4 | 5 | 0 | 9 | **18 h** |
+| **Total** | | **147 h** (CU completos) | **8** | **23** | **29** | **39** | **35** | **134 h** |
+
+Notas:
+
+- Las horas son una **estimación retrospectiva** siguiendo el criterio común del equipo: para los casos de uso completos (CU20, CU21, CU22 y CU27) se parte de las horas previstas de su iteración repartidas entre sus casos de uso (147 h) y se ajustan aproximadamente un 27 % a la baja (108 h) gracias al apoyo de IA, la reutilización de repositorios/servicios existentes y la base arquitectónica común; se añaden 26 h estimadas de regularización retrospectiva de CU01, CU03, CU04 y CU05.
+- Incluye los desarrollos, cierres de iteración y regularización en las PR #59 (CU20, cierre de IT2 en 1.2.0), #61 (CU22), #110 (diagramas de CU20 y CU22), #60 (CU21, cierre de IT5 en 1.5.0), #146 (CU27, cierre de IT9 en 1.7.0) y la rama `docs/cu01-cu03-cu04-cu05-documentacion-y-pruebas`.
+- Las horas imputadas a CU01, CU03, CU04 y CU05 corresponden únicamente a las tareas de regularización retrospectiva (diagramas Mermaid, diseño formal de pruebas y pruebas parametrizadas) realizadas en IT10, sin solaparse con la implementación original de sus responsables.
+- No se incluyen las horas dedicadas a la parte de testing del Hito II, revisión de PR de otros compañeros, publicación de la release `v1.0.0` ni actualizaciones generales de la wiki.
+- Cuando el equipo complete todas las imputaciones individuales, la columna «Horas reales» de cada iteración se calculará sumando las aportaciones de los integrantes.
  
 ### Regularización retrospectiva de los casos de uso
  

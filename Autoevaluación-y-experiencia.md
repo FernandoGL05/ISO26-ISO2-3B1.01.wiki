@@ -137,7 +137,7 @@ Cada integrante completa su apartado con **(a)** la nota individual que cree mer
 | Diego Calcerrada Romero | 📝 Secretario | 7 / 10 | 🟢 |
 | Ernesto Morales Mora | 💻 Desarrollo | 8 / 10 | 🟢 |
 | Ainhoa Mendoza Ruiz | 💻 Desarrollo | 7,5 / 10 | 🟢 |
-| Javier Herreros Pinilla | 💻 Desarrollo | __ / 10 | 🔴 |
+| Javier Herreros Pinilla | 💻 Desarrollo | 8 / 10 | 🟢 |
 | Miguel Gómez-Carreño Rodríguez-Escalona | 💻 Desarrollo | 7,5 / 10 | 🟢 |
 | Rubén Humanes de Paz | 💻 Desarrollo | 7 / 10 | 🟢 |
  
@@ -214,16 +214,16 @@ Gracias a la experiencia empezaría realizando la implementación de los CDU en 
  
 ### 💻 Javier Herreros Pinilla — Desarrollo
  
-**1. Nota individual: __ / 10**
+**1. Nota individual: 8 / 10**
  
-- **Justificación de la nota** (tareas realizadas, implicación, cumplimiento de plazos):
+- **Justificación de la nota** (tareas realizadas, implicación, cumplimiento de plazos): Fui responsable de los casos de uso administrativos CU20 (configurar tipos de prueba, PR #59 cerrando IT2 en `1.2.0`), CU22 (configurar horarios, PR #61) y CU21 (configurar protocolos, PR #60 cerrando IT5 en `1.5.0`), así como de CU27 (generar estadísticas globales y reportes de uso, PR #146 cerrando IT9 en `1.7.0`), implementando en todos ellos la capa de servidor, el cliente HTTP, los diagramas Mermaid de análisis y diseño (incluida la ampliación de CU20 y CU22 en la PR #110), el diseño formal de pruebas (`D-028`) y las pruebas parametrizadas con JUnit (`@CsvSource`). En el tramo final completé la regularización retrospectiva de análisis, diagramas y pruebas parametrizadas de CU01, CU03, CU04 y CU05 (`docs/cu01-cu03-cu04-cu05-documentacion-y-pruebas`), preparé la rama `release/1.0.0` y actualicé la wiki del proyecto (`Planificación`, `Informes de pruebas`, `Home` y plantillas de `Autoevaluación`). Al principio cometí fallos de organización al subir ramas/PR antes de tiempo y sin seguir el orden exacto de las iteraciones ni el versionado definitivo, pero desde que se unificaron los criterios (`D-027`, `D-028`, `D-036`) mantuve todas mis entregas al día y asumí los cierres de iteración correspondientes.
  
 **2. Qué he aprendido y en qué he mejorado**
  
-- **Aprendizajes técnicos** (Git/GitHub, Maven, pruebas, diseño...):
-- **Competencias organizativas y de equipo:**
-- **Dificultades encontradas y cómo las resolví:**
-- **Qué haría de forma diferente en futuros proyectos:**
+- **Aprendizajes técnicos** (Git/GitHub, Maven, pruebas, diseño...): He aprendido a gestionar un proyecto Maven multimódulo con control estricto de versiones (`-SNAPSHOT`, cierre de iteraciones, `<servidor.version>` y ramas `release/X.Y.Z`), a aplicar el flujo de ramas de Git (`feature`, `docs`, `hotfix`, `release`) resolviendo conflictos en archivos compartidos como `DECISIONS.md` y `AplicacionServidor`, y a verificar la calidad con Surefire y JaCoCo (`haltOnFailure=true` al 75 %). En diseño y pruebas he aprendido a documentar flujos con diagramas Mermaid coherentes con el código real y a construir baterías parametrizadas sistemáticas combinando clases de equivalencia, valores límite, caja blanca e integración real cliente-servidor con autenticación y auditoría. También he aprendido a trabajar con asistentes de IA guiados por reglas del proyecto (`agente.md`), revisando siempre sus salidas frente a los requisitos y ejecutando las validaciones completas.
+- **Competencias organizativas y de equipo:** He mejorado la coordinación con el resto del equipo para respetar dependencias entre casos de uso (por ejemplo, integrar CU21 con el catálogo de CU20 y CU27 con los repositorios compartidos tras CU14 y CU19), adaptar las entregas a las revisiones por pares de los PR y documentar cada acuerdo y trazabilidad en `DECISIONS.md`, issues y wiki.
+- **Dificultades encontradas y cómo las resolví:** Al inicio tuve problemas técnicos en Windows para hacer `git push` (configuración del backend SSL `openssl` y credenciales en el entorno local) y errores de sincronización por adelantar casos de uso y subidas de versión que aún no correspondían (`0.2.0-SNAPSHOT` / `1.3.0` frente a `1.5.0` y `1.7.0`). Los resolví ajustando el flujo local de Git, rehaciendo y sincronizando las ramas sobre `develop` actualizado según la guía de versionado (`D-027` y `D-036`), y añadiendo diagramas y pruebas completas conforme a los criterios unificados.
+- **Qué haría de forma diferente en futuros proyectos:** Seguir desde el primer día el orden oficial de iteraciones sin adelantar código ni PR fuera de su ciclo, crear primero las issues de cliente y servidor junto con el diseño formal de pruebas antes de programar, y registrar diariamente las horas dedicadas por disciplina para evitar reconstrucciones retrospectivas al cierre.
  
 ---
  
@@ -311,4 +311,4 @@ Opinión del grupo sobre Ingeniería del Software II (consensuada entre todos lo
  
 ---
  
-**ISO26-ISO2-3B1.01** · Última actualización: 13/12/2026 (plantillas listas para completar por los 7 integrantes)
+**ISO26-ISO2-3B1.01** · Última actualización: 15/12/2026
