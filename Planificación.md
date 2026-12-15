@@ -29,6 +29,8 @@
     - [Diego Calcerrada (CU10, CU11, CU12 y CU13)](#diego-calcerrada-cu10-cu11-cu12-y-cu13)
     - [Ainhoa Mendoza Ruiz (CU23, CU24 y CU25)](#ainhoa-mendoza-ruiz-cu23-cu24-y-cu25)
     - [Miguel Gómez-Carreño Rodríguez-Escalona (CU06, CU07, CU08 y CU09)](#miguel-gómez-carreño-rodríguez-escalona-cu06-cu07-cu08-y-cu09)
+    - [Javier Herreros Pinilla (CU20, CU21, CU22, CU27 y regularización de CU01, CU03–CU05)](#javier-herreros-pinilla-cu20-cu21-cu22-cu27-y-regularización-de-cu01-cu03cu05)
+    - [Fernando Gallego López (CU01, CU02, CU03, CU04 y CU05)](#fernando-gallego-lópez-cu01-cu02-cu03-cu04-y-cu05)
   - [Regularización retrospectiva de los casos de uso](#regularización-retrospectiva-de-los-casos-de-uso)
 - [Esfuerzo y condiciones del calendario](#esfuerzo-y-condiciones-del-calendario)
 - [Hitos de entrega](#hitos-de-entrega)
@@ -136,7 +138,7 @@ Tabla de seguimiento de las iteraciones del proyecto, actualizada a fecha de 15/
  
 ### Imputación de horas reales por integrante
  
-Hasta que cada integrante vuelque sus imputaciones, la columna «Horas reales» de la tabla anterior sigue como «Pendiente», porque recoge el total del equipo por iteración. En esta tabla cada integrante registra sus horas por caso de uso y disciplina RADIT.
+Las imputaciones individuales se recogen por caso de uso y disciplina RADIT. Se trata de estimaciones retrospectivas, no de registros diarios de dedicación. La columna «Horas reales» de la tabla anterior se mantiene como «Pendiente» hasta confirmar las estimaciones, conciliar las aportaciones compartidas y distribuir las actividades que abarcan varias iteraciones.
  
 #### Ernesto Morales Mora (CU17, CU18, CU09 y CU19)
  
@@ -245,6 +247,31 @@ Notas:
 - No se incluyen las horas dedicadas a la parte de testing del Hito II, revisión de PR de otros compañeros, publicación de la release `v1.0.0` ni actualizaciones generales de la wiki.
 - Cuando el equipo complete todas las imputaciones individuales, la columna «Horas reales» de cada iteración se calculará sumando las aportaciones de los integrantes.
  
+#### Fernando Gallego López (CU01, CU02, CU03, CU04 y CU05)
+
+| Caso de uso | Iteración | Horas previstas del CU | Requisitos | Análisis | Diseño | Implementación | Pruebas | **Horas imputadas** |
+| --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| CU01 · Inicio de sesión e integración | IT1 | 34 h (68 h / 2 CU) | 2 | 4 | 5 | 9 | 4 | **24 h** |
+| CU02 · Gestión de citas del paciente | IT5 | 34 h (170 h / 5 CU) | 2 | 5 | 6 | 10 | 7 | **30 h** |
+| CU03 · Notificaciones y recordatorios | IT7 | 42 h (168 h / 4 CU) | 1 | 2 | 3 | 10 | 4 | **20 h** |
+| CU04 · Historial de pruebas | IT7 | 42 h (168 h / 4 CU) | 1 | 2 | 3 | 10 | 4 | **20 h** |
+| CU05 · Comunicación de incidencias | IT8 | 27 h (81 h / 3 CU) | 1 | 2 | 2 | 7 | 3 | **15 h** |
+| **Total** | | **179 h** | **7** | **15** | **19** | **46** | **22** | **109 h** |
+
+Notas:
+
+- Las horas son una **estimación retrospectiva provisional**, pendiente de confirmación por el integrante. Las horas previstas se han calculado repartiendo las horas de cada iteración entre sus casos de uso.
+- La propuesta de imputación tiene en cuenta el apoyo de herramientas de inteligencia artificial, la reutilización de componentes y la colaboración entre los integrantes del equipo.
+- El CU01 se integró mediante la [PR #28](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pull/28), incluyendo autenticación, gestión de sesiones, autorización, integración cliente-servidor y pruebas conjuntas.
+- El CU02 se implementó inicialmente mediante la [PR #11](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pull/11). Posteriormente, mediante la [PR #111](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pull/111), se completaron ocho diagramas de análisis y diseño, el diseño formal de 80 casos de prueba y 62 nuevas ejecuciones de pruebas.
+- Los CU03, CU04 y CU05 se implementaron inicialmente mediante las [PR #12](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pull/12), [PR #13](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pull/13) y [PR #14](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pull/14), respectivamente.
+- La regularización retrospectiva de CU01, CU03, CU04 y CU05 fue realizada por Javier mediante la [PR #147](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pull/147). Esta tabla estima únicamente la aportación personal de Fernando, sin incluir ese trabajo retrospectivo de Javier.
+- También se ha participado en la gestión de la calidad mediante la [PR #90](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pull/90), activando el control obligatorio de cobertura mínima del 75 % de JaCoCo.
+- Las horas previstas corresponden al esfuerzo completo de cada CU y no deben contabilizarse dos veces cuando existe colaboración entre integrantes.
+- No se incluyen las horas de la parte de testing del Hito II, las revisiones de PR de otros integrantes ni las actividades generales de gestión, calidad y preparación de la entrega.
+
+**Total provisional de las siete imputaciones individuales: 723 h.** Este total es la suma de las estimaciones presentadas y no constituye todavía el total definitivo de horas reales del proyecto. Queda pendiente su confirmación, la conciliación de aportaciones y el desglose por iteración de las actividades compartidas.
+
 ### Regularización retrospectiva de los casos de uso
  
 Como consecuencia de las desviaciones respecto a la planificación inicial y de las indicaciones de la profesora, se han realizado intervenciones retrospectivas para completar las disciplinas de análisis, diseño y pruebas de los casos de uso previamente integrados.
@@ -266,7 +293,7 @@ Como consecuencia de las desviaciones respecto a la planificación inicial y de 
 | CU16 | IT4 | 11/12 | Ampliación de diagramas de análisis y diseño | [PR #125](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pull/125) |
 | CU11, CU12, CU13 | IT5, IT7 | 11/12 | Incorporación de pruebas parametrizadas | [PR #127](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pull/127) |
 | CU06 | IT8 | 13/12 | Análisis, diseño, diseño formal de pruebas y pruebas parametrizadas de cliente y servidor | [PR #139](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pull/139) |
-| CU01, CU03, CU04, CU05 | IT1, IT7, IT8 | 13/12 | Diagramas de CU01; análisis, diseño, diseño formal de pruebas y pruebas parametrizadas de CU01, CU03, CU04 y CU05 | CU01, CU03, CU04, CU05 | IT1, IT7, IT8 | 13/12 | Diagramas de CU01; análisis, diseño, diseño formal de pruebas y pruebas parametrizadas de CU01, CU03, CU04 y CU05 | [PR #147](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pull/147) | 
+| CU01, CU03, CU04, CU05 | IT1, IT7, IT8 | 13/12 | Diagramas de CU01; análisis, diseño, diseño formal de pruebas y pruebas parametrizadas de CU01, CU03, CU04 y CU05 | [PR #147](https://github.com/FernandoGL05/ISO26-ISO2-3B1.01/pull/147) |
  
 Las intervenciones retrospectivas se registran de forma independiente de las fechas históricas de integración de las iteraciones.
  
