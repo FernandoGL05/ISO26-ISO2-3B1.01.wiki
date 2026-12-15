@@ -138,7 +138,7 @@ Cada integrante completa su apartado con **(a)** la nota individual que cree mer
 | Ernesto Morales Mora | 💻 Desarrollo | 8 / 10 | 🟢 |
 | Ainhoa Mendoza Ruiz | 💻 Desarrollo | 7,5 / 10 | 🟢 |
 | Javier Herreros Pinilla | 💻 Desarrollo | __ / 10 | 🔴 |
-| Miguel Gómez-Carreño Rodríguez-Escalona | 💻 Desarrollo | 7,5 / 10 | 🔴 |
+| Miguel Gómez-Carreño Rodríguez-Escalona | 💻 Desarrollo | 7,5 / 10 | 🟢 |
 | Rubén Humanes de Paz | 💻 Desarrollo | 7 / 10 | 🟢 |
  
 > [!TIP]
